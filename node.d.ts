@@ -2380,7 +2380,52 @@ declare namespace $ {
 		,
 		ReturnType< $mol_link['hint'] >
 	>
-	type $mol_view__sub_app_mps_foot_7 = $mol_type_enforce<
+	type $mol_link__uri_app_mps_foot_7 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri'] >
+	>
+	type $mol_link__uri_toggle_app_mps_foot_8 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri_toggle'] >
+	>
+	type $mol_link__relation_app_mps_foot_9 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['relation'] >
+	>
+	type $mol_link__title_app_mps_foot_10 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_link__uri_app_mps_foot_11 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri'] >
+	>
+	type $mol_link__uri_toggle_app_mps_foot_12 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri_toggle'] >
+	>
+	type $mol_link__relation_app_mps_foot_13 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['relation'] >
+	>
+	type $mol_link__title_app_mps_foot_14 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_view__sub_app_mps_foot_15 = $mol_type_enforce<
+		readonly(any)[]
+		,
+		ReturnType< $mol_view['sub'] >
+	>
+	type $mol_view__sub_app_mps_foot_16 = $mol_type_enforce<
 		readonly(any)[]
 		,
 		ReturnType< $mol_view['sub'] >
@@ -2391,6 +2436,9 @@ declare namespace $ {
 		contact_title( ): string
 		contact_hint( ): string
 		Contact( ): $mol_link
+		Phone( ): $mol_link
+		Email( ): $mol_link
+		Contacts( ): $mol_view
 		Wrap( ): $mol_view
 		contact( ): string
 		sub( ): readonly(any)[]
@@ -2401,8 +2449,8 @@ declare namespace $ {
 //# sourceMappingURL=foot.view.tree.d.ts.map
 declare namespace $.$$ {
     class $app_mps_foot extends $.$app_mps_foot {
-        contact_uri(): "tel:+74951287750" | "https://t.me/Sunandmoon201";
-        contact_title(): "Написать в Telegram" | "+7 (495) 128-77-50";
+        contact_uri(): string;
+        contact_title(): string;
         contact_hint(): "Владимир Коробейников" | "Виталий Ротань";
     }
 }
@@ -5474,45 +5522,45 @@ declare namespace $ {
 		,
 		ReturnType< $mol_link['title'] >
 	>
-	type $mol_view__sub_app_mps_contact_9 = $mol_type_enforce<
-		readonly(any)[]
-		,
-		ReturnType< $mol_view['sub'] >
-	>
-	type $mol_view__sub_app_mps_contact_10 = $mol_type_enforce<
-		readonly(any)[]
-		,
-		ReturnType< $mol_view['sub'] >
-	>
-	type $mol_view__sub_app_mps_contact_11 = $mol_type_enforce<
-		readonly(any)[]
-		,
-		ReturnType< $mol_view['sub'] >
-	>
-	type $mol_view__sub_app_mps_contact_12 = $mol_type_enforce<
-		readonly(any)[]
-		,
-		ReturnType< $mol_view['sub'] >
-	>
-	type $mol_view__dom_name_app_mps_contact_13 = $mol_type_enforce<
+	type $mol_link__uri_app_mps_contact_9 = $mol_type_enforce<
 		string
 		,
-		ReturnType< $mol_view['dom_name'] >
+		ReturnType< $mol_link['uri'] >
 	>
-	type $mol_view__sub_app_mps_contact_14 = $mol_type_enforce<
-		readonly(any)[]
-		,
-		ReturnType< $mol_view['sub'] >
-	>
-	type $mol_view__sub_app_mps_contact_15 = $mol_type_enforce<
-		readonly(any)[]
-		,
-		ReturnType< $mol_view['sub'] >
-	>
-	type $mol_view__dom_name_app_mps_contact_16 = $mol_type_enforce<
+	type $mol_link__uri_toggle_app_mps_contact_10 = $mol_type_enforce<
 		string
 		,
-		ReturnType< $mol_view['dom_name'] >
+		ReturnType< $mol_link['uri_toggle'] >
+	>
+	type $mol_link__relation_app_mps_contact_11 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['relation'] >
+	>
+	type $mol_link__title_app_mps_contact_12 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_link__uri_app_mps_contact_13 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri'] >
+	>
+	type $mol_link__uri_toggle_app_mps_contact_14 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri_toggle'] >
+	>
+	type $mol_link__relation_app_mps_contact_15 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['relation'] >
+	>
+	type $mol_link__title_app_mps_contact_16 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
 	>
 	type $mol_view__sub_app_mps_contact_17 = $mol_type_enforce<
 		readonly(any)[]
@@ -5549,20 +5597,20 @@ declare namespace $ {
 		,
 		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_view__sub_app_mps_contact_24 = $mol_type_enforce<
-		readonly(any)[]
+	type $mol_view__dom_name_app_mps_contact_24 = $mol_type_enforce<
+		string
 		,
-		ReturnType< $mol_view['sub'] >
+		ReturnType< $mol_view['dom_name'] >
 	>
 	type $mol_view__sub_app_mps_contact_25 = $mol_type_enforce<
 		readonly(any)[]
 		,
 		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_view__dom_name_app_mps_contact_26 = $mol_type_enforce<
-		string
+	type $mol_view__sub_app_mps_contact_26 = $mol_type_enforce<
+		readonly(any)[]
 		,
-		ReturnType< $mol_view['dom_name'] >
+		ReturnType< $mol_view['sub'] >
 	>
 	type $mol_view__sub_app_mps_contact_27 = $mol_type_enforce<
 		readonly(any)[]
@@ -5574,20 +5622,20 @@ declare namespace $ {
 		,
 		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_view__sub_app_mps_contact_29 = $mol_type_enforce<
-		readonly(any)[]
+	type $mol_view__dom_name_app_mps_contact_29 = $mol_type_enforce<
+		string
 		,
-		ReturnType< $mol_view['sub'] >
+		ReturnType< $mol_view['dom_name'] >
 	>
 	type $mol_view__sub_app_mps_contact_30 = $mol_type_enforce<
 		readonly(any)[]
 		,
 		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_view__dom_name_app_mps_contact_31 = $mol_type_enforce<
-		string
+	type $mol_view__sub_app_mps_contact_31 = $mol_type_enforce<
+		readonly(any)[]
 		,
-		ReturnType< $mol_view['dom_name'] >
+		ReturnType< $mol_view['sub'] >
 	>
 	type $mol_view__sub_app_mps_contact_32 = $mol_type_enforce<
 		readonly(any)[]
@@ -5599,37 +5647,122 @@ declare namespace $ {
 		,
 		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_link__uri_app_mps_contact_34 = $mol_type_enforce<
+	type $mol_view__dom_name_app_mps_contact_34 = $mol_type_enforce<
 		string
 		,
-		ReturnType< $mol_link['uri'] >
+		ReturnType< $mol_view['dom_name'] >
 	>
-	type $mol_link__uri_toggle_app_mps_contact_35 = $mol_type_enforce<
-		string
+	type $mol_view__sub_app_mps_contact_35 = $mol_type_enforce<
+		readonly(any)[]
 		,
-		ReturnType< $mol_link['uri_toggle'] >
+		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_link__relation_app_mps_contact_36 = $mol_type_enforce<
-		string
+	type $mol_view__sub_app_mps_contact_36 = $mol_type_enforce<
+		readonly(any)[]
 		,
-		ReturnType< $mol_link['relation'] >
+		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_link__title_app_mps_contact_37 = $mol_type_enforce<
-		string
+	type $mol_view__sub_app_mps_contact_37 = $mol_type_enforce<
+		readonly(any)[]
 		,
-		ReturnType< $mol_link['title'] >
+		ReturnType< $mol_view['sub'] >
 	>
 	type $mol_view__sub_app_mps_contact_38 = $mol_type_enforce<
 		readonly(any)[]
 		,
 		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_view__sub_app_mps_contact_39 = $mol_type_enforce<
+	type $mol_view__dom_name_app_mps_contact_39 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_view['dom_name'] >
+	>
+	type $mol_view__sub_app_mps_contact_40 = $mol_type_enforce<
 		readonly(any)[]
 		,
 		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_view__sub_app_mps_contact_40 = $mol_type_enforce<
+	type $mol_view__sub_app_mps_contact_41 = $mol_type_enforce<
+		readonly(any)[]
+		,
+		ReturnType< $mol_view['sub'] >
+	>
+	type $mol_link__uri_app_mps_contact_42 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri'] >
+	>
+	type $mol_link__uri_toggle_app_mps_contact_43 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri_toggle'] >
+	>
+	type $mol_link__relation_app_mps_contact_44 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['relation'] >
+	>
+	type $mol_link__title_app_mps_contact_45 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_link__uri_app_mps_contact_46 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri'] >
+	>
+	type $mol_link__uri_toggle_app_mps_contact_47 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri_toggle'] >
+	>
+	type $mol_link__relation_app_mps_contact_48 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['relation'] >
+	>
+	type $mol_link__title_app_mps_contact_49 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_link__uri_app_mps_contact_50 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri'] >
+	>
+	type $mol_link__uri_toggle_app_mps_contact_51 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['uri_toggle'] >
+	>
+	type $mol_link__relation_app_mps_contact_52 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['relation'] >
+	>
+	type $mol_link__title_app_mps_contact_53 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_view__sub_app_mps_contact_54 = $mol_type_enforce<
+		readonly(any)[]
+		,
+		ReturnType< $mol_view['sub'] >
+	>
+	type $mol_view__sub_app_mps_contact_55 = $mol_type_enforce<
+		readonly(any)[]
+		,
+		ReturnType< $mol_view['sub'] >
+	>
+	type $mol_view__sub_app_mps_contact_56 = $mol_type_enforce<
+		readonly(any)[]
+		,
+		ReturnType< $mol_view['sub'] >
+	>
+	type $mol_view__sub_app_mps_contact_57 = $mol_type_enforce<
 		readonly(any)[]
 		,
 		ReturnType< $mol_view['sub'] >
@@ -5639,6 +5772,8 @@ declare namespace $ {
 		Title( ): $mol_view
 		Lead( ): $mol_view
 		Telegram( ): $mol_link
+		Phone( ): $mol_link
+		Email( ): $mol_link
 		Actions( ): $mol_view
 		Hero_box( ): $mol_view
 		Hero( ): $mol_view
@@ -5660,6 +5795,9 @@ declare namespace $ {
 		Call_title( ): $mol_view
 		Call_text( ): $mol_view
 		Call_link( ): $mol_link
+		Call_phone( ): $mol_link
+		Call_email( ): $mol_link
+		Call_actions( ): $mol_view
 		Call( ): $mol_view
 		Prep_box( ): $mol_view
 		Prep( ): $mol_view
@@ -6407,6 +6545,9 @@ declare namespace $.$$ {
         body(): $app_mps_home[] | $app_mps_directions[] | $app_mps_consortium[] | $app_mps_contact[] | $.$app_mps_doc[];
         auto(): any;
     }
+}
+
+declare namespace $ {
 }
 
 declare namespace $ {

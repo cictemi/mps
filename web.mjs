@@ -4655,7 +4655,7 @@ var $;
 "use strict";
 var $;
 (function ($) {
-    $mol_style_attach("app/mps/nav/nav.view.css", "[app_mps_nav] {\n\tflex: none;\n\tbackground: #0b202b;\n\tcolor: #fff;\n\tz-index: 20;\n\tposition: sticky;\n\ttop: 0;\n}\n\n[app_mps_nav_wrap] {\n\twidth: min(1320px, calc(100% - 48px));\n\tmargin: 0 auto;\n\tmin-height: 84px;\n\talign-items: center;\n\tjustify-content: space-between;\n\tgap: 24px;\n\tflex-wrap: wrap;\n\tpadding: 12px 0;\n}\n\n[app_mps_nav_brand] {\n\talign-items: center;\n\tgap: 14px;\n\ttext-decoration: none;\n\tcolor: #fff;\n\tflex: none;\n}\n\n[app_mps_nav_brand][mol_link_current] {\n\topacity: 1;\n}\n\n[app_mps_nav_emblem] {\n\tdisplay: block;\n\twidth: 60px;\n\theight: 60px;\n\tobject-fit: contain;\n\tflex: none;\n}\n\n[app_mps_nav_brand_text] {\n\tflex-direction: column;\n\tgap: 4px;\n\tjustify-content: center;\n}\n\n[app_mps_nav_brand_title] {\n\tfont-size: 17px;\n\tfont-weight: 750;\n\tletter-spacing: 0.02em;\n\tline-height: 1.2;\n\twhite-space: nowrap;\n}\n\n[app_mps_nav_brand_sub] {\n\tfont-size: 12px;\n\topacity: 0.78;\n\tline-height: 1.3;\n}\n\n[app_mps_nav_links] {\n\talign-items: center;\n\tgap: 18px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_nav_links] > a {\n\tcolor: #d7e2e7;\n\ttext-decoration: none;\n\tfont-size: 13px;\n\tfont-weight: 650;\n\tpadding: 8px 2px;\n\tborder-bottom: 2px solid transparent;\n}\n\n[app_mps_nav_links] > a[mol_link_current] {\n\tcolor: #ffd67a;\n\tborder-bottom-color: #f6c858;\n}\n\n[app_mps_nav_actions] {\n\tflex: none;\n}\n\n[app_mps_nav_cta] {\n\tdisplay: inline-flex;\n\talign-items: center;\n\tjustify-content: center;\n\tpadding: 12px 18px;\n\tbackground: #f6c858;\n\tcolor: #142630;\n\tfont-size: 13px;\n\tfont-weight: 800;\n\ttext-decoration: none;\n\tborder-radius: 5px;\n}\n\n[app_mps_nav_cta]:hover {\n\tfilter: brightness(1.05);\n}\n\n@media (max-width: 900px) {\n\t[app_mps_nav_wrap] {\n\t\twidth: calc(100% - 32px);\n\t}\n\t[app_mps_nav_brand_sub] {\n\t\tdisplay: none;\n\t}\n}\n\n@media (max-width: 650px) {\n\t[app_mps_nav_links] {\n\t\twidth: 100%;\n\t\tgap: 12px;\n\t}\n\t[app_mps_nav_actions] {\n\t\twidth: 100%;\n\t}\n\t[app_mps_nav_cta] {\n\t\twidth: 100%;\n\t}\n}\n");
+    $mol_style_attach("app/mps/nav/nav.view.css", "[app_mps_nav] {\n\tflex: none;\n\tbackground: #0b202b;\n\tcolor: #fff;\n\tz-index: 20;\n\tposition: sticky;\n\ttop: 0;\n}\n\n[app_mps_nav_wrap] {\n\twidth: min(1320px, calc(100% - 48px));\n\tmargin: 0 auto;\n\tmin-height: 84px;\n\talign-items: center;\n\tjustify-content: space-between;\n\tgap: 24px;\n\tflex-wrap: wrap;\n\tpadding: 12px 0;\n}\n\n[app_mps_nav_brand] {\n\talign-items: center;\n\tgap: 14px;\n\ttext-decoration: none;\n\tcolor: #fff;\n\tflex: none;\n}\n\n[app_mps_nav_brand][mol_link_current] {\n\topacity: 1;\n}\n\n[app_mps_nav_emblem] {\n\tdisplay: block;\n\twidth: 60px;\n\theight: 60px;\n\tobject-fit: contain;\n\tflex: none;\n}\n\n[app_mps_nav_brand_text] {\n\tflex-direction: column;\n\tgap: 4px;\n\tjustify-content: center;\n}\n\n[app_mps_nav_brand_title] {\n\tfont-size: 17px;\n\tfont-weight: 750;\n\tletter-spacing: 0.02em;\n\tline-height: 1.2;\n\twhite-space: nowrap;\n}\n\n[app_mps_nav_brand_sub] {\n\tfont-size: 12px;\n\topacity: 0.78;\n\tline-height: 1.3;\n}\n\n[app_mps_nav_links] {\n\talign-items: center;\n\tgap: 18px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_nav_links] > a {\n\tcolor: #d7e2e7;\n\ttext-decoration: none;\n\tfont-size: 13px;\n\tfont-weight: 650;\n\tpadding: 8px 2px;\n\tborder-bottom: 2px solid transparent;\n}\n\n[app_mps_nav_links] > a[mol_link_current] {\n\tcolor: #ffd67a;\n\tborder-bottom-color: #f6c858;\n}\n\n[app_mps_nav_actions] {\n\tflex: none;\n}\n\n[app_mps_nav_cta] {\n\tdisplay: inline-flex;\n\talign-items: center;\n\tjustify-content: center;\n\tpadding: 12px 18px;\n\tbackground: #f6c858;\n\tcolor: #142630;\n\tfont-size: 13px;\n\tfont-weight: 800;\n\ttext-decoration: none;\n\tborder-radius: 5px;\n}\n\n/* hover / active — shared in app/mps/mps.view.css */\n\n@media (max-width: 900px) {\n\t[app_mps_nav_wrap] {\n\t\twidth: calc(100% - 32px);\n\t}\n\t[app_mps_nav_brand_sub] {\n\t\tdisplay: none;\n\t}\n}\n\n@media (max-width: 650px) {\n\t[app_mps_nav_links] {\n\t\twidth: 100%;\n\t\tgap: 12px;\n\t}\n\t[app_mps_nav_actions] {\n\t\twidth: 100%;\n\t}\n\t[app_mps_nav_cta] {\n\t\twidth: 100%;\n\t}\n}\n");
 })($ || ($ = {}));
 
 ;
@@ -4683,9 +4683,34 @@ var $;
 			(obj.hint) = () => ((this.contact_hint()));
 			return obj;
 		}
+		Phone(){
+			const obj = new this.$.$mol_link();
+			(obj.uri) = () => ("tel:+74951287750");
+			(obj.uri_toggle) = () => ("tel:+74951287750");
+			(obj.relation) = () => ("noopener noreferrer");
+			(obj.title) = () => ("+7 (495) 128-77-50");
+			return obj;
+		}
+		Email(){
+			const obj = new this.$.$mol_link();
+			(obj.uri) = () => ("mailto:mail@mospromstroy.ru");
+			(obj.uri_toggle) = () => ("mailto:mail@mospromstroy.ru");
+			(obj.relation) = () => ("noopener noreferrer");
+			(obj.title) = () => ("mail@mospromstroy.ru");
+			return obj;
+		}
+		Contacts(){
+			const obj = new this.$.$mol_view();
+			(obj.sub) = () => ([
+				(this.Contact()), 
+				(this.Phone()), 
+				(this.Email())
+			]);
+			return obj;
+		}
 		Wrap(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => ([(this.Claim()), (this.Contact())]);
+			(obj.sub) = () => ([(this.Claim()), (this.Contacts())]);
 			return obj;
 		}
 		contact(){
@@ -4697,6 +4722,9 @@ var $;
 	};
 	($mol_mem(($.$app_mps_foot.prototype), "Claim"));
 	($mol_mem(($.$app_mps_foot.prototype), "Contact"));
+	($mol_mem(($.$app_mps_foot.prototype), "Phone"));
+	($mol_mem(($.$app_mps_foot.prototype), "Email"));
+	($mol_mem(($.$app_mps_foot.prototype), "Contacts"));
 	($mol_mem(($.$app_mps_foot.prototype), "Wrap"));
 
 
@@ -4712,14 +4740,10 @@ var $;
     (function ($$) {
         class $app_mps_foot extends $.$app_mps_foot {
             contact_uri() {
-                return this.contact() === 'korobeinikov'
-                    ? 'tel:+74951287750'
-                    : 'https://t.me/Sunandmoon201';
+                return 'https://t.me/Sunandmoon201';
             }
             contact_title() {
-                return this.contact() === 'korobeinikov'
-                    ? '+7 (495) 128-77-50'
-                    : 'Написать в Telegram';
+                return 'Написать в Telegram';
             }
             contact_hint() {
                 return this.contact() === 'korobeinikov'
@@ -4744,7 +4768,7 @@ var $;
 "use strict";
 var $;
 (function ($) {
-    $mol_style_attach("app/mps/foot/foot.view.css", "[app_mps_foot] {\n\tflex: none;\n\tbackground: #0b202b;\n\tcolor: #c9d7dd;\n}\n\n[app_mps_foot_wrap] {\n\twidth: min(1320px, calc(100% - 48px));\n\tmargin: 0 auto;\n\tpadding: 28px 0;\n\tjustify-content: space-between;\n\talign-items: center;\n\tgap: 18px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_foot_claim] {\n\tfont-weight: 700;\n\tcolor: #fff;\n\tmax-width: 52rem;\n\tline-height: 1.45;\n}\n\n[app_mps_foot_contact] {\n\tcolor: #ffd67a;\n\ttext-decoration: none;\n\tfont-weight: 650;\n}\n\n[app_mps_foot_contact]:hover {\n\ttext-decoration: underline;\n}\n\n@media (max-width: 650px) {\n\t[app_mps_foot_wrap] {\n\t\twidth: calc(100% - 32px);\n\t\tflex-direction: column;\n\t\talign-items: flex-start;\n\t}\n}\n");
+    $mol_style_attach("app/mps/foot/foot.view.css", "[app_mps_foot] {\n\tflex: none;\n\tbackground: #0b202b;\n\tcolor: #c9d7dd;\n}\n\n[app_mps_foot_wrap] {\n\twidth: min(1320px, calc(100% - 48px));\n\tmargin: 0 auto;\n\tpadding: 28px 0;\n\tjustify-content: space-between;\n\talign-items: center;\n\tgap: 18px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_foot_claim] {\n\tfont-weight: 700;\n\tcolor: #fff;\n\tmax-width: 52rem;\n\tline-height: 1.45;\n}\n\n[app_mps_foot_contacts] {\n\tgap: 16px;\n\tflex-wrap: wrap;\n\talign-items: center;\n}\n\n[app_mps_foot_phone],\n[app_mps_foot_email],\n[app_mps_foot_contact] {\n\tcolor: #ffd67a;\n\ttext-decoration: none;\n\tfont-weight: 650;\n}\n\n/* hover / active — shared in app/mps/mps.view.css */\n\n@media (max-width: 650px) {\n\t[app_mps_foot_wrap] {\n\t\twidth: calc(100% - 32px);\n\t\tflex-direction: column;\n\t\talign-items: flex-start;\n\t}\n}\n");
 })($ || ($ = {}));
 
 ;
@@ -8075,9 +8099,29 @@ var $;
 			(obj.title) = () => ("Написать в Telegram ↗");
 			return obj;
 		}
+		Phone(){
+			const obj = new this.$.$mol_link();
+			(obj.uri) = () => ("tel:+74951287750");
+			(obj.uri_toggle) = () => ("tel:+74951287750");
+			(obj.relation) = () => ("noopener noreferrer");
+			(obj.title) = () => ("+7 (495) 128-77-50");
+			return obj;
+		}
+		Email(){
+			const obj = new this.$.$mol_link();
+			(obj.uri) = () => ("mailto:mail@mospromstroy.ru");
+			(obj.uri_toggle) = () => ("mailto:mail@mospromstroy.ru");
+			(obj.relation) = () => ("noopener noreferrer");
+			(obj.title) = () => ("mail@mospromstroy.ru");
+			return obj;
+		}
 		Actions(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => ([(this.Telegram())]);
+			(obj.sub) = () => ([
+				(this.Telegram()), 
+				(this.Phone()), 
+				(this.Email())
+			]);
 			return obj;
 		}
 		Hero_box(){
@@ -8198,7 +8242,7 @@ var $;
 		}
 		Call_text(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => (["Звоните или напишите в Telegram. После уточнения задачи согласуем дальнейшие действия и необходимую документацию."]);
+			(obj.sub) = () => (["Звоните, пишите на почту или в Telegram. После уточнения задачи согласуем дальнейшие действия и необходимую документацию."]);
 			return obj;
 		}
 		Call_link(){
@@ -8209,12 +8253,37 @@ var $;
 			(obj.title) = () => ("Написать в Telegram ↗");
 			return obj;
 		}
+		Call_phone(){
+			const obj = new this.$.$mol_link();
+			(obj.uri) = () => ("tel:+74951287750");
+			(obj.uri_toggle) = () => ("tel:+74951287750");
+			(obj.relation) = () => ("noopener noreferrer");
+			(obj.title) = () => ("+7 (495) 128-77-50");
+			return obj;
+		}
+		Call_email(){
+			const obj = new this.$.$mol_link();
+			(obj.uri) = () => ("mailto:mail@mospromstroy.ru");
+			(obj.uri_toggle) = () => ("mailto:mail@mospromstroy.ru");
+			(obj.relation) = () => ("noopener noreferrer");
+			(obj.title) = () => ("mail@mospromstroy.ru");
+			return obj;
+		}
+		Call_actions(){
+			const obj = new this.$.$mol_view();
+			(obj.sub) = () => ([
+				(this.Call_link()), 
+				(this.Call_phone()), 
+				(this.Call_email())
+			]);
+			return obj;
+		}
 		Call(){
 			const obj = new this.$.$mol_view();
 			(obj.sub) = () => ([
 				(this.Call_title()), 
 				(this.Call_text()), 
-				(this.Call_link())
+				(this.Call_actions())
 			]);
 			return obj;
 		}
@@ -8241,6 +8310,8 @@ var $;
 	($mol_mem(($.$app_mps_contact.prototype), "Title"));
 	($mol_mem(($.$app_mps_contact.prototype), "Lead"));
 	($mol_mem(($.$app_mps_contact.prototype), "Telegram"));
+	($mol_mem(($.$app_mps_contact.prototype), "Phone"));
+	($mol_mem(($.$app_mps_contact.prototype), "Email"));
 	($mol_mem(($.$app_mps_contact.prototype), "Actions"));
 	($mol_mem(($.$app_mps_contact.prototype), "Hero_box"));
 	($mol_mem(($.$app_mps_contact.prototype), "Hero"));
@@ -8262,6 +8333,9 @@ var $;
 	($mol_mem(($.$app_mps_contact.prototype), "Call_title"));
 	($mol_mem(($.$app_mps_contact.prototype), "Call_text"));
 	($mol_mem(($.$app_mps_contact.prototype), "Call_link"));
+	($mol_mem(($.$app_mps_contact.prototype), "Call_phone"));
+	($mol_mem(($.$app_mps_contact.prototype), "Call_email"));
+	($mol_mem(($.$app_mps_contact.prototype), "Call_actions"));
 	($mol_mem(($.$app_mps_contact.prototype), "Call"));
 	($mol_mem(($.$app_mps_contact.prototype), "Prep_box"));
 	($mol_mem(($.$app_mps_contact.prototype), "Prep"));
@@ -8271,7 +8345,7 @@ var $;
 "use strict";
 var $;
 (function ($) {
-    $mol_style_attach("app/mps/contact/contact.view.css", "[app_mps_contact] {\n\tflex-direction: column;\n\twidth: 100%;\n}\n\n[app_mps_contact_hero] {\n\tbackground: #0d2735;\n\tcolor: #fff;\n\tpadding: 72px 0 56px;\n}\n\n[app_mps_contact_hero_box],\n[app_mps_contact_prep_box] {\n\twidth: min(1320px, calc(100% - 64px));\n\tmargin: 0 auto;\n\tflex-direction: column;\n}\n\n[app_mps_contact_label],\n[app_mps_contact_kicker] {\n\tfont-size: 12px;\n\tletter-spacing: 0.16em;\n\tfont-weight: 800;\n\tcolor: #ffd67a;\n\tmargin: 0 0 16px;\n}\n\n[app_mps_contact_kicker] {\n\tcolor: #a17b28;\n}\n\n[app_mps_contact_title] {\n\tmargin: 0 0 18px;\n\tfont-size: clamp(34px, 4.2vw, 56px);\n\tletter-spacing: -0.045em;\n\tline-height: 1.1;\n\tfont-weight: 750;\n\tmax-width: 14em;\n}\n\n[app_mps_contact_lead] {\n\tmax-width: 42rem;\n\tcolor: #d5e2e8;\n\tfont-size: 18px;\n\tline-height: 1.65;\n\tmargin: 0 0 28px;\n}\n\n[app_mps_contact_actions] {\n\tgap: 12px;\n}\n\n[app_mps_contact_telegram],\n[app_mps_contact_call_link] {\n\tdisplay: inline-flex;\n\talign-items: center;\n\tpadding: 14px 20px;\n\tbackground: #f6c858;\n\tcolor: #142630;\n\tfont-weight: 800;\n\ttext-decoration: none;\n\tborder-radius: 5px;\n\talign-self: flex-start;\n}\n\n[app_mps_contact_prep] {\n\tpadding: 72px 0 96px;\n\tbackground: #fff;\n}\n\n[app_mps_contact_prep_title] {\n\tmargin: 0 0 28px;\n\tfont-size: clamp(28px, 3vw, 42px);\n\tletter-spacing: -0.035em;\n\tfont-weight: 750;\n\tcolor: #102635;\n}\n\n[app_mps_contact_grid] {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(3, minmax(0, 1fr));\n\tgap: 16px;\n\tmargin: 0 0 28px;\n}\n\n[app_mps_contact_item1],\n[app_mps_contact_item2],\n[app_mps_contact_item3] {\n\tflex-direction: column;\n\tpadding: 24px;\n\tbackground: #f3f4f1;\n\tborder-top: 3px solid #d4ac50;\n\tgap: 10px;\n}\n\n[app_mps_contact_item1_num],\n[app_mps_contact_item2_num],\n[app_mps_contact_item3_num] {\n\tfont-weight: 800;\n\tcolor: #ae842a;\n}\n\n[app_mps_contact_item1_title],\n[app_mps_contact_item2_title],\n[app_mps_contact_item3_title],\n[app_mps_contact_call_title] {\n\tmargin: 0;\n\tfont-size: 22px;\n\tcolor: #102635;\n}\n\n[app_mps_contact_item1_text],\n[app_mps_contact_item2_text],\n[app_mps_contact_item3_text],\n[app_mps_contact_call_text] {\n\tcolor: #54656a;\n\tfont-size: 15px;\n\tline-height: 1.65;\n}\n\n[app_mps_contact_call] {\n\tflex-direction: column;\n\tgap: 12px;\n\tpadding: 28px;\n\tbackground: #0d2735;\n\tcolor: #fff;\n\tborder-radius: 8px;\n}\n\n[app_mps_contact_call_title] {\n\tcolor: #fff;\n}\n\n[app_mps_contact_call_text] {\n\tcolor: #c9d7dd;\n\tmax-width: 42rem;\n}\n\n@media (max-width: 950px) {\n\t[app_mps_contact_grid] {\n\t\tgrid-template-columns: 1fr;\n\t}\n}\n\n@media (max-width: 650px) {\n\t[app_mps_contact_hero_box],\n\t[app_mps_contact_prep_box] {\n\t\twidth: calc(100% - 36px);\n\t}\n\t[app_mps_contact_telegram],\n\t[app_mps_contact_call_link] {\n\t\twidth: 100%;\n\t\tjustify-content: center;\n\t}\n}\n");
+    $mol_style_attach("app/mps/contact/contact.view.css", "[app_mps_contact] {\n\tflex-direction: column;\n\twidth: 100%;\n}\n\n[app_mps_contact_hero] {\n\tbackground: #0d2735;\n\tcolor: #fff;\n\tpadding: 72px 0 56px;\n}\n\n[app_mps_contact_hero_box],\n[app_mps_contact_prep_box] {\n\twidth: min(1320px, calc(100% - 64px));\n\tmargin: 0 auto;\n\tflex-direction: column;\n}\n\n[app_mps_contact_label],\n[app_mps_contact_kicker] {\n\tfont-size: 12px;\n\tletter-spacing: 0.16em;\n\tfont-weight: 800;\n\tcolor: #ffd67a;\n\tmargin: 0 0 16px;\n}\n\n[app_mps_contact_kicker] {\n\tcolor: #a17b28;\n}\n\n[app_mps_contact_title] {\n\tmargin: 0 0 18px;\n\tfont-size: clamp(34px, 4.2vw, 56px);\n\tletter-spacing: -0.045em;\n\tline-height: 1.1;\n\tfont-weight: 750;\n\tmax-width: 14em;\n}\n\n[app_mps_contact_lead] {\n\tmax-width: 42rem;\n\tcolor: #d5e2e8;\n\tfont-size: 18px;\n\tline-height: 1.65;\n\tmargin: 0 0 28px;\n}\n\n[app_mps_contact_actions],\n[app_mps_contact_call_actions] {\n\tgap: 12px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_contact_phone],\n[app_mps_contact_email],\n[app_mps_contact_telegram],\n[app_mps_contact_call_phone],\n[app_mps_contact_call_email],\n[app_mps_contact_call_link] {\n\tdisplay: inline-flex;\n\talign-items: center;\n\tpadding: 14px 20px;\n\tfont-weight: 800;\n\ttext-decoration: none;\n\tborder-radius: 5px;\n\talign-self: flex-start;\n}\n\n[app_mps_contact_telegram],\n[app_mps_contact_call_link] {\n\tbackground: #f6c858;\n\tcolor: #142630;\n}\n\n[app_mps_contact_phone],\n[app_mps_contact_email],\n[app_mps_contact_call_phone],\n[app_mps_contact_call_email] {\n\tbackground: transparent;\n\tcolor: #ffd67a;\n\tborder: 1px solid rgba(255, 214, 122, 0.45);\n}\n\n/* hover / active — shared in app/mps/mps.view.css */\n\n[app_mps_contact_prep] {\n\tpadding: 72px 0 96px;\n\tbackground: #fff;\n}\n\n[app_mps_contact_prep_title] {\n\tmargin: 0 0 28px;\n\tfont-size: clamp(28px, 3vw, 42px);\n\tletter-spacing: -0.035em;\n\tfont-weight: 750;\n\tcolor: #102635;\n}\n\n[app_mps_contact_grid] {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(3, minmax(0, 1fr));\n\tgap: 16px;\n\tmargin: 0 0 28px;\n}\n\n[app_mps_contact_item1],\n[app_mps_contact_item2],\n[app_mps_contact_item3] {\n\tflex-direction: column;\n\tpadding: 24px;\n\tbackground: #f3f4f1;\n\tborder-top: 3px solid #d4ac50;\n\tgap: 10px;\n}\n\n[app_mps_contact_item1_num],\n[app_mps_contact_item2_num],\n[app_mps_contact_item3_num] {\n\tfont-weight: 800;\n\tcolor: #ae842a;\n}\n\n[app_mps_contact_item1_title],\n[app_mps_contact_item2_title],\n[app_mps_contact_item3_title],\n[app_mps_contact_call_title] {\n\tmargin: 0;\n\tfont-size: 22px;\n\tcolor: #102635;\n}\n\n[app_mps_contact_item1_text],\n[app_mps_contact_item2_text],\n[app_mps_contact_item3_text],\n[app_mps_contact_call_text] {\n\tcolor: #54656a;\n\tfont-size: 15px;\n\tline-height: 1.65;\n}\n\n[app_mps_contact_call] {\n\tflex-direction: column;\n\tgap: 12px;\n\tpadding: 28px;\n\tbackground: #0d2735;\n\tcolor: #fff;\n\tborder-radius: 8px;\n}\n\n[app_mps_contact_call_title] {\n\tcolor: #fff;\n}\n\n[app_mps_contact_call_text] {\n\tcolor: #c9d7dd;\n\tmax-width: 42rem;\n}\n\n@media (max-width: 950px) {\n\t[app_mps_contact_grid] {\n\t\tgrid-template-columns: 1fr;\n\t}\n}\n\n@media (max-width: 650px) {\n\t[app_mps_contact_hero_box],\n\t[app_mps_contact_prep_box] {\n\t\twidth: calc(100% - 36px);\n\t}\n\t[app_mps_contact_phone],\n\t[app_mps_contact_email],\n\t[app_mps_contact_telegram],\n\t[app_mps_contact_call_phone],\n\t[app_mps_contact_call_email],\n\t[app_mps_contact_call_link] {\n\t\twidth: 100%;\n\t\tjustify-content: center;\n\t}\n}\n");
 })($ || ($ = {}));
 
 ;
@@ -9486,6 +9560,13 @@ var $;
         ], $app_mps.prototype, "body", null);
         $$.$app_mps = $app_mps;
     })($$ = $.$$ || ($.$$ = {}));
+})($ || ($ = {}));
+
+;
+"use strict";
+var $;
+(function ($) {
+    $mol_style_attach("app/mps/mps.view.css", "/* Shared CTA press states — whole site */\n\n[app_mps_nav_cta]:hover,\n[app_mps_nav_cta]:focus-visible,\n[app_mps_nav_cta]:active,\n[app_mps_home_discuss]:hover,\n[app_mps_home_discuss]:focus-visible,\n[app_mps_home_discuss]:active,\n[app_mps_home_final_discuss]:hover,\n[app_mps_home_final_discuss]:focus-visible,\n[app_mps_home_final_discuss]:active,\n[app_mps_directions_discuss]:hover,\n[app_mps_directions_discuss]:focus-visible,\n[app_mps_directions_discuss]:active,\n[app_mps_directions_bridge_discuss]:hover,\n[app_mps_directions_bridge_discuss]:focus-visible,\n[app_mps_directions_bridge_discuss]:active,\n[app_mps_consortium_manifest_jump]:hover,\n[app_mps_consortium_manifest_jump]:focus-visible,\n[app_mps_consortium_manifest_jump]:active,\n[app_mps_consortium_manifest_join]:hover,\n[app_mps_consortium_manifest_join]:focus-visible,\n[app_mps_consortium_manifest_join]:active,\n[app_mps_consortium_next_join]:hover,\n[app_mps_consortium_next_join]:focus-visible,\n[app_mps_consortium_next_join]:active,\n[app_mps_consortium_end_join]:hover,\n[app_mps_consortium_end_join]:focus-visible,\n[app_mps_consortium_end_join]:active,\n[app_mps_doc_action]:hover,\n[app_mps_doc_action]:focus-visible,\n[app_mps_doc_action]:active,\n[app_mps_contact_telegram]:hover,\n[app_mps_contact_telegram]:focus-visible,\n[app_mps_contact_telegram]:active,\n[app_mps_contact_call_link]:hover,\n[app_mps_contact_call_link]:focus-visible,\n[app_mps_contact_call_link]:active {\n\tbackground: #142630;\n\tcolor: #f6c858;\n\tborder: 1px solid #f6c858;\n\tfilter: none;\n}\n\n[app_mps_doc_action]:nth-child(n+2):hover,\n[app_mps_doc_action]:nth-child(n+2):focus-visible,\n[app_mps_home_join]:hover,\n[app_mps_home_join]:focus-visible,\n[app_mps_directions_telegram]:hover,\n[app_mps_directions_telegram]:focus-visible,\n[app_mps_directions_bridge_cons]:hover,\n[app_mps_directions_bridge_cons]:focus-visible,\n[app_mps_consortium_benefits_jump]:hover,\n[app_mps_consortium_benefits_jump]:focus-visible,\n[app_mps_consortium_next_partners]:hover,\n[app_mps_consortium_next_partners]:focus-visible,\n[app_mps_contact_phone]:hover,\n[app_mps_contact_phone]:focus-visible,\n[app_mps_contact_email]:hover,\n[app_mps_contact_email]:focus-visible,\n[app_mps_contact_call_phone]:hover,\n[app_mps_contact_call_phone]:focus-visible,\n[app_mps_contact_call_email]:hover,\n[app_mps_contact_call_email]:focus-visible,\n[app_mps_foot_phone]:hover,\n[app_mps_foot_phone]:focus-visible,\n[app_mps_foot_email]:hover,\n[app_mps_foot_email]:focus-visible,\n[app_mps_foot_contact]:hover,\n[app_mps_foot_contact]:focus-visible {\n\tbackground: rgba(255, 214, 122, 0.14);\n\tcolor: #ffd67a;\n\tborder-color: rgba(255, 214, 122, 0.45);\n\tfilter: none;\n}\n\n[app_mps_doc_action]:nth-child(n+2):active,\n[app_mps_home_join]:active,\n[app_mps_directions_telegram]:active,\n[app_mps_directions_bridge_cons]:active,\n[app_mps_consortium_benefits_jump]:active,\n[app_mps_consortium_next_partners]:active,\n[app_mps_contact_phone]:active,\n[app_mps_contact_email]:active,\n[app_mps_contact_call_phone]:active,\n[app_mps_contact_call_email]:active,\n[app_mps_foot_phone]:active,\n[app_mps_foot_email]:active,\n[app_mps_foot_contact]:active {\n\tbackground: #ffd67a;\n\tcolor: #142630;\n\tborder-color: #ffd67a;\n\tfilter: none;\n}\n");
 })($ || ($ = {}));
 
 ;
