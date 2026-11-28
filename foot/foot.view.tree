@@ -6,9 +6,21 @@ $app_mps_foot $mol_view
 				<= Claim $mol_view
 					sub /
 						\Консорциум МосПромСтрой объединяет компетенции для реализации
-				<= Contact $mol_link
-					uri <= contact_uri \
-					uri_toggle <= contact_uri \
-					relation \noopener noreferrer
-					title <= contact_title \
-					hint <= contact_hint \
+				<= Contacts $mol_view
+					sub /
+						<= Contact $mol_link
+							uri <= contact_uri \
+							uri_toggle <= contact_uri \
+							relation \noopener noreferrer
+							title <= contact_title \
+							hint <= contact_hint \
+						<= Phone $mol_link
+							uri \tel:+74951287750
+							uri_toggle \tel:+74951287750
+							relation \noopener noreferrer
+							title \+7 (495) 128-77-50
+						<= Email $mol_link
+							uri \mailto:mail@mospromstroy.ru
+							uri_toggle \mailto:mail@mospromstroy.ru
+							relation \noopener noreferrer
+							title \mail@mospromstroy.ru

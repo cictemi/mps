@@ -4,16 +4,12 @@ namespace $.$$ {
 
 		@ $mol_mem
 		contact_uri() {
-			return this.contact() === 'korobeinikov'
-				? 'tel:+74951287750'
-				: 'https://t.me/Sunandmoon201'
+			return 'https://t.me/Sunandmoon201'
 		}
 
 		@ $mol_mem
 		contact_title() {
-			return this.contact() === 'korobeinikov'
-				? '+7 (495) 128-77-50'
-				: 'Написать в Telegram'
+			return 'Написать в Telegram'
 		}
 
 		@ $mol_mem

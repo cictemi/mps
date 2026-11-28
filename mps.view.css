@@ -1,0 +1,94 @@
+/* Shared CTA press states — whole site */
+
+[app_mps_nav_cta]:hover,
+[app_mps_nav_cta]:focus-visible,
+[app_mps_nav_cta]:active,
+[app_mps_home_discuss]:hover,
+[app_mps_home_discuss]:focus-visible,
+[app_mps_home_discuss]:active,
+[app_mps_home_final_discuss]:hover,
+[app_mps_home_final_discuss]:focus-visible,
+[app_mps_home_final_discuss]:active,
+[app_mps_directions_discuss]:hover,
+[app_mps_directions_discuss]:focus-visible,
+[app_mps_directions_discuss]:active,
+[app_mps_directions_bridge_discuss]:hover,
+[app_mps_directions_bridge_discuss]:focus-visible,
+[app_mps_directions_bridge_discuss]:active,
+[app_mps_consortium_manifest_jump]:hover,
+[app_mps_consortium_manifest_jump]:focus-visible,
+[app_mps_consortium_manifest_jump]:active,
+[app_mps_consortium_manifest_join]:hover,
+[app_mps_consortium_manifest_join]:focus-visible,
+[app_mps_consortium_manifest_join]:active,
+[app_mps_consortium_next_join]:hover,
+[app_mps_consortium_next_join]:focus-visible,
+[app_mps_consortium_next_join]:active,
+[app_mps_consortium_end_join]:hover,
+[app_mps_consortium_end_join]:focus-visible,
+[app_mps_consortium_end_join]:active,
+[app_mps_doc_action]:hover,
+[app_mps_doc_action]:focus-visible,
+[app_mps_doc_action]:active,
+[app_mps_contact_telegram]:hover,
+[app_mps_contact_telegram]:focus-visible,
+[app_mps_contact_telegram]:active,
+[app_mps_contact_call_link]:hover,
+[app_mps_contact_call_link]:focus-visible,
+[app_mps_contact_call_link]:active {
+	background: #142630;
+	color: #f6c858;
+	border: 1px solid #f6c858;
+	filter: none;
+}
+
+[app_mps_doc_action]:nth-child(n+2):hover,
+[app_mps_doc_action]:nth-child(n+2):focus-visible,
+[app_mps_home_join]:hover,
+[app_mps_home_join]:focus-visible,
+[app_mps_directions_telegram]:hover,
+[app_mps_directions_telegram]:focus-visible,
+[app_mps_directions_bridge_cons]:hover,
+[app_mps_directions_bridge_cons]:focus-visible,
+[app_mps_consortium_benefits_jump]:hover,
+[app_mps_consortium_benefits_jump]:focus-visible,
+[app_mps_consortium_next_partners]:hover,
+[app_mps_consortium_next_partners]:focus-visible,
+[app_mps_contact_phone]:hover,
+[app_mps_contact_phone]:focus-visible,
+[app_mps_contact_email]:hover,
+[app_mps_contact_email]:focus-visible,
+[app_mps_contact_call_phone]:hover,
+[app_mps_contact_call_phone]:focus-visible,
+[app_mps_contact_call_email]:hover,
+[app_mps_contact_call_email]:focus-visible,
+[app_mps_foot_phone]:hover,
+[app_mps_foot_phone]:focus-visible,
+[app_mps_foot_email]:hover,
+[app_mps_foot_email]:focus-visible,
+[app_mps_foot_contact]:hover,
+[app_mps_foot_contact]:focus-visible {
+	background: rgba(255, 214, 122, 0.14);
+	color: #ffd67a;
+	border-color: rgba(255, 214, 122, 0.45);
+	filter: none;
+}
+
+[app_mps_doc_action]:nth-child(n+2):active,
+[app_mps_home_join]:active,
+[app_mps_directions_telegram]:active,
+[app_mps_directions_bridge_cons]:active,
+[app_mps_consortium_benefits_jump]:active,
+[app_mps_consortium_next_partners]:active,
+[app_mps_contact_phone]:active,
+[app_mps_contact_email]:active,
+[app_mps_contact_call_phone]:active,
+[app_mps_contact_call_email]:active,
+[app_mps_foot_phone]:active,
+[app_mps_foot_email]:active,
+[app_mps_foot_contact]:active {
+	background: #ffd67a;
+	color: #142630;
+	border-color: #ffd67a;
+	filter: none;
+}

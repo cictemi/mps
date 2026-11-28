@@ -21,15 +21,21 @@
 	line-height: 1.45;
 }
 
+[app_mps_foot_contacts] {
+	gap: 16px;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+[app_mps_foot_phone],
+[app_mps_foot_email],
 [app_mps_foot_contact] {
 	color: #ffd67a;
 	text-decoration: none;
 	font-weight: 650;
 }
 
-[app_mps_foot_contact]:hover {
-	text-decoration: underline;
-}
+/* hover / active — shared in app/mps/mps.view.css */
 
 @media (max-width: 650px) {
 	[app_mps_foot_wrap] {

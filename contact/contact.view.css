@@ -46,22 +46,43 @@
 	margin: 0 0 28px;
 }
 
-[app_mps_contact_actions] {
+[app_mps_contact_actions],
+[app_mps_contact_call_actions] {
 	gap: 12px;
+	flex-wrap: wrap;
 }
 
+[app_mps_contact_phone],
+[app_mps_contact_email],
 [app_mps_contact_telegram],
+[app_mps_contact_call_phone],
+[app_mps_contact_call_email],
 [app_mps_contact_call_link] {
 	display: inline-flex;
 	align-items: center;
 	padding: 14px 20px;
-	background: #f6c858;
-	color: #142630;
 	font-weight: 800;
 	text-decoration: none;
 	border-radius: 5px;
 	align-self: flex-start;
 }
+
+[app_mps_contact_telegram],
+[app_mps_contact_call_link] {
+	background: #f6c858;
+	color: #142630;
+}
+
+[app_mps_contact_phone],
+[app_mps_contact_email],
+[app_mps_contact_call_phone],
+[app_mps_contact_call_email] {
+	background: transparent;
+	color: #ffd67a;
+	border: 1px solid rgba(255, 214, 122, 0.45);
+}
+
+/* hover / active — shared in app/mps/mps.view.css */
 
 [app_mps_contact_prep] {
 	padding: 72px 0 96px;
@@ -147,7 +168,11 @@
 	[app_mps_contact_prep_box] {
 		width: calc(100% - 36px);
 	}
+	[app_mps_contact_phone],
+	[app_mps_contact_email],
 	[app_mps_contact_telegram],
+	[app_mps_contact_call_phone],
+	[app_mps_contact_call_email],
 	[app_mps_contact_call_link] {
 		width: 100%;
 		justify-content: center;

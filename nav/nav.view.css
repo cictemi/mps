@@ -95,9 +95,7 @@
 	border-radius: 5px;
 }
 
-[app_mps_nav_cta]:hover {
-	filter: brightness(1.05);
-}
+/* hover / active — shared in app/mps/mps.view.css */
 
 @media (max-width: 900px) {
 	[app_mps_nav_wrap] {

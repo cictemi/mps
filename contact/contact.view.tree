@@ -21,6 +21,16 @@ $app_mps_contact $mol_view
 									uri_toggle \https://t.me/Sunandmoon201
 									relation \noopener noreferrer
 									title \Написать в Telegram ↗
+								<= Phone $mol_link
+									uri \tel:+74951287750
+									uri_toggle \tel:+74951287750
+									relation \noopener noreferrer
+									title \+7 (495) 128-77-50
+								<= Email $mol_link
+									uri \mailto:mail@mospromstroy.ru
+									uri_toggle \mailto:mail@mospromstroy.ru
+									relation \noopener noreferrer
+									title \mail@mospromstroy.ru
 		<= Prep $mol_view
 			sub /
 				<= Prep_box $mol_view
@@ -78,9 +88,21 @@ $app_mps_contact $mol_view
 										\Первый шаг — разговор
 								<= Call_text $mol_view
 									sub /
-										\Звоните или напишите в Telegram. После уточнения задачи согласуем дальнейшие действия и необходимую документацию.
-								<= Call_link $mol_link
-									uri \https://t.me/Sunandmoon201
-									uri_toggle \https://t.me/Sunandmoon201
-									relation \noopener noreferrer
-									title \Написать в Telegram ↗
+										\Звоните, пишите на почту или в Telegram. После уточнения задачи согласуем дальнейшие действия и необходимую документацию.
+								<= Call_actions $mol_view
+									sub /
+										<= Call_link $mol_link
+											uri \https://t.me/Sunandmoon201
+											uri_toggle \https://t.me/Sunandmoon201
+											relation \noopener noreferrer
+											title \Написать в Telegram ↗
+										<= Call_phone $mol_link
+											uri \tel:+74951287750
+											uri_toggle \tel:+74951287750
+											relation \noopener noreferrer
+											title \+7 (495) 128-77-50
+										<= Call_email $mol_link
+											uri \mailto:mail@mospromstroy.ru
+											uri_toggle \mailto:mail@mospromstroy.ru
+											relation \noopener noreferrer
+											title \mail@mospromstroy.ru
