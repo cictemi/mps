@@ -1,0 +1,264 @@
+$app_mps_home $mol_view
+	sub /
+		<= Hero $mol_view
+			sub /
+				<= Hero_image $mol_image
+					uri \./app/mps/assets/industrial-hub.webp
+					title \Архитектурная визуализация современного промышленно-логистического комплекса
+					loading \eager
+				<= Hero_shade $mol_view
+				<= Hero_body $mol_view
+					sub /
+						<= Hero_overline $mol_view
+							sub /
+								<= Hero_line $mol_view
+								\ КОНСОРЦИУМ «МОСПРОМСТРОЙ»
+						<= Hero_title $mol_view
+							dom_name \h1
+							sub /
+								\Вместе мы создаём то, что меняет мир!
+						<= Hero_lead $mol_view
+							sub /
+								\Консорциум «МосПромСтрой» объединяет компетенции строительных, проектных, инженерных, инжиниринговых и производственных компаний для реализации совместных проектов и развития территорий России. Расскажите о задаче — начнём с предметного разговора.
+						<= Hero_actions $mol_view
+							sub /
+								<= Discuss $mol_link
+									arg *
+										page \contact
+									title \Обсудить проект ↗
+								<= Join $mol_link
+									arg *
+										page \join
+									title \Представить компанию ↗
+				<= Hero_edge $mol_view
+		<= Future $mol_view
+			sub /
+				<= Future_grid $mol_view
+					sub /
+						<= Future_visual $mol_view
+							sub /
+								<= Future_image $mol_image
+									uri \./app/mps/assets/settlement-circle-svetlana.webp
+									title \Авторская схема организации пешеходных и транспортных связей поселения
+						<= Future_copy $mol_view
+							sub /
+								<= Future_overline $mol_view
+									sub /
+										\ТЕРРИТОРИИ · СООБЩЕСТВО · КООПЕРАЦИЯ · СОЗИДАНИЕ
+								<= Future_title $mol_view
+									dom_name \h2
+									sub /
+										\Будущее, в котором хочется жить.
+								<= Future_lead $mol_view
+									sub /
+										\Концепция сети современных поселений, объединяющая преимущества города, возможности сельских территорий и силу сообщества.
+								<= Future_partner $mol_view
+									sub /
+										\Международный потребительский кооператив социальных инициатив «ТройкаГрад»
+								<= Future_link $mol_link
+									arg *
+										page \future-settlements
+									title \Познакомиться с концепцией и участниками ↗
+		<= Feature $mol_view
+			sub /
+				<= Feature_grid $mol_view
+					sub /
+						<= Feature_picture $mol_view
+							sub /
+								<= Feature_image $mol_image
+									uri \./app/mps/assets/home-winter-light.webp
+									title \Загородная архитектура и пространства для жизни
+								<= Feature_label $mol_view
+									sub /
+										\АРХИТЕКТУРНАЯ КОНЦЕПЦИЯ
+						<= Feature_copy $mol_view
+							sub /
+								<= Feature_overline $mol_view
+									sub /
+										\АРХИТЕКТУРА И СРЕДА
+								<= Feature_title $mol_view
+									dom_name \h2
+									sub /
+										\Пространства, которые хочется создавать.
+								<= Feature_text $mol_view
+									sub /
+										\Индивидуальная архитектура, продуманная инженерия и внимание к жизни людей — от первого замысла до обсуждения реализации.
+								<= Feature_link $mol_link
+									arg *
+										page \dream-home
+									title \Исследовать «Дом твоей мечты» ↗
+		<= Directions $mol_view
+			sub /
+				<= Directions_box $mol_view
+					sub /
+						<= Directions_head $mol_view
+							sub /
+								<= Directions_titles $mol_view
+									sub /
+										<= Directions_title $mol_view
+											dom_name \h2
+											sub /
+												\Направления взаимодействия
+								<= Directions_note $mol_view
+									sub /
+										\От строительства и инженерных измерений до снабжения и дизайна — выбирайте профиль задачи.
+						<= Service_grid $mol_view
+							sub /
+								<= Service_build $mol_link
+									arg *
+										page \construction
+									sub /
+										<= Service_build_img $mol_image
+											uri \./app/mps/assets/industrial-factory.webp
+											title \Визуализация современного промышленного здания
+										<= Service_build_scrim $mol_view
+										<= Service_build_content $mol_view
+											sub /
+												<= Service_build_num $mol_view
+													sub /
+														\01 / СТРОИТЕЛЬСТВО
+												<= Service_build_name $mol_view
+													dom_name \strong
+													sub /
+														\Строительство
+												<= Service_build_desc $mol_view
+													sub /
+														\Дома, промышленные, коммерческие и быстровозводимые здания
+								<= Service_prep $mol_link
+									arg *
+										page \directions
+									sub /
+										<= Service_prep_img $mol_image
+											uri \./app/mps/assets/demolition-preparation.webp
+											title \Здание, подготовленное к демонтажу
+										<= Service_prep_scrim $mol_view
+										<= Service_prep_content $mol_view
+											sub /
+												<= Service_prep_num $mol_view
+													sub /
+														\02 / ПОДГОТОВКА И ОБЕСПЕЧЕНИЕ
+												<= Service_prep_name $mol_view
+													dom_name \strong
+													sub /
+														\Подготовка и обеспечение
+												<= Service_prep_desc $mol_view
+													sub /
+														\Демонтаж, бетон, поставки и комплектация
+								<= Service_design $mol_link
+									arg *
+										page \directions
+									sub /
+										<= Service_design_img $mol_image
+											uri \./app/mps/assets/drone-scan.webp
+											title \Визуализация цифрового обследования территории беспилотником
+										<= Service_design_scrim $mol_view
+										<= Service_design_content $mol_view
+											sub /
+												<= Service_design_num $mol_view
+													sub /
+														\03 / ПРОЕКТИРОВАНИЕ
+												<= Service_design_name $mol_view
+													dom_name \strong
+													sub /
+														\Проектирование и визуализация
+												<= Service_design_desc $mol_view
+													sub /
+														\3D-сканирование, геодезия, инженерные и инжиниринговые решения, макеты
+								<= Service_interior $mol_link
+									arg *
+										page \interior-design
+									sub /
+										<= Service_interior_img $mol_image
+											uri \./app/mps/assets/interior-lounge.webp
+											title \Современное интерьерное пространство
+										<= Service_interior_scrim $mol_view
+										<= Service_interior_content $mol_view
+											sub /
+												<= Service_interior_num $mol_view
+													sub /
+														\04 / ДИЗАЙН
+												<= Service_interior_name $mol_view
+													dom_name \strong
+													sub /
+														\Дизайн помещений
+												<= Service_interior_desc $mol_view
+													sub /
+														\Частные и коммерческие интерьеры
+		<= Path $mol_view
+			sub /
+				<= Path_box $mol_view
+					sub /
+						<= Path_head $mol_view
+							sub /
+								<= Path_titles $mol_view
+									sub /
+										<= Path_overline $mol_view
+											sub /
+												\СОТРУДНИЧЕСТВО
+										<= Path_title $mol_view
+											dom_name \h2
+											sub /
+												\От запроса до договора — понятные этапы
+								<= Path_note $mol_view
+									sub /
+										\Простой маршрут от первого разговора к согласованному формату работы.
+						<= Steps $mol_view
+							sub /
+								<= Step1 $mol_view
+									sub /
+										<= Step1_num $mol_view
+											sub /
+												\01
+										<= Step1_title $mol_view
+											dom_name \h3
+											sub /
+												\Разбираемся в задаче
+										<= Step1_text $mol_view
+											sub /
+												\Вы рассказываете о назначении объекта, площадке, сроках и исходных данных.
+								<= Step2 $mol_view
+									sub /
+										<= Step2_num $mol_view
+											sub /
+												\02
+										<= Step2_title $mol_view
+											dom_name \h3
+											sub /
+												\Готовим решение
+										<= Step2_text $mol_view
+											sub /
+												\Определяем состав работ, необходимые компетенции и следующий этап подготовки предложения.
+								<= Step3 $mol_view
+									sub /
+										<= Step3_num $mol_view
+											sub /
+												\03
+										<= Step3_title $mol_view
+											dom_name \h3
+											sub /
+												\Согласуем договор
+										<= Step3_text $mol_view
+											sub /
+												\Согласуем состав работ, этапы, цену, сроки и ответственность в договоре.
+		<= Final $mol_view
+			sub /
+				<= Final_grid $mol_view
+					sub /
+						<= Final_copy $mol_view
+							sub /
+								<= Final_overline $mol_view
+									sub /
+										\СЛЕДУЮЩИЙ ШАГ
+								<= Final_title $mol_view
+									dom_name \h2
+									sub /
+										\Начнём с вашей задачи.
+								<= Final_text $mol_view
+									sub /
+										\Кратко опишите задачу — подскажем, какие данные нужны для следующего шага. Для первого обращения достаточно нескольких фактов об объекте.
+						<= Final_actions $mol_view
+							sub /
+								<= Final_discuss $mol_link
+									arg *
+										page \contact
+									title \Перейти к обсуждению проекта ↗

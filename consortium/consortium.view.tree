@@ -1,0 +1,264 @@
+$app_mps_consortium $mol_view
+	sub /
+		<= Hero $mol_view
+			sub /
+				<= Hero_box $mol_view
+					sub /
+						<= Hero_main $mol_view
+							sub /
+								<= Back $mol_link
+									arg *
+										page \home
+									title \Главная / Консорциум
+								<= Kicker $mol_view
+									sub /
+										\МОСПРОМСТРОЙ · СТРОИТЕЛЬНЫЙ КОНСОРЦИУМ
+								<= Title $mol_view
+									dom_name \h1
+									sub /
+										\Вместе мы создаём то, что меняет мир!
+								<= Lead $mol_view
+									sub /
+										\Объединяем руководителей строительных, проектных и производственных компаний, чтобы находить новые возможности, создавать совместные проекты и развивать территории России.
+								<= Actions $mol_view
+									sub /
+										<= Manifest_jump $mol_link
+											uri \#manifest
+											uri_toggle \#manifest
+											title \Открыть манифест
+										<= Benefits_jump $mol_link
+											uri \#benefits
+											uri_toggle \#benefits
+											title \Зачем объединяться?
+						<= Aside $mol_view
+							sub /
+								<= Aside_label $mol_view
+									sub /
+										\НАША ИДЕЯ
+								<= Aside_text $mol_view
+									dom_name \strong
+									sub /
+										\Сильные компании. Общие возможности. Единое управление.
+								<= Aside_note $mol_view
+									sub /
+										\Самостоятельность каждого · результат вместе
+		<= Benefits $mol_view
+			attr *
+				^
+				id \benefits
+			sub /
+				<= Benefits_box $mol_view
+					sub /
+						<= Benefits_eyebrow $mol_view
+							sub /
+								\Интерес руководителя
+						<= Benefits_title $mol_view
+							dom_name \h2
+							sub /
+								\Что меняется, когда мы сотрудничаем?
+						<= Cards $mol_view
+							sub /
+								<= Card1 $mol_view
+									sub /
+										<= Card1_num $mol_view
+											sub /
+												\01
+										<= Card1_title $mol_view
+											dom_name \h3
+											sub /
+												\Проекты крупнее
+										<= Card1_text $mol_view
+											sub /
+												\Объединяем компетенции и ресурсы для задач, которые трудно взять одной компании.
+								<= Card2 $mol_view
+									sub /
+										<= Card2_num $mol_view
+											sub /
+												\02
+										<= Card2_title $mol_view
+											dom_name \h3
+											sub /
+												\Решения быстрее
+										<= Card2_text $mol_view
+											sub /
+												\Обсуждаем вопросы с руководителями, которые уже прошли похожий путь.
+								<= Card3 $mol_view
+									sub /
+										<= Card3_num $mol_view
+											sub /
+												\03
+										<= Card3_title $mol_view
+											dom_name \h3
+											sub /
+												\Бизнес сильнее
+										<= Card3_text $mol_view
+											sub /
+												\Новые связи, обмен опытом и общие инициативы — с сохранением самостоятельности.
+						<= Line $mol_view
+							sub /
+								\Мы соперничаем качеством решений и исполнения, а не снижением цены.
+		<= Manifest $mol_view
+			attr *
+				^
+				id \manifest
+			sub /
+				<= Manifest_box $mol_view
+					sub /
+						<= Manifest_eyebrow $mol_view
+							sub /
+								\Идея, которой больше двух столетий
+						<= Manifest_title $mol_view
+							dom_name \h2
+							sub /
+								\Почему люди продолжают объединяться?
+						<= Manifest_lead $mol_view
+							sub /
+								\Когда-то ремесленники складывали средства, чтобы вместе получить то, что одному было недоступно. Сегодня руководители компаний объединяют опыт, производство, технологии и управленческие решения.
+						<= Manifest_tease $mol_view
+							sub /
+								\В 1761 году шотландские ткачи создали одно из ранних документированных кооперативных объединений. В 1844 году Рочдейлские пионеры заложили основы современного кооперативного движения. А сама практика совместного труда возникла задолго до этих дат.
+						<= Manifest_body $mol_expander
+							title \Прочитать манифест консорциума «МосПромСтрой»
+							content /
+								<= Manifest_content $mol_view
+									sub /
+										<= M1 $mol_view
+											sub /
+												\Мы верим, что самостоятельность и сотрудничество усиливают друг друга. У каждой компании есть собственный опыт, команда, производственные возможности и репутация. Объединяясь, мы превращаем отдельные пальцы в сильную руку: каждый сохраняет свою роль, а вместе мы способны на большее.
+										<= M2 $mol_view
+											sub /
+												\История кооперации учит простому: люди и предприятия, которые находят общую задачу и умеют договариваться, получают новые возможности. Для нас это современный подход к строительству и управлению проектами.
+										<= M3 $mol_view
+											sub /
+												\Мы объединяем строительные компании и кооперативы, проектные бюро, инженерные, инжиниринговые и производственные организации, собственников земли и тех, кто видит будущее территорий.
+										<= M4 $mol_view
+											sub /
+												\Наша цель — развивать территории России: строить дома и поселения, производственные объекты, инженерную и общественную инфраструктуру.
+										<= M5 $mol_view
+											sub /
+												\Сотрудничество требует ясных правил. Поэтому мы развиваем единый центр координации: ответственность по договору, подбор компетенций, согласованные сроки, бюджет, контроль этапов и качества.
+										<= M6 $mol_view
+											sub /
+												\Нам важны не случайные контакты, а долгосрочные деловые отношения. Мы приглашаем руководителей компаний, которые готовы не только получать возможности, но и создавать их для других участников.
+										<= Manifest_cta $mol_view
+											sub /
+												<= Manifest_cta_title $mol_view
+													dom_name \strong
+													sub /
+														\Узнал в этом подходе себя?
+												<= Manifest_cta_text $mol_view
+													sub /
+														\Представь компанию. Первое знакомство — разговор о твоих задачах, опыте и взаимных интересах.
+												<= Manifest_join $mol_link
+													arg *
+														page \join
+													title \Представить свою компанию
+												<= Manifest_tg $mol_link
+													uri \https://t.me/Sunandmoon201
+													uri_toggle \https://t.me/Sunandmoon201
+													relation \noopener noreferrer
+													title \Или обсудить лично в Telegram
+										<= Manifest_end $mol_view
+											sub /
+												\Свет знаний расширяет возможности.
+		<= Management $mol_view
+			sub /
+				<= Management_box $mol_view
+					sub /
+						<= Management_copy $mol_view
+							sub /
+								<= Management_eyebrow $mol_view
+									sub /
+										\Для заказчика
+								<= Management_title $mol_view
+									dom_name \h2
+									sub /
+										\Много исполнителей. Один центр управления.
+								<= Management_text $mol_view
+									sub /
+										\МосПромСтрой формирует пул компетентных компаний и выстраивает взаимодействие под конкретный строительный проект. Заказчик обращается в единый центр, а не собирает исполнителей по отдельности.
+								<= Management_note $mol_view
+									sub /
+										\Модель работы: договор с уполномоченной компанией МосПромСтрой, распределение задач между участниками, управление графиком, бюджетом и качеством.
+								<= Management_link $mol_link
+									arg *
+										page \contact
+									title \Обсудить строительный проект →
+						<= Flow $mol_view
+							sub /
+								<= Flow1 $mol_view
+									sub /
+										<= Flow1_num $mol_view
+											sub /
+												\01
+										<= Flow1_text $mol_view
+											sub /
+												\Принимаем задачу
+								<= Flow2 $mol_view
+									sub /
+										<= Flow2_num $mol_view
+											sub /
+												\02
+										<= Flow2_text $mol_view
+											sub /
+												\Формируем команду
+								<= Flow3 $mol_view
+									sub /
+										<= Flow3_num $mol_view
+											sub /
+												\03
+										<= Flow3_text $mol_view
+											sub /
+												\Планируем и координируем
+								<= Flow4 $mol_view
+									sub /
+										<= Flow4_num $mol_view
+											sub /
+												\04
+										<= Flow4_text $mol_view
+											sub /
+												\Контролируем исполнение
+		<= Next $mol_view
+			sub /
+				<= Next_box $mol_view
+					sub /
+						<= Next_copy $mol_view
+							sub /
+								<= Next_eyebrow $mol_view
+									sub /
+										\С чего начинается участие
+								<= Next_title $mol_view
+									dom_name \h2
+									sub /
+										\Не заявка на вступление. Сначала знакомство.
+								<= Next_text $mol_view
+									sub /
+										\Расскажи о своей компании, специализации и целях. Мы обсудим, где наши возможности дополняют друг друга. Затем определим формат сотрудничества и совместные проекты.
+								<= Next_actions $mol_view
+									sub /
+										<= Next_join $mol_link
+											arg *
+												page \join
+											title \Представить компанию
+										<= Next_partners $mol_link
+											arg *
+												page \partners
+											title \Условия сотрудничества
+						<= Next_image $mol_image
+							uri \./app/mps/assets/consortium-team-meeting.webp
+							title \Встреча представителей строительных компетенций
+		<= End $mol_view
+			sub /
+				<= End_box $mol_view
+					sub /
+						<= End_title $mol_view
+							dom_name \h2
+							sub /
+								\Будущее территорий строят те, кто умеет действовать вместе.
+						<= End_text $mol_view
+							sub /
+								\Приглашаем строительные, проектные, инженерные, инжиниринговые и производственные компании к первому разговору.
+						<= End_join $mol_link
+							arg *
+								page \join
+							title \Начать знакомство

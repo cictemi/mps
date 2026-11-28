@@ -1,0 +1,19 @@
+$app_mps $mol_view
+	plugins /
+		<= Theme $mol_theme_auto
+	sub /
+		<= Nav $app_mps_nav
+			page <= page \
+			contact <= contact \rotan
+		<= Screen $mol_view
+			sub <= body /
+		<= Foot $app_mps_foot
+			contact <= contact \rotan
+	Home $app_mps_home
+	Directions $app_mps_directions
+	Consortium $app_mps_consortium
+	Contact $app_mps_contact
+	Doc $app_mps_doc
+		page_id <= page \
+	page \
+	contact \rotan

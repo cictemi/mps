@@ -1,0 +1,343 @@
+[app_mps_directions] {
+	flex-direction: column;
+	width: 100%;
+}
+
+[app_mps_directions_head] {
+	background: #0d2735;
+	color: #fff;
+	padding: 72px 0 56px;
+}
+
+[app_mps_directions_head_box],
+[app_mps_directions_jump_box],
+[app_mps_directions_build_box],
+[app_mps_directions_prep_box],
+[app_mps_directions_eng_box],
+[app_mps_directions_int_box],
+[app_mps_directions_bridge_box] {
+	width: min(1320px, calc(100% - 64px));
+	margin: 0 auto;
+	flex-direction: column;
+}
+
+[app_mps_directions_eyebrow],
+[app_mps_directions_bridge_eyebrow] {
+	font-size: 12px;
+	letter-spacing: 0.16em;
+	font-weight: 800;
+	color: #ffd67a;
+	margin: 0 0 18px;
+}
+
+[app_mps_directions_title] {
+	margin: 0 0 18px;
+	font-size: clamp(32px, 4vw, 52px);
+	letter-spacing: -0.04em;
+	line-height: 1.12;
+	font-weight: 750;
+	max-width: 18em;
+}
+
+[app_mps_directions_lead] {
+	max-width: 46rem;
+	color: #d5e2e8;
+	font-size: 18px;
+	line-height: 1.65;
+	margin: 0 0 28px;
+}
+
+[app_mps_directions_actions],
+[app_mps_directions_bridge_actions] {
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+[app_mps_directions_discuss],
+[app_mps_directions_bridge_discuss] {
+	display: inline-flex;
+	align-items: center;
+	padding: 14px 20px;
+	background: #f6c858;
+	color: #142630;
+	font-weight: 800;
+	text-decoration: none;
+	border-radius: 5px;
+}
+
+[app_mps_directions_telegram],
+[app_mps_directions_bridge_cons] {
+	display: inline-flex;
+	align-items: center;
+	padding: 14px 20px;
+	border: 1px solid #ffffff8c;
+	color: #fff;
+	font-weight: 700;
+	text-decoration: none;
+	border-radius: 5px;
+}
+
+[app_mps_directions_bridge_cons] {
+	border-color: #10263555;
+	color: #102635;
+	background: #fff;
+}
+
+[app_mps_directions_jump] {
+	padding: 28px 0;
+	background: #fff;
+}
+
+[app_mps_directions_jump_intro] {
+	color: #65757a;
+	margin: 0 0 14px;
+}
+
+[app_mps_directions_jumps] {
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+[app_mps_directions_jump_build],
+[app_mps_directions_jump_prep],
+[app_mps_directions_jump_eng],
+[app_mps_directions_jump_int] {
+	padding: 10px 14px;
+	background: #f3f4f1;
+	color: #102635;
+	text-decoration: none;
+	font-weight: 700;
+	font-size: 14px;
+	border-radius: 4px;
+}
+
+[app_mps_directions_build],
+[app_mps_directions_eng] {
+	padding: 56px 0;
+	background: #fff;
+}
+
+[app_mps_directions_prep],
+[app_mps_directions_int] {
+	padding: 56px 0;
+	background: #f3f4f1;
+}
+
+[app_mps_directions_build_head],
+[app_mps_directions_prep_head],
+[app_mps_directions_eng_head],
+[app_mps_directions_int_head] {
+	gap: 18px;
+	align-items: flex-start;
+	margin: 0 0 28px;
+}
+
+[app_mps_directions_build_num],
+[app_mps_directions_prep_num],
+[app_mps_directions_eng_num],
+[app_mps_directions_int_num] {
+	font-size: 28px;
+	font-weight: 800;
+	color: #ae842a;
+	flex: none;
+	min-width: 2.2em;
+}
+
+[app_mps_directions_build_titles],
+[app_mps_directions_prep_titles],
+[app_mps_directions_eng_titles],
+[app_mps_directions_int_titles] {
+	flex-direction: column;
+	gap: 10px;
+}
+
+[app_mps_directions_build_title],
+[app_mps_directions_prep_title],
+[app_mps_directions_eng_title],
+[app_mps_directions_int_title],
+[app_mps_directions_bridge_title] {
+	margin: 0;
+	font-size: clamp(28px, 3vw, 40px);
+	letter-spacing: -0.035em;
+	font-weight: 750;
+	color: #102635;
+}
+
+[app_mps_directions_build_text],
+[app_mps_directions_prep_text],
+[app_mps_directions_eng_text],
+[app_mps_directions_int_text],
+[app_mps_directions_bridge_text] {
+	color: #54656a;
+	font-size: 17px;
+	line-height: 1.65;
+	max-width: 48rem;
+}
+
+[app_mps_directions_build_cards],
+[app_mps_directions_prep_cards],
+[app_mps_directions_eng_cards],
+[app_mps_directions_int_cards] {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+[app_mps_directions_prep_cards],
+[app_mps_directions_eng_cards] {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+[app_mps_directions_int_cards] {
+	grid-template-columns: minmax(0, 1fr);
+	max-width: 640px;
+}
+
+[app_mps_directions_card_fast],
+[app_mps_directions_card_home],
+[app_mps_directions_card_ind],
+[app_mps_directions_card_com],
+[app_mps_directions_card_demo],
+[app_mps_directions_card_concrete],
+[app_mps_directions_card_supply],
+[app_mps_directions_card_scan],
+[app_mps_directions_card_eng],
+[app_mps_directions_card_models],
+[app_mps_directions_card_int] {
+	flex-direction: column;
+	background: #fff;
+	border-radius: 8px;
+	overflow: hidden;
+	text-decoration: none;
+	color: #102635;
+	box-shadow: 0 1px 0 #10263512;
+}
+
+[app_mps_directions_card_fast_img],
+[app_mps_directions_card_home_img],
+[app_mps_directions_card_ind_img],
+[app_mps_directions_card_com_img],
+[app_mps_directions_card_demo_img],
+[app_mps_directions_card_concrete_img],
+[app_mps_directions_card_supply_img],
+[app_mps_directions_card_scan_img],
+[app_mps_directions_card_eng_img],
+[app_mps_directions_card_models_img],
+[app_mps_directions_card_int_img] {
+	width: 100%;
+	height: 180px;
+	object-fit: cover;
+}
+
+[app_mps_directions_card_fast_body],
+[app_mps_directions_card_home_body],
+[app_mps_directions_card_ind_body],
+[app_mps_directions_card_com_body],
+[app_mps_directions_card_demo_body],
+[app_mps_directions_card_concrete_body],
+[app_mps_directions_card_supply_body],
+[app_mps_directions_card_scan_body],
+[app_mps_directions_card_eng_body],
+[app_mps_directions_card_models_body],
+[app_mps_directions_card_int_body] {
+	flex-direction: column;
+	padding: 18px 18px 20px;
+	gap: 8px;
+}
+
+[app_mps_directions_card_fast_title],
+[app_mps_directions_card_home_title],
+[app_mps_directions_card_ind_title],
+[app_mps_directions_card_com_title],
+[app_mps_directions_card_demo_title],
+[app_mps_directions_card_concrete_title],
+[app_mps_directions_card_supply_title],
+[app_mps_directions_card_scan_title],
+[app_mps_directions_card_eng_title],
+[app_mps_directions_card_models_title],
+[app_mps_directions_card_int_title] {
+	margin: 0;
+	font-size: 18px;
+	letter-spacing: -0.02em;
+}
+
+[app_mps_directions_card_fast_text],
+[app_mps_directions_card_home_text],
+[app_mps_directions_card_ind_text],
+[app_mps_directions_card_com_text],
+[app_mps_directions_card_demo_text],
+[app_mps_directions_card_concrete_text],
+[app_mps_directions_card_supply_text],
+[app_mps_directions_card_scan_text],
+[app_mps_directions_card_eng_text],
+[app_mps_directions_card_models_text],
+[app_mps_directions_card_int_text] {
+	color: #65757a;
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+[app_mps_directions_card_fast_more],
+[app_mps_directions_card_home_more],
+[app_mps_directions_card_ind_more],
+[app_mps_directions_card_com_more],
+[app_mps_directions_card_demo_more],
+[app_mps_directions_card_concrete_more],
+[app_mps_directions_card_supply_more],
+[app_mps_directions_card_scan_more],
+[app_mps_directions_card_eng_more],
+[app_mps_directions_card_models_more],
+[app_mps_directions_card_int_more] {
+	color: #ae842a;
+	font-weight: 800;
+	font-size: 13px;
+	margin-top: 6px;
+}
+
+[app_mps_directions_bridge] {
+	padding: 72px 0;
+	background: #0d2735;
+	color: #fff;
+}
+
+[app_mps_directions_bridge_title] {
+	color: #fff;
+	max-width: 16em;
+	margin: 0 0 18px;
+}
+
+[app_mps_directions_bridge_text] {
+	color: #c9d7dd;
+	margin: 0 0 28px;
+}
+
+@media (max-width: 950px) {
+	[app_mps_directions_build_cards],
+	[app_mps_directions_prep_cards],
+	[app_mps_directions_eng_cards] {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 650px) {
+	[app_mps_directions_head_box],
+	[app_mps_directions_jump_box],
+	[app_mps_directions_build_box],
+	[app_mps_directions_prep_box],
+	[app_mps_directions_eng_box],
+	[app_mps_directions_int_box],
+	[app_mps_directions_bridge_box] {
+		width: calc(100% - 36px);
+	}
+	[app_mps_directions_actions],
+	[app_mps_directions_bridge_actions] {
+		flex-direction: column;
+	}
+	[app_mps_directions_discuss],
+	[app_mps_directions_telegram],
+	[app_mps_directions_bridge_discuss],
+	[app_mps_directions_bridge_cons] {
+		width: 100%;
+		justify-content: center;
+	}
+}

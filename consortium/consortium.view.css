@@ -1,0 +1,376 @@
+[app_mps_consortium] {
+	flex-direction: column;
+	width: 100%;
+}
+
+[app_mps_consortium_hero] {
+	background: #0d2735;
+	color: #fff;
+	padding: 64px 0 72px;
+}
+
+[app_mps_consortium_hero_box],
+[app_mps_consortium_benefits_box],
+[app_mps_consortium_manifest_box],
+[app_mps_consortium_management_box],
+[app_mps_consortium_next_box],
+[app_mps_consortium_end_box] {
+	width: min(1320px, calc(100% - 64px));
+	margin: 0 auto;
+}
+
+[app_mps_consortium_hero_box] {
+	display: grid;
+	grid-template-columns: 1.4fr 0.8fr;
+	gap: 40px;
+	align-items: stretch;
+}
+
+[app_mps_consortium_hero_main],
+[app_mps_consortium_aside],
+[app_mps_consortium_benefits_box],
+[app_mps_consortium_manifest_box],
+[app_mps_consortium_management_copy],
+[app_mps_consortium_next_copy],
+[app_mps_consortium_end_box] {
+	flex-direction: column;
+}
+
+[app_mps_consortium_back] {
+	color: #ffd67a;
+	text-decoration: none;
+	font-size: 13px;
+	font-weight: 700;
+	margin: 0 0 18px;
+	align-self: flex-start;
+}
+
+[app_mps_consortium_kicker],
+[app_mps_consortium_benefits_eyebrow],
+[app_mps_consortium_manifest_eyebrow],
+[app_mps_consortium_management_eyebrow],
+[app_mps_consortium_next_eyebrow] {
+	font-size: 12px;
+	letter-spacing: 0.16em;
+	font-weight: 800;
+	color: #ffd67a;
+	margin: 0 0 16px;
+}
+
+[app_mps_consortium_benefits_eyebrow],
+[app_mps_consortium_manifest_eyebrow],
+[app_mps_consortium_management_eyebrow],
+[app_mps_consortium_next_eyebrow] {
+	color: #a17b28;
+}
+
+[app_mps_consortium_title] {
+	margin: 0 0 18px;
+	font-size: clamp(34px, 4.2vw, 58px);
+	letter-spacing: -0.045em;
+	line-height: 1.1;
+	font-weight: 750;
+	max-width: 14em;
+}
+
+[app_mps_consortium_lead] {
+	max-width: 40rem;
+	color: #d5e2e8;
+	font-size: 18px;
+	line-height: 1.65;
+	margin: 0 0 28px;
+}
+
+[app_mps_consortium_actions],
+[app_mps_consortium_next_actions] {
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+[app_mps_consortium_manifest_jump],
+[app_mps_consortium_next_join],
+[app_mps_consortium_manifest_join],
+[app_mps_consortium_end_join] {
+	display: inline-flex;
+	align-items: center;
+	padding: 14px 20px;
+	background: #f6c858;
+	color: #142630;
+	font-weight: 800;
+	text-decoration: none;
+	border-radius: 5px;
+}
+
+[app_mps_consortium_benefits_jump],
+[app_mps_consortium_next_partners] {
+	display: inline-flex;
+	align-items: center;
+	padding: 14px 20px;
+	border: 1px solid #ffffff8c;
+	color: #fff;
+	font-weight: 700;
+	text-decoration: none;
+	border-radius: 5px;
+}
+
+[app_mps_consortium_next_partners] {
+	border-color: #10263555;
+	color: #102635;
+}
+
+[app_mps_consortium_aside] {
+	background: #123344;
+	border-radius: 8px;
+	padding: 28px;
+	justify-content: center;
+	gap: 14px;
+}
+
+[app_mps_consortium_aside_label] {
+	font-size: 11px;
+	letter-spacing: 0.14em;
+	font-weight: 800;
+	color: #ffd67a;
+}
+
+[app_mps_consortium_aside_text] {
+	font-size: 28px;
+	line-height: 1.25;
+	letter-spacing: -0.03em;
+}
+
+[app_mps_consortium_aside_note] {
+	color: #9eb3bc;
+	font-size: 14px;
+}
+
+[app_mps_consortium_benefits],
+[app_mps_consortium_management] {
+	padding: 72px 0;
+	background: #fff;
+}
+
+[app_mps_consortium_manifest],
+[app_mps_consortium_next] {
+	padding: 72px 0;
+	background: #f3f4f1;
+}
+
+[app_mps_consortium_benefits_title],
+[app_mps_consortium_manifest_title],
+[app_mps_consortium_management_title],
+[app_mps_consortium_next_title],
+[app_mps_consortium_end_title] {
+	margin: 0 0 24px;
+	font-size: clamp(28px, 3vw, 42px);
+	letter-spacing: -0.035em;
+	font-weight: 750;
+	color: #102635;
+	max-width: 16em;
+}
+
+[app_mps_consortium_cards] {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 16px;
+	margin: 0 0 24px;
+}
+
+[app_mps_consortium_card1],
+[app_mps_consortium_card2],
+[app_mps_consortium_card3] {
+	flex-direction: column;
+	padding: 24px;
+	background: #f7f7f4;
+	border-top: 3px solid #d4ac50;
+	gap: 10px;
+}
+
+[app_mps_consortium_card1_num],
+[app_mps_consortium_card2_num],
+[app_mps_consortium_card3_num] {
+	font-weight: 800;
+	color: #ae842a;
+}
+
+[app_mps_consortium_card1_title],
+[app_mps_consortium_card2_title],
+[app_mps_consortium_card3_title] {
+	margin: 0;
+	font-size: 22px;
+}
+
+[app_mps_consortium_card1_text],
+[app_mps_consortium_card2_text],
+[app_mps_consortium_card3_text],
+[app_mps_consortium_manifest_lead],
+[app_mps_consortium_manifest_tease],
+[app_mps_consortium_management_text],
+[app_mps_consortium_management_note],
+[app_mps_consortium_next_text],
+[app_mps_consortium_end_text],
+[app_mps_consortium_m1],
+[app_mps_consortium_m2],
+[app_mps_consortium_m3],
+[app_mps_consortium_m4],
+[app_mps_consortium_m5],
+[app_mps_consortium_m6] {
+	color: #54656a;
+	font-size: 16px;
+	line-height: 1.65;
+}
+
+[app_mps_consortium_line] {
+	font-weight: 700;
+	color: #102635;
+}
+
+[app_mps_consortium_manifest_box] {
+	max-width: 820px;
+	margin-left: auto;
+	margin-right: auto;
+	flex-direction: column;
+}
+
+[app_mps_consortium_manifest_lead] {
+	margin: 0 0 16px;
+	font-size: 18px;
+}
+
+[app_mps_consortium_manifest_tease] {
+	margin: 0 0 24px;
+}
+
+[app_mps_consortium_manifest_content] {
+	flex-direction: column;
+	gap: 14px;
+	padding: 8px 0 0;
+}
+
+[app_mps_consortium_manifest_cta] {
+	flex-direction: column;
+	gap: 10px;
+	padding: 20px;
+	background: #fff;
+	border-radius: 6px;
+	margin-top: 8px;
+}
+
+[app_mps_consortium_manifest_tg] {
+	color: #ae842a;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+[app_mps_consortium_manifest_end] {
+	font-weight: 800;
+	color: #102635;
+	margin-top: 8px;
+}
+
+[app_mps_consortium_management_box],
+[app_mps_consortium_next_box] {
+	display: grid;
+	grid-template-columns: 1.1fr 0.9fr;
+	gap: 40px;
+	align-items: center;
+}
+
+[app_mps_consortium_management_link] {
+	color: #173241;
+	font-weight: 800;
+	text-decoration: none;
+	border-bottom: 2px solid #dbb056;
+	padding-bottom: 6px;
+	align-self: flex-start;
+	margin-top: 18px;
+}
+
+[app_mps_consortium_flow] {
+	flex-direction: column;
+	gap: 12px;
+}
+
+[app_mps_consortium_flow1],
+[app_mps_consortium_flow2],
+[app_mps_consortium_flow3],
+[app_mps_consortium_flow4] {
+	align-items: center;
+	gap: 16px;
+	padding: 18px 20px;
+	background: #f3f4f1;
+	border-radius: 6px;
+}
+
+[app_mps_consortium_flow1_num],
+[app_mps_consortium_flow2_num],
+[app_mps_consortium_flow3_num],
+[app_mps_consortium_flow4_num] {
+	font-weight: 800;
+	color: #ae842a;
+	min-width: 2em;
+}
+
+[app_mps_consortium_flow1_text],
+[app_mps_consortium_flow2_text],
+[app_mps_consortium_flow3_text],
+[app_mps_consortium_flow4_text] {
+	font-weight: 700;
+	color: #102635;
+}
+
+[app_mps_consortium_next_image] {
+	width: 100%;
+	height: 360px;
+	object-fit: cover;
+	border-radius: 8px;
+}
+
+[app_mps_consortium_end] {
+	background: #0d2735;
+	color: #fff;
+	padding: 72px 0;
+}
+
+[app_mps_consortium_end_title] {
+	color: #fff;
+	max-width: 14em;
+}
+
+[app_mps_consortium_end_text] {
+	color: #c9d7dd;
+	margin: 0 0 24px;
+	max-width: 40rem;
+}
+
+@media (max-width: 950px) {
+	[app_mps_consortium_hero_box],
+	[app_mps_consortium_management_box],
+	[app_mps_consortium_next_box],
+	[app_mps_consortium_cards] {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 650px) {
+	[app_mps_consortium_hero_box],
+	[app_mps_consortium_benefits_box],
+	[app_mps_consortium_manifest_box],
+	[app_mps_consortium_management_box],
+	[app_mps_consortium_next_box],
+	[app_mps_consortium_end_box] {
+		width: calc(100% - 36px);
+	}
+	[app_mps_consortium_actions],
+	[app_mps_consortium_next_actions] {
+		flex-direction: column;
+	}
+	[app_mps_consortium_manifest_jump],
+	[app_mps_consortium_benefits_jump],
+	[app_mps_consortium_next_join],
+	[app_mps_consortium_next_partners],
+	[app_mps_consortium_end_join] {
+		width: 100%;
+		justify-content: center;
+	}
+}

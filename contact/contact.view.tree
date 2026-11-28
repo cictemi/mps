@@ -1,0 +1,86 @@
+$app_mps_contact $mol_view
+	sub /
+		<= Hero $mol_view
+			sub /
+				<= Hero_box $mol_view
+					sub /
+						<= Label $mol_view
+							sub /
+								\Контакт и деловое предложение
+						<= Title $mol_view
+							dom_name \h1
+							sub /
+								\Расскажите о вашей задаче
+						<= Lead $mol_view
+							sub /
+								\Строительство, проектирование, инженерные измерения, снабжение или развитие территории. Для первого разговора достаточно описания задачи, региона и желаемых сроков.
+						<= Actions $mol_view
+							sub /
+								<= Telegram $mol_link
+									uri \https://t.me/Sunandmoon201
+									uri_toggle \https://t.me/Sunandmoon201
+									relation \noopener noreferrer
+									title \Написать в Telegram ↗
+		<= Prep $mol_view
+			sub /
+				<= Prep_box $mol_view
+					sub /
+						<= Kicker $mol_view
+							sub /
+								\ДЛЯ БЫСТРОГО СТАРТА
+						<= Prep_title $mol_view
+							dom_name \h2
+							sub /
+								\Что подготовить к первому разговору
+						<= Grid $mol_view
+							sub /
+								<= Item1 $mol_view
+									sub /
+										<= Item1_num $mol_view
+											sub /
+												\01
+										<= Item1_title $mol_view
+											dom_name \h3
+											sub /
+												\Какая задача?
+										<= Item1_text $mol_view
+											sub /
+												\Назначение объекта или вид услуги, примерная площадь или объём работ. Готовый проект для первого разговора необязателен.
+								<= Item2 $mol_view
+									sub /
+										<= Item2_num $mol_view
+											sub /
+												\02
+										<= Item2_title $mol_view
+											dom_name \h3
+											sub /
+												\Где и когда?
+										<= Item2_text $mol_view
+											sub /
+												\Город или регион, наличие участка и ориентировочные сроки.
+								<= Item3 $mol_view
+									sub /
+										<= Item3_num $mol_view
+											sub /
+												\03
+										<= Item3_title $mol_view
+											dom_name \h3
+											sub /
+												\Что уже готово?
+										<= Item3_text $mol_view
+											sub /
+												\Техническое задание, чертежи, спецификация или только идея — подойдёт любой исходный этап.
+						<= Call $mol_view
+							sub /
+								<= Call_title $mol_view
+									dom_name \h3
+									sub /
+										\Первый шаг — разговор
+								<= Call_text $mol_view
+									sub /
+										\Звоните или напишите в Telegram. После уточнения задачи согласуем дальнейшие действия и необходимую документацию.
+								<= Call_link $mol_link
+									uri \https://t.me/Sunandmoon201
+									uri_toggle \https://t.me/Sunandmoon201
+									relation \noopener noreferrer
+									title \Написать в Telegram ↗

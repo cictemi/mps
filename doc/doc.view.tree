@@ -1,0 +1,231 @@
+$app_mps_doc $mol_view
+	page_id \
+	sub <= blocks /
+	Hero* $app_mps_doc_hero
+		crumb <= hero_crumb* \
+		overline <= hero_overline* \
+		title <= hero_title* \
+		lead <= hero_lead* \
+		actions <= hero_actions* /
+	Aside* $app_mps_doc_aside
+		label <= aside_label* \
+		title <= aside_title* \
+		note <= aside_note* \
+	Text* $app_mps_doc_text
+		overline <= text_overline* \
+		title <= text_title* \
+		paragraphs <= text_paragraphs* /
+	Cards* $app_mps_doc_cards
+		overline <= cards_overline* \
+		title <= cards_title* \
+		lead <= cards_lead* \
+		items <= cards_items* /
+	Steps* $app_mps_doc_steps
+		overline <= steps_overline* \
+		title <= steps_title* \
+		items <= steps_items* /
+	Media* $app_mps_doc_media
+		image <= media_image* \
+		alt <= media_alt* \
+		caption <= media_caption* \
+	Cta* $app_mps_doc_cta
+		overline <= cta_overline* \
+		title <= cta_title* \
+		text <= cta_text* \
+		actions <= cta_actions* /
+	Action* $app_mps_doc_action
+		title <= action_title* \
+		page <= action_page* \
+		href <= action_uri* \
+	Card* $app_mps_doc_card
+		title <= card_title* \
+		text <= card_text* \
+		page <= card_page* \
+		image <= card_image* \
+		more <= card_more* \
+	Step* $app_mps_doc_step
+		num <= step_num* \
+		title <= step_title* \
+		text <= step_text* \
+	Para* $mol_view
+		sub /
+			<= para_text* \
+
+$app_mps_doc_action $mol_link
+	title \
+	page \
+	href \
+
+$app_mps_doc_hero $mol_view
+	crumb \
+	overline \
+	title \
+	lead \
+	actions /$mol_view
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Crumb $mol_view
+					sub /
+						<= crumb
+				<= Overline $mol_view
+					sub /
+						<= overline
+				<= Title $mol_view
+					dom_name \h1
+					sub /
+						<= title
+				<= Lead $mol_view
+					sub /
+						<= lead
+				<= Actions $mol_view
+					sub <= actions
+
+$app_mps_doc_aside $mol_view
+	label \
+	title \
+	note \
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Panel $mol_view
+					sub /
+						<= Label $mol_view
+							sub /
+								<= label
+						<= Title $mol_view
+							dom_name \strong
+							sub /
+								<= title
+						<= Note $mol_view
+							sub /
+								<= note
+
+$app_mps_doc_text $mol_view
+	overline \
+	title \
+	paragraphs /$mol_view
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Overline $mol_view
+					sub /
+						<= overline
+				<= Title $mol_view
+					dom_name \h2
+					sub /
+						<= title
+				<= Paras $mol_view
+					sub <= paragraphs
+
+$app_mps_doc_cards $mol_view
+	overline \
+	title \
+	lead \
+	items /$mol_view
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Overline $mol_view
+					sub /
+						<= overline
+				<= Title $mol_view
+					dom_name \h2
+					sub /
+						<= title
+				<= Lead $mol_view
+					sub /
+						<= lead
+				<= Grid $mol_view
+					sub <= items
+
+$app_mps_doc_card $mol_link
+	title \
+	text \
+	page \
+	image \
+	more \
+	sub /
+		<= Image $mol_image
+			uri <= image_uri \
+			title <= title
+		<= Body $mol_view
+			sub /
+				<= Title $mol_view
+					dom_name \h3
+					sub /
+						<= title
+				<= Text $mol_view
+					sub /
+						<= text
+				<= More $mol_view
+					sub /
+						<= more
+
+$app_mps_doc_steps $mol_view
+	overline \
+	title \
+	items /$mol_view
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Overline $mol_view
+					sub /
+						<= overline
+				<= Title $mol_view
+					dom_name \h2
+					sub /
+						<= title
+				<= Grid $mol_view
+					sub <= items
+
+$app_mps_doc_step $mol_view
+	num \
+	title \
+	text \
+	sub /
+		<= Num $mol_view
+			sub /
+				<= num
+		<= Title $mol_view
+			dom_name \h3
+			sub /
+				<= title
+		<= Text $mol_view
+			sub /
+				<= text
+
+$app_mps_doc_media $mol_view
+	image \
+	alt \
+	caption \
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Image $mol_image
+					uri <= image_uri \
+					title <= alt
+				<= Caption $mol_view
+					sub /
+						<= caption
+
+$app_mps_doc_cta $mol_view
+	overline \
+	title \
+	text \
+	actions /$mol_view
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Overline $mol_view
+					sub /
+						<= overline
+				<= Title $mol_view
+					dom_name \h2
+					sub /
+						<= title
+				<= Text $mol_view
+					sub /
+						<= text
+				<= Actions $mol_view
+					sub <= actions

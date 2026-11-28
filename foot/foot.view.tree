@@ -1,0 +1,14 @@
+$app_mps_foot $mol_view
+	contact \rotan
+	sub /
+		<= Wrap $mol_view
+			sub /
+				<= Claim $mol_view
+					sub /
+						\Консорциум МосПромСтрой объединяет компетенции для реализации
+				<= Contact $mol_link
+					uri <= contact_uri \
+					uri_toggle <= contact_uri \
+					relation \noopener noreferrer
+					title <= contact_title \
+					hint <= contact_hint \

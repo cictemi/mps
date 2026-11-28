@@ -1,0 +1,48 @@
+$app_mps_nav $mol_view
+	page \
+	contact \rotan
+	sub /
+		<= Wrap $mol_view
+			sub /
+				<= Brand $mol_link
+					arg *
+						page \home
+					sub /
+						<= Emblem $mol_image
+							uri \./app/mps/assets/mps-emblem-small.webp
+							title \Эмблема МосПромСтрой
+							loading \eager
+						<= Brand_text $mol_view
+							sub /
+								<= Brand_title $mol_view
+									sub /
+										\КОНСОРЦИУМ «МОСПРОМСТРОЙ»
+								<= Brand_sub $mol_view
+									sub /
+										\Девелопмент · ТехЗаказ · Проектирование · Строительство
+				<= Links $mol_view
+					sub /
+						<= Home_link $mol_link
+							arg *
+								page \home
+							title \Главная
+						<= Directions_link $mol_link
+							arg *
+								page \directions
+							title \Направления
+						<= Consortium_link $mol_link
+							arg *
+								page \consortium
+							title \Консорциум
+						<= Contact_link $mol_link
+							arg *
+								page \contact
+							title \Контакты
+				<= Actions $mol_view
+					sub /
+						<= Cta $mol_link
+							uri <= cta_uri \
+							uri_toggle <= cta_uri \
+							hint <= cta_hint \
+							title <= cta_title \
+							relation \noopener noreferrer
