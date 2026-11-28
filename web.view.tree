@@ -1,0 +1,1464 @@
+$mol_theme_auto $mol_plugin
+	light \$mol_theme_light
+	attr * mol_theme <= theme <= dark \$mol_theme_dark
+
+$mol_image $mol_view
+	dom_name \img
+	attr *any
+		^
+		src <= uri \
+		title <= hint
+		alt <= title \
+		loading <= loading \lazy
+		decoding <= decoding \async
+		crossOrigin <= cors null
+		width <= natural_width 0
+		height <= natural_height 0
+	event *any
+		load? <=> load? null
+	minimal_width 16
+	minimal_height 16
+
+$mol_link $mol_view
+	uri \
+	dom_name \a
+	uri_off \
+	uri_native null
+	external false
+	attr *
+		^
+		href <= uri_unsafe <= uri_toggle \
+		title <= hint_safe <= hint \
+		target <= target \_self
+		download <= file_name \
+		mol_link_current <= current false
+		rel <= relation \
+	sub /$mol_view_content
+		<= title
+	arg *
+	event *
+		^
+		click? <=> click? <=> event_click? null
+
+$app_mps_nav $mol_view
+	page \
+	contact \rotan
+	sub /
+		<= Wrap $mol_view
+			sub /
+				<= Brand $mol_link
+					arg *
+						page \home
+					sub /
+						<= Emblem $mol_image
+							uri \./app/mps/assets/mps-emblem-small.webp
+							title \Эмблема МосПромСтрой
+							loading \eager
+						<= Brand_text $mol_view
+							sub /
+								<= Brand_title $mol_view
+									sub /
+										\КОНСОРЦИУМ «МОСПРОМСТРОЙ»
+								<= Brand_sub $mol_view
+									sub /
+										\Девелопмент · ТехЗаказ · Проектирование · Строительство
+				<= Links $mol_view
+					sub /
+						<= Home_link $mol_link
+							arg *
+								page \home
+							title \Главная
+						<= Directions_link $mol_link
+							arg *
+								page \directions
+							title \Направления
+						<= Consortium_link $mol_link
+							arg *
+								page \consortium
+							title \Консорциум
+						<= Contact_link $mol_link
+							arg *
+								page \contact
+							title \Контакты
+				<= Actions $mol_view
+					sub /
+						<= Cta $mol_link
+							uri <= cta_uri \
+							uri_toggle <= cta_uri \
+							hint <= cta_hint \
+							title <= cta_title \
+							relation \noopener noreferrer
+
+$app_mps_foot $mol_view
+	contact \rotan
+	sub /
+		<= Wrap $mol_view
+			sub /
+				<= Claim $mol_view
+					sub /
+						\Консорциум МосПромСтрой объединяет компетенции для реализации
+				<= Contact $mol_link
+					uri <= contact_uri \
+					uri_toggle <= contact_uri \
+					relation \noopener noreferrer
+					title <= contact_title \
+					hint <= contact_hint \
+
+$app_mps_home $mol_view
+	sub /
+		<= Hero $mol_view
+			sub /
+				<= Hero_image $mol_image
+					uri \./app/mps/assets/industrial-hub.webp
+					title \Архитектурная визуализация современного промышленно-логистического комплекса
+					loading \eager
+				<= Hero_shade $mol_view
+				<= Hero_body $mol_view
+					sub /
+						<= Hero_overline $mol_view
+							sub /
+								<= Hero_line $mol_view
+								\ КОНСОРЦИУМ «МОСПРОМСТРОЙ»
+						<= Hero_title $mol_view
+							dom_name \h1
+							sub /
+								\Вместе мы создаём то, что меняет мир!
+						<= Hero_lead $mol_view
+							sub /
+								\Консорциум «МосПромСтрой» объединяет компетенции строительных, проектных, инженерных, инжиниринговых и производственных компаний для реализации совместных проектов и развития территорий России. Расскажите о задаче — начнём с предметного разговора.
+						<= Hero_actions $mol_view
+							sub /
+								<= Discuss $mol_link
+									arg *
+										page \contact
+									title \Обсудить проект ↗
+								<= Join $mol_link
+									arg *
+										page \join
+									title \Представить компанию ↗
+				<= Hero_edge $mol_view
+		<= Future $mol_view
+			sub /
+				<= Future_grid $mol_view
+					sub /
+						<= Future_visual $mol_view
+							sub /
+								<= Future_image $mol_image
+									uri \./app/mps/assets/settlement-circle-svetlana.webp
+									title \Авторская схема организации пешеходных и транспортных связей поселения
+						<= Future_copy $mol_view
+							sub /
+								<= Future_overline $mol_view
+									sub /
+										\ТЕРРИТОРИИ · СООБЩЕСТВО · КООПЕРАЦИЯ · СОЗИДАНИЕ
+								<= Future_title $mol_view
+									dom_name \h2
+									sub /
+										\Будущее, в котором хочется жить.
+								<= Future_lead $mol_view
+									sub /
+										\Концепция сети современных поселений, объединяющая преимущества города, возможности сельских территорий и силу сообщества.
+								<= Future_partner $mol_view
+									sub /
+										\Международный потребительский кооператив социальных инициатив «ТройкаГрад»
+								<= Future_link $mol_link
+									arg *
+										page \future-settlements
+									title \Познакомиться с концепцией и участниками ↗
+		<= Feature $mol_view
+			sub /
+				<= Feature_grid $mol_view
+					sub /
+						<= Feature_picture $mol_view
+							sub /
+								<= Feature_image $mol_image
+									uri \./app/mps/assets/home-winter-light.webp
+									title \Загородная архитектура и пространства для жизни
+								<= Feature_label $mol_view
+									sub /
+										\АРХИТЕКТУРНАЯ КОНЦЕПЦИЯ
+						<= Feature_copy $mol_view
+							sub /
+								<= Feature_overline $mol_view
+									sub /
+										\АРХИТЕКТУРА И СРЕДА
+								<= Feature_title $mol_view
+									dom_name \h2
+									sub /
+										\Пространства, которые хочется создавать.
+								<= Feature_text $mol_view
+									sub /
+										\Индивидуальная архитектура, продуманная инженерия и внимание к жизни людей — от первого замысла до обсуждения реализации.
+								<= Feature_link $mol_link
+									arg *
+										page \dream-home
+									title \Исследовать «Дом твоей мечты» ↗
+		<= Directions $mol_view
+			sub /
+				<= Directions_box $mol_view
+					sub /
+						<= Directions_head $mol_view
+							sub /
+								<= Directions_titles $mol_view
+									sub /
+										<= Directions_title $mol_view
+											dom_name \h2
+											sub /
+												\Направления взаимодействия
+								<= Directions_note $mol_view
+									sub /
+										\От строительства и инженерных измерений до снабжения и дизайна — выбирайте профиль задачи.
+						<= Service_grid $mol_view
+							sub /
+								<= Service_build $mol_link
+									arg *
+										page \construction
+									sub /
+										<= Service_build_img $mol_image
+											uri \./app/mps/assets/industrial-factory.webp
+											title \Визуализация современного промышленного здания
+										<= Service_build_scrim $mol_view
+										<= Service_build_content $mol_view
+											sub /
+												<= Service_build_num $mol_view
+													sub /
+														\01 / СТРОИТЕЛЬСТВО
+												<= Service_build_name $mol_view
+													dom_name \strong
+													sub /
+														\Строительство
+												<= Service_build_desc $mol_view
+													sub /
+														\Дома, промышленные, коммерческие и быстровозводимые здания
+								<= Service_prep $mol_link
+									arg *
+										page \directions
+									sub /
+										<= Service_prep_img $mol_image
+											uri \./app/mps/assets/demolition-preparation.webp
+											title \Здание, подготовленное к демонтажу
+										<= Service_prep_scrim $mol_view
+										<= Service_prep_content $mol_view
+											sub /
+												<= Service_prep_num $mol_view
+													sub /
+														\02 / ПОДГОТОВКА И ОБЕСПЕЧЕНИЕ
+												<= Service_prep_name $mol_view
+													dom_name \strong
+													sub /
+														\Подготовка и обеспечение
+												<= Service_prep_desc $mol_view
+													sub /
+														\Демонтаж, бетон, поставки и комплектация
+								<= Service_design $mol_link
+									arg *
+										page \directions
+									sub /
+										<= Service_design_img $mol_image
+											uri \./app/mps/assets/drone-scan.webp
+											title \Визуализация цифрового обследования территории беспилотником
+										<= Service_design_scrim $mol_view
+										<= Service_design_content $mol_view
+											sub /
+												<= Service_design_num $mol_view
+													sub /
+														\03 / ПРОЕКТИРОВАНИЕ
+												<= Service_design_name $mol_view
+													dom_name \strong
+													sub /
+														\Проектирование и визуализация
+												<= Service_design_desc $mol_view
+													sub /
+														\3D-сканирование, геодезия, инженерные и инжиниринговые решения, макеты
+								<= Service_interior $mol_link
+									arg *
+										page \interior-design
+									sub /
+										<= Service_interior_img $mol_image
+											uri \./app/mps/assets/interior-lounge.webp
+											title \Современное интерьерное пространство
+										<= Service_interior_scrim $mol_view
+										<= Service_interior_content $mol_view
+											sub /
+												<= Service_interior_num $mol_view
+													sub /
+														\04 / ДИЗАЙН
+												<= Service_interior_name $mol_view
+													dom_name \strong
+													sub /
+														\Дизайн помещений
+												<= Service_interior_desc $mol_view
+													sub /
+														\Частные и коммерческие интерьеры
+		<= Path $mol_view
+			sub /
+				<= Path_box $mol_view
+					sub /
+						<= Path_head $mol_view
+							sub /
+								<= Path_titles $mol_view
+									sub /
+										<= Path_overline $mol_view
+											sub /
+												\СОТРУДНИЧЕСТВО
+										<= Path_title $mol_view
+											dom_name \h2
+											sub /
+												\От запроса до договора — понятные этапы
+								<= Path_note $mol_view
+									sub /
+										\Простой маршрут от первого разговора к согласованному формату работы.
+						<= Steps $mol_view
+							sub /
+								<= Step1 $mol_view
+									sub /
+										<= Step1_num $mol_view
+											sub /
+												\01
+										<= Step1_title $mol_view
+											dom_name \h3
+											sub /
+												\Разбираемся в задаче
+										<= Step1_text $mol_view
+											sub /
+												\Вы рассказываете о назначении объекта, площадке, сроках и исходных данных.
+								<= Step2 $mol_view
+									sub /
+										<= Step2_num $mol_view
+											sub /
+												\02
+										<= Step2_title $mol_view
+											dom_name \h3
+											sub /
+												\Готовим решение
+										<= Step2_text $mol_view
+											sub /
+												\Определяем состав работ, необходимые компетенции и следующий этап подготовки предложения.
+								<= Step3 $mol_view
+									sub /
+										<= Step3_num $mol_view
+											sub /
+												\03
+										<= Step3_title $mol_view
+											dom_name \h3
+											sub /
+												\Согласуем договор
+										<= Step3_text $mol_view
+											sub /
+												\Согласуем состав работ, этапы, цену, сроки и ответственность в договоре.
+		<= Final $mol_view
+			sub /
+				<= Final_grid $mol_view
+					sub /
+						<= Final_copy $mol_view
+							sub /
+								<= Final_overline $mol_view
+									sub /
+										\СЛЕДУЮЩИЙ ШАГ
+								<= Final_title $mol_view
+									dom_name \h2
+									sub /
+										\Начнём с вашей задачи.
+								<= Final_text $mol_view
+									sub /
+										\Кратко опишите задачу — подскажем, какие данные нужны для следующего шага. Для первого обращения достаточно нескольких фактов об объекте.
+						<= Final_actions $mol_view
+							sub /
+								<= Final_discuss $mol_link
+									arg *
+										page \contact
+									title \Перейти к обсуждению проекта ↗
+
+$app_mps_directions $mol_view
+	sub /
+		<= Head $mol_view
+			sub /
+				<= Head_box $mol_view
+					sub /
+						<= Eyebrow $mol_view
+							sub /
+								\МосПромСтрой · строительный консорциум
+						<= Title $mol_view
+							dom_name \h1
+							sub /
+								\Строительство, проектирование, инжиниринг и комплексные решения
+						<= Lead $mol_view
+							sub /
+								\Выберите направление и расскажите о задаче. Под конкретный проект МосПромСтрой объединяет строительные, проектные, инженерные, инжиниринговые и производственные компетенции.
+						<= Actions $mol_view
+							sub /
+								<= Discuss $mol_link
+									arg *
+										page \contact
+									title \Обсудить проект ↗
+								<= Telegram $mol_link
+									uri \https://t.me/Sunandmoon201
+									uri_toggle \https://t.me/Sunandmoon201
+									relation \noopener noreferrer
+									title \Написать в Telegram
+		<= Jump $mol_view
+			sub /
+				<= Jump_box $mol_view
+					sub /
+						<= Jump_intro $mol_view
+							sub /
+								\Четыре направления. Каждая услуга ведёт на подробную страницу.
+						<= Jumps $mol_view
+							sub /
+								<= Jump_build $mol_link
+									uri \#construction
+									uri_toggle \#construction
+									title \Строительство
+								<= Jump_prep $mol_link
+									uri \#preparation
+									uri_toggle \#preparation
+									title \Подготовка и обеспечение
+								<= Jump_eng $mol_link
+									uri \#design-engineering
+									uri_toggle \#design-engineering
+									title \Проектирование и измерения
+								<= Jump_int $mol_link
+									uri \#interiors
+									uri_toggle \#interiors
+									title \Дизайн помещений
+		<= Build $mol_view
+			attr *
+				^
+				id \construction
+			sub /
+				<= Build_box $mol_view
+					sub /
+						<= Build_head $mol_view
+							sub /
+								<= Build_num $mol_view
+									sub /
+										\01
+								<= Build_titles $mol_view
+									sub /
+										<= Build_title $mol_view
+											dom_name \h2
+											sub /
+												\Строительство
+										<= Build_text $mol_view
+											sub /
+												\Четыре специализации для частных, промышленных и коммерческих объектов.
+						<= Build_cards $mol_view
+							sub /
+								<= Card_fast $mol_link
+									arg *
+										page \fast-buildings
+									sub /
+										<= Card_fast_img $mol_image
+											uri \./app/mps/assets/fast-finished-hangar.webp
+											title \Быстровозводимое готовое здание
+										<= Card_fast_body $mol_view
+											sub /
+												<= Card_fast_title $mol_view
+													dom_name \h3
+													sub /
+														\Быстровозводимые здания
+												<= Card_fast_text $mol_view
+													sub /
+														\Ангары, склады и корпуса из металлоконструкций.
+												<= Card_fast_more $mol_view
+													sub /
+														\Подробнее →
+								<= Card_home $mol_link
+									arg *
+										page \dream-home
+									sub /
+										<= Card_home_img $mol_image
+											uri \./app/mps/assets/home-river.webp
+											title \Современный загородный дом
+										<= Card_home_body $mol_view
+											sub /
+												<= Card_home_title $mol_view
+													dom_name \h3
+													sub /
+														\Дом твоей мечты
+												<= Card_home_text $mol_view
+													sub /
+														\Загородные дома, коттеджи и индивидуальная архитектура.
+												<= Card_home_more $mol_view
+													sub /
+														\Подробнее →
+								<= Card_ind $mol_link
+									arg *
+										page \industrial
+									sub /
+										<= Card_ind_img $mol_image
+											uri \./app/mps/assets/industrial-logistics-new.webp
+											title \Современный промышленный корпус и логистика
+										<= Card_ind_body $mol_view
+											sub /
+												<= Card_ind_title $mol_view
+													dom_name \h3
+													sub /
+														\Промышленное строительство и генподряд
+												<= Card_ind_text $mol_view
+													sub /
+														\Цеха, производственные и логистические объекты.
+												<= Card_ind_more $mol_view
+													sub /
+														\Подробнее →
+								<= Card_com $mol_link
+									arg *
+										page \commercial
+									sub /
+										<= Card_com_img $mol_image
+											uri \./app/mps/assets/commercial-cover-office-russia-flag.webp
+											title \Современный коммерческий комплекс
+										<= Card_com_body $mol_view
+											sub /
+												<= Card_com_title $mol_view
+													dom_name \h3
+													sub /
+														\Коммерческое строительство
+												<= Card_com_text $mol_view
+													sub /
+														\Гостиницы, кафе, рестораны, магазины, бани и СПА.
+												<= Card_com_more $mol_view
+													sub /
+														\Подробнее →
+		<= Prep $mol_view
+			attr *
+				^
+				id \preparation
+			sub /
+				<= Prep_box $mol_view
+					sub /
+						<= Prep_head $mol_view
+							sub /
+								<= Prep_num $mol_view
+									sub /
+										\02
+								<= Prep_titles $mol_view
+									sub /
+										<= Prep_title $mol_view
+											dom_name \h2
+											sub /
+												\Подготовка и обеспечение строительства
+										<= Prep_text $mol_view
+											sub /
+												\Площадка до начала работ, материалы и комплектация в ходе строительства.
+						<= Prep_cards $mol_view
+							sub /
+								<= Card_demo $mol_link
+									arg *
+										page \demolition
+									sub /
+										<= Card_demo_img $mol_image
+											uri \./app/mps/assets/demolition-preparation.webp
+											title \Здание в подготовке к демонтажу
+										<= Card_demo_body $mol_view
+											sub /
+												<= Card_demo_title $mol_view
+													dom_name \h3
+													sub /
+														\Демонтаж и подготовка площадки
+												<= Card_demo_text $mol_view
+													sub /
+														\Оценка объекта, организация работ и освобождение участка.
+												<= Card_demo_more $mol_view
+													sub /
+														\Подробнее →
+								<= Card_concrete $mol_link
+									arg *
+										page \concrete
+									sub /
+										<= Card_concrete_img $mol_image
+											uri \./app/mps/assets/concrete-batching-plant.webp
+											title \Производство и поставка бетона
+										<= Card_concrete_body $mol_view
+											sub /
+												<= Card_concrete_title $mol_view
+													dom_name \h3
+													sub /
+														\Бетон и бетонные изделия
+												<= Card_concrete_text $mol_view
+													sub /
+														\Изготовление, поставка и обсуждение комплектации объекта.
+												<= Card_concrete_more $mol_view
+													sub /
+														\Подробнее →
+								<= Card_supply $mol_link
+									arg *
+										page \supply
+									sub /
+										<= Card_supply_img $mol_image
+											uri \./app/mps/assets/supply-electrical-equipment.webp
+											title \Промышленное оборудование для строительных объектов
+										<= Card_supply_body $mol_view
+											sub /
+												<= Card_supply_title $mol_view
+													dom_name \h3
+													sub /
+														\Поставки и комплектация
+												<= Card_supply_text $mol_view
+													sub /
+														\Материалы, оборудование и взаимодействие с заводами-партнёрами.
+												<= Card_supply_more $mol_view
+													sub /
+														\Подробнее →
+		<= Eng $mol_view
+			attr *
+				^
+				id \design-engineering
+			sub /
+				<= Eng_box $mol_view
+					sub /
+						<= Eng_head $mol_view
+							sub /
+								<= Eng_num $mol_view
+									sub /
+										\03
+								<= Eng_titles $mol_view
+									sub /
+										<= Eng_title $mol_view
+											dom_name \h2
+											sub /
+												\Проектирование, измерения и визуализация
+										<= Eng_text $mol_view
+											sub /
+												\Точные исходные данные, инженерные решения и представление будущего проекта.
+						<= Eng_cards $mol_view
+							sub /
+								<= Card_scan $mol_link
+									arg *
+										page \scanning
+									sub /
+										<= Card_scan_img $mol_image
+											uri \./app/mps/assets/scanning-point-cloud.webp
+											title \Цифровое облако точек здания
+										<= Card_scan_body $mol_view
+											sub /
+												<= Card_scan_title $mol_view
+													dom_name \h3
+													sub /
+														\3D-сканирование и геодезическая съёмка
+												<= Card_scan_text $mol_view
+													sub /
+														\Обмеры зданий, топосъёмка территорий, облака точек и ЦМР.
+												<= Card_scan_more $mol_view
+													sub /
+														\Подробнее →
+								<= Card_eng $mol_link
+									arg *
+										page \engineering
+									sub /
+										<= Card_eng_img $mol_image
+											uri \./app/mps/assets/engineering-bim-coordination.webp
+											title \Инженерное проектирование и BIM-координация
+										<= Card_eng_body $mol_view
+											sub /
+												<= Card_eng_title $mol_view
+													dom_name \h3
+													sub /
+														\Инженерные работы и инжиниринговые решения
+												<= Card_eng_text $mol_view
+													sub /
+														\Обследования, технические решения, проектная координация и подготовка комплексных задач.
+												<= Card_eng_more $mol_view
+													sub /
+														\Подробнее →
+								<= Card_models $mol_link
+									arg *
+										page \models
+									sub /
+										<= Card_models_img $mol_image
+											uri \./app/mps/assets/model-stadium-final.webp
+											title \Архитектурный макет спортивного комплекса
+										<= Card_models_body $mol_view
+											sub /
+												<= Card_models_title $mol_view
+													dom_name \h3
+													sub /
+														\Архитектурные макеты и 3D-модели
+												<= Card_models_text $mol_view
+													sub /
+														\Физические макеты, цифровые модели и выставочные презентации.
+												<= Card_models_more $mol_view
+													sub /
+														\Подробнее →
+		<= Int $mol_view
+			attr *
+				^
+				id \interiors
+			sub /
+				<= Int_box $mol_view
+					sub /
+						<= Int_head $mol_view
+							sub /
+								<= Int_num $mol_view
+									sub /
+										\04
+								<= Int_titles $mol_view
+									sub /
+										<= Int_title $mol_view
+											dom_name \h2
+											sub /
+												\Дизайн помещений
+										<= Int_text $mol_view
+											sub /
+												\Частные и коммерческие интерьеры — от концепции до подготовки решений для реализации.
+						<= Int_cards $mol_view
+							sub /
+								<= Card_int $mol_link
+									arg *
+										page \interior-design
+									sub /
+										<= Card_int_img $mol_image
+											uri \./app/mps/assets/interior-panoramic-living-41.webp
+											title \Современный интерьер с панорамным остеклением
+										<= Card_int_body $mol_view
+											sub /
+												<= Card_int_title $mol_view
+													dom_name \h3
+													sub /
+														\Дизайн частных и общественных пространств
+												<= Card_int_text $mol_view
+													sub /
+														\Дома, квартиры, офисы, гостиницы, кафе и рестораны.
+												<= Card_int_more $mol_view
+													sub /
+														\Подробнее →
+		<= Bridge $mol_view
+			sub /
+				<= Bridge_box $mol_view
+					sub /
+						<= Bridge_eyebrow $mol_view
+							sub /
+								\КАК ЭТО РАБОТАЕТ
+						<= Bridge_title $mol_view
+							dom_name \h2
+							sub /
+								\Один проект. Несколько компетенций. Единая координация.
+						<= Bridge_text $mol_view
+							sub /
+								\Для сложного объекта могут понадобиться проектировщики, производители, проектные, инженерные, инжиниринговые и строительные компании. МосПромСтрой формирует состав участников под задачу и организует взаимодействие по согласованному плану.
+						<= Bridge_actions $mol_view
+							sub /
+								<= Bridge_discuss $mol_link
+									arg *
+										page \contact
+									title \Обсудить строительную задачу
+								<= Bridge_cons $mol_link
+									arg *
+										page \consortium
+									title \Как устроен консорциум
+
+$mol_list $mol_view
+	render_visible_only true
+	render_over 0.1
+	sub <= rows /$mol_view
+		<= Gap_before $mol_view style * paddingTop <= gap_before 0
+		<= Empty $mol_view
+		<= Gap_after $mol_view style * paddingTop <= gap_after 0
+	item_height_min* 1
+	item_width_min* 1
+	view_window_shift? 0
+	view_window /
+		0
+		0
+
+$mol_speck $mol_view
+	theme \$mol_theme_accent
+	sub /
+		<= value null
+
+$mol_button $mol_view
+	enabled true
+	click? null
+	event_click? null
+	status? /
+	event *
+		^
+		click? <=> activate? <=> event_activate? null
+		dblclick? <=> clicks? null
+		keydown? <=> key_press? <=> event_key_press? null
+	attr *
+		^
+		disabled <= disabled false
+		role \button
+		tabindex <= tab_index 0
+		title <= hint_safe <= hint \
+	sub /$mol_view_content
+		<= title
+	Speck $mol_speck
+		value <= error \
+
+$mol_button_typed $mol_button
+	minimal_height 40
+	minimal_width 40
+
+$mol_button_minor $mol_button_typed
+
+$mol_check $mol_button_minor
+	attr *
+		^
+		mol_check_checked <= checked? false
+		aria-checked <= aria_checked \false
+		role <= aria_role \checkbox
+	sub /$mol_view_content
+		<= Icon null
+		<= label /
+			<= Title $mol_view
+				sub /
+					<= title \
+
+$mol_svg $mol_view
+	dom_name \svg
+	dom_name_space \http://www.w3.org/2000/svg
+	font_size 16
+	font_family \
+	style_size *
+
+$mol_svg_root $mol_svg
+	dom_name \svg
+	attr *
+		^
+		viewBox <= view_box \0 0 100 100
+		preserveAspectRatio <= aspect \xMidYMid
+
+$mol_svg_path $mol_svg
+	dom_name \path
+	attr *
+		^
+		d <= geometry \
+
+
+$mol_icon $mol_svg_root
+	view_box \0 0 24 24
+	minimal_width 16
+	minimal_height 16
+	sub /
+		<= Path $mol_svg_path
+			geometry <= path \
+
+$mol_icon_chevron $mol_icon path \M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z
+
+$mol_check_expand $mol_check
+	Icon $mol_icon_chevron
+	level 0
+	style *
+		^
+		paddingLeft <= level_style \0px
+	checked? <=> expanded? false
+	enabled <= expandable false
+
+$mol_expander $mol_list
+	rows /
+		<= Label $mol_view
+			sub /
+				<= Trigger $mol_check_expand
+					checked? <=> expanded? false
+					expandable <= expandable true
+					label <= label /
+						<= title
+				<= Tools null
+		<= Content $mol_list
+			rows <= content /
+
+$app_mps_consortium $mol_view
+	sub /
+		<= Hero $mol_view
+			sub /
+				<= Hero_box $mol_view
+					sub /
+						<= Hero_main $mol_view
+							sub /
+								<= Back $mol_link
+									arg *
+										page \home
+									title \Главная / Консорциум
+								<= Kicker $mol_view
+									sub /
+										\МОСПРОМСТРОЙ · СТРОИТЕЛЬНЫЙ КОНСОРЦИУМ
+								<= Title $mol_view
+									dom_name \h1
+									sub /
+										\Вместе мы создаём то, что меняет мир!
+								<= Lead $mol_view
+									sub /
+										\Объединяем руководителей строительных, проектных и производственных компаний, чтобы находить новые возможности, создавать совместные проекты и развивать территории России.
+								<= Actions $mol_view
+									sub /
+										<= Manifest_jump $mol_link
+											uri \#manifest
+											uri_toggle \#manifest
+											title \Открыть манифест
+										<= Benefits_jump $mol_link
+											uri \#benefits
+											uri_toggle \#benefits
+											title \Зачем объединяться?
+						<= Aside $mol_view
+							sub /
+								<= Aside_label $mol_view
+									sub /
+										\НАША ИДЕЯ
+								<= Aside_text $mol_view
+									dom_name \strong
+									sub /
+										\Сильные компании. Общие возможности. Единое управление.
+								<= Aside_note $mol_view
+									sub /
+										\Самостоятельность каждого · результат вместе
+		<= Benefits $mol_view
+			attr *
+				^
+				id \benefits
+			sub /
+				<= Benefits_box $mol_view
+					sub /
+						<= Benefits_eyebrow $mol_view
+							sub /
+								\Интерес руководителя
+						<= Benefits_title $mol_view
+							dom_name \h2
+							sub /
+								\Что меняется, когда мы сотрудничаем?
+						<= Cards $mol_view
+							sub /
+								<= Card1 $mol_view
+									sub /
+										<= Card1_num $mol_view
+											sub /
+												\01
+										<= Card1_title $mol_view
+											dom_name \h3
+											sub /
+												\Проекты крупнее
+										<= Card1_text $mol_view
+											sub /
+												\Объединяем компетенции и ресурсы для задач, которые трудно взять одной компании.
+								<= Card2 $mol_view
+									sub /
+										<= Card2_num $mol_view
+											sub /
+												\02
+										<= Card2_title $mol_view
+											dom_name \h3
+											sub /
+												\Решения быстрее
+										<= Card2_text $mol_view
+											sub /
+												\Обсуждаем вопросы с руководителями, которые уже прошли похожий путь.
+								<= Card3 $mol_view
+									sub /
+										<= Card3_num $mol_view
+											sub /
+												\03
+										<= Card3_title $mol_view
+											dom_name \h3
+											sub /
+												\Бизнес сильнее
+										<= Card3_text $mol_view
+											sub /
+												\Новые связи, обмен опытом и общие инициативы — с сохранением самостоятельности.
+						<= Line $mol_view
+							sub /
+								\Мы соперничаем качеством решений и исполнения, а не снижением цены.
+		<= Manifest $mol_view
+			attr *
+				^
+				id \manifest
+			sub /
+				<= Manifest_box $mol_view
+					sub /
+						<= Manifest_eyebrow $mol_view
+							sub /
+								\Идея, которой больше двух столетий
+						<= Manifest_title $mol_view
+							dom_name \h2
+							sub /
+								\Почему люди продолжают объединяться?
+						<= Manifest_lead $mol_view
+							sub /
+								\Когда-то ремесленники складывали средства, чтобы вместе получить то, что одному было недоступно. Сегодня руководители компаний объединяют опыт, производство, технологии и управленческие решения.
+						<= Manifest_tease $mol_view
+							sub /
+								\В 1761 году шотландские ткачи создали одно из ранних документированных кооперативных объединений. В 1844 году Рочдейлские пионеры заложили основы современного кооперативного движения. А сама практика совместного труда возникла задолго до этих дат.
+						<= Manifest_body $mol_expander
+							title \Прочитать манифест консорциума «МосПромСтрой»
+							content /
+								<= Manifest_content $mol_view
+									sub /
+										<= M1 $mol_view
+											sub /
+												\Мы верим, что самостоятельность и сотрудничество усиливают друг друга. У каждой компании есть собственный опыт, команда, производственные возможности и репутация. Объединяясь, мы превращаем отдельные пальцы в сильную руку: каждый сохраняет свою роль, а вместе мы способны на большее.
+										<= M2 $mol_view
+											sub /
+												\История кооперации учит простому: люди и предприятия, которые находят общую задачу и умеют договариваться, получают новые возможности. Для нас это современный подход к строительству и управлению проектами.
+										<= M3 $mol_view
+											sub /
+												\Мы объединяем строительные компании и кооперативы, проектные бюро, инженерные, инжиниринговые и производственные организации, собственников земли и тех, кто видит будущее территорий.
+										<= M4 $mol_view
+											sub /
+												\Наша цель — развивать территории России: строить дома и поселения, производственные объекты, инженерную и общественную инфраструктуру.
+										<= M5 $mol_view
+											sub /
+												\Сотрудничество требует ясных правил. Поэтому мы развиваем единый центр координации: ответственность по договору, подбор компетенций, согласованные сроки, бюджет, контроль этапов и качества.
+										<= M6 $mol_view
+											sub /
+												\Нам важны не случайные контакты, а долгосрочные деловые отношения. Мы приглашаем руководителей компаний, которые готовы не только получать возможности, но и создавать их для других участников.
+										<= Manifest_cta $mol_view
+											sub /
+												<= Manifest_cta_title $mol_view
+													dom_name \strong
+													sub /
+														\Узнал в этом подходе себя?
+												<= Manifest_cta_text $mol_view
+													sub /
+														\Представь компанию. Первое знакомство — разговор о твоих задачах, опыте и взаимных интересах.
+												<= Manifest_join $mol_link
+													arg *
+														page \join
+													title \Представить свою компанию
+												<= Manifest_tg $mol_link
+													uri \https://t.me/Sunandmoon201
+													uri_toggle \https://t.me/Sunandmoon201
+													relation \noopener noreferrer
+													title \Или обсудить лично в Telegram
+										<= Manifest_end $mol_view
+											sub /
+												\Свет знаний расширяет возможности.
+		<= Management $mol_view
+			sub /
+				<= Management_box $mol_view
+					sub /
+						<= Management_copy $mol_view
+							sub /
+								<= Management_eyebrow $mol_view
+									sub /
+										\Для заказчика
+								<= Management_title $mol_view
+									dom_name \h2
+									sub /
+										\Много исполнителей. Один центр управления.
+								<= Management_text $mol_view
+									sub /
+										\МосПромСтрой формирует пул компетентных компаний и выстраивает взаимодействие под конкретный строительный проект. Заказчик обращается в единый центр, а не собирает исполнителей по отдельности.
+								<= Management_note $mol_view
+									sub /
+										\Модель работы: договор с уполномоченной компанией МосПромСтрой, распределение задач между участниками, управление графиком, бюджетом и качеством.
+								<= Management_link $mol_link
+									arg *
+										page \contact
+									title \Обсудить строительный проект →
+						<= Flow $mol_view
+							sub /
+								<= Flow1 $mol_view
+									sub /
+										<= Flow1_num $mol_view
+											sub /
+												\01
+										<= Flow1_text $mol_view
+											sub /
+												\Принимаем задачу
+								<= Flow2 $mol_view
+									sub /
+										<= Flow2_num $mol_view
+											sub /
+												\02
+										<= Flow2_text $mol_view
+											sub /
+												\Формируем команду
+								<= Flow3 $mol_view
+									sub /
+										<= Flow3_num $mol_view
+											sub /
+												\03
+										<= Flow3_text $mol_view
+											sub /
+												\Планируем и координируем
+								<= Flow4 $mol_view
+									sub /
+										<= Flow4_num $mol_view
+											sub /
+												\04
+										<= Flow4_text $mol_view
+											sub /
+												\Контролируем исполнение
+		<= Next $mol_view
+			sub /
+				<= Next_box $mol_view
+					sub /
+						<= Next_copy $mol_view
+							sub /
+								<= Next_eyebrow $mol_view
+									sub /
+										\С чего начинается участие
+								<= Next_title $mol_view
+									dom_name \h2
+									sub /
+										\Не заявка на вступление. Сначала знакомство.
+								<= Next_text $mol_view
+									sub /
+										\Расскажи о своей компании, специализации и целях. Мы обсудим, где наши возможности дополняют друг друга. Затем определим формат сотрудничества и совместные проекты.
+								<= Next_actions $mol_view
+									sub /
+										<= Next_join $mol_link
+											arg *
+												page \join
+											title \Представить компанию
+										<= Next_partners $mol_link
+											arg *
+												page \partners
+											title \Условия сотрудничества
+						<= Next_image $mol_image
+							uri \./app/mps/assets/consortium-team-meeting.webp
+							title \Встреча представителей строительных компетенций
+		<= End $mol_view
+			sub /
+				<= End_box $mol_view
+					sub /
+						<= End_title $mol_view
+							dom_name \h2
+							sub /
+								\Будущее территорий строят те, кто умеет действовать вместе.
+						<= End_text $mol_view
+							sub /
+								\Приглашаем строительные, проектные, инженерные, инжиниринговые и производственные компании к первому разговору.
+						<= End_join $mol_link
+							arg *
+								page \join
+							title \Начать знакомство
+
+$app_mps_contact $mol_view
+	sub /
+		<= Hero $mol_view
+			sub /
+				<= Hero_box $mol_view
+					sub /
+						<= Label $mol_view
+							sub /
+								\Контакт и деловое предложение
+						<= Title $mol_view
+							dom_name \h1
+							sub /
+								\Расскажите о вашей задаче
+						<= Lead $mol_view
+							sub /
+								\Строительство, проектирование, инженерные измерения, снабжение или развитие территории. Для первого разговора достаточно описания задачи, региона и желаемых сроков.
+						<= Actions $mol_view
+							sub /
+								<= Telegram $mol_link
+									uri \https://t.me/Sunandmoon201
+									uri_toggle \https://t.me/Sunandmoon201
+									relation \noopener noreferrer
+									title \Написать в Telegram ↗
+		<= Prep $mol_view
+			sub /
+				<= Prep_box $mol_view
+					sub /
+						<= Kicker $mol_view
+							sub /
+								\ДЛЯ БЫСТРОГО СТАРТА
+						<= Prep_title $mol_view
+							dom_name \h2
+							sub /
+								\Что подготовить к первому разговору
+						<= Grid $mol_view
+							sub /
+								<= Item1 $mol_view
+									sub /
+										<= Item1_num $mol_view
+											sub /
+												\01
+										<= Item1_title $mol_view
+											dom_name \h3
+											sub /
+												\Какая задача?
+										<= Item1_text $mol_view
+											sub /
+												\Назначение объекта или вид услуги, примерная площадь или объём работ. Готовый проект для первого разговора необязателен.
+								<= Item2 $mol_view
+									sub /
+										<= Item2_num $mol_view
+											sub /
+												\02
+										<= Item2_title $mol_view
+											dom_name \h3
+											sub /
+												\Где и когда?
+										<= Item2_text $mol_view
+											sub /
+												\Город или регион, наличие участка и ориентировочные сроки.
+								<= Item3 $mol_view
+									sub /
+										<= Item3_num $mol_view
+											sub /
+												\03
+										<= Item3_title $mol_view
+											dom_name \h3
+											sub /
+												\Что уже готово?
+										<= Item3_text $mol_view
+											sub /
+												\Техническое задание, чертежи, спецификация или только идея — подойдёт любой исходный этап.
+						<= Call $mol_view
+							sub /
+								<= Call_title $mol_view
+									dom_name \h3
+									sub /
+										\Первый шаг — разговор
+								<= Call_text $mol_view
+									sub /
+										\Звоните или напишите в Telegram. После уточнения задачи согласуем дальнейшие действия и необходимую документацию.
+								<= Call_link $mol_link
+									uri \https://t.me/Sunandmoon201
+									uri_toggle \https://t.me/Sunandmoon201
+									relation \noopener noreferrer
+									title \Написать в Telegram ↗
+
+$app_mps_doc $mol_view
+	page_id \
+	sub <= blocks /
+	Hero* $app_mps_doc_hero
+		crumb <= hero_crumb* \
+		overline <= hero_overline* \
+		title <= hero_title* \
+		lead <= hero_lead* \
+		actions <= hero_actions* /
+	Aside* $app_mps_doc_aside
+		label <= aside_label* \
+		title <= aside_title* \
+		note <= aside_note* \
+	Text* $app_mps_doc_text
+		overline <= text_overline* \
+		title <= text_title* \
+		paragraphs <= text_paragraphs* /
+	Cards* $app_mps_doc_cards
+		overline <= cards_overline* \
+		title <= cards_title* \
+		lead <= cards_lead* \
+		items <= cards_items* /
+	Steps* $app_mps_doc_steps
+		overline <= steps_overline* \
+		title <= steps_title* \
+		items <= steps_items* /
+	Media* $app_mps_doc_media
+		image <= media_image* \
+		alt <= media_alt* \
+		caption <= media_caption* \
+	Cta* $app_mps_doc_cta
+		overline <= cta_overline* \
+		title <= cta_title* \
+		text <= cta_text* \
+		actions <= cta_actions* /
+	Action* $app_mps_doc_action
+		title <= action_title* \
+		page <= action_page* \
+		href <= action_uri* \
+	Card* $app_mps_doc_card
+		title <= card_title* \
+		text <= card_text* \
+		page <= card_page* \
+		image <= card_image* \
+		more <= card_more* \
+	Step* $app_mps_doc_step
+		num <= step_num* \
+		title <= step_title* \
+		text <= step_text* \
+	Para* $mol_view
+		sub /
+			<= para_text* \
+
+$app_mps_doc_action $mol_link
+	title \
+	page \
+	href \
+
+$app_mps_doc_hero $mol_view
+	crumb \
+	overline \
+	title \
+	lead \
+	actions /$mol_view
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Crumb $mol_view
+					sub /
+						<= crumb
+				<= Overline $mol_view
+					sub /
+						<= overline
+				<= Title $mol_view
+					dom_name \h1
+					sub /
+						<= title
+				<= Lead $mol_view
+					sub /
+						<= lead
+				<= Actions $mol_view
+					sub <= actions
+
+$app_mps_doc_aside $mol_view
+	label \
+	title \
+	note \
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Panel $mol_view
+					sub /
+						<= Label $mol_view
+							sub /
+								<= label
+						<= Title $mol_view
+							dom_name \strong
+							sub /
+								<= title
+						<= Note $mol_view
+							sub /
+								<= note
+
+$app_mps_doc_text $mol_view
+	overline \
+	title \
+	paragraphs /$mol_view
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Overline $mol_view
+					sub /
+						<= overline
+				<= Title $mol_view
+					dom_name \h2
+					sub /
+						<= title
+				<= Paras $mol_view
+					sub <= paragraphs
+
+$app_mps_doc_cards $mol_view
+	overline \
+	title \
+	lead \
+	items /$mol_view
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Overline $mol_view
+					sub /
+						<= overline
+				<= Title $mol_view
+					dom_name \h2
+					sub /
+						<= title
+				<= Lead $mol_view
+					sub /
+						<= lead
+				<= Grid $mol_view
+					sub <= items
+
+$app_mps_doc_card $mol_link
+	title \
+	text \
+	page \
+	image \
+	more \
+	sub /
+		<= Image $mol_image
+			uri <= image_uri \
+			title <= title
+		<= Body $mol_view
+			sub /
+				<= Title $mol_view
+					dom_name \h3
+					sub /
+						<= title
+				<= Text $mol_view
+					sub /
+						<= text
+				<= More $mol_view
+					sub /
+						<= more
+
+$app_mps_doc_steps $mol_view
+	overline \
+	title \
+	items /$mol_view
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Overline $mol_view
+					sub /
+						<= overline
+				<= Title $mol_view
+					dom_name \h2
+					sub /
+						<= title
+				<= Grid $mol_view
+					sub <= items
+
+$app_mps_doc_step $mol_view
+	num \
+	title \
+	text \
+	sub /
+		<= Num $mol_view
+			sub /
+				<= num
+		<= Title $mol_view
+			dom_name \h3
+			sub /
+				<= title
+		<= Text $mol_view
+			sub /
+				<= text
+
+$app_mps_doc_media $mol_view
+	image \
+	alt \
+	caption \
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Image $mol_image
+					uri <= image_uri \
+					title <= alt
+				<= Caption $mol_view
+					sub /
+						<= caption
+
+$app_mps_doc_cta $mol_view
+	overline \
+	title \
+	text \
+	actions /$mol_view
+	sub /
+		<= Box $mol_view
+			sub /
+				<= Overline $mol_view
+					sub /
+						<= overline
+				<= Title $mol_view
+					dom_name \h2
+					sub /
+						<= title
+				<= Text $mol_view
+					sub /
+						<= text
+				<= Actions $mol_view
+					sub <= actions
+
+$app_mps $mol_view
+	plugins /
+		<= Theme $mol_theme_auto
+	sub /
+		<= Nav $app_mps_nav
+			page <= page \
+			contact <= contact \rotan
+		<= Screen $mol_view
+			sub <= body /
+		<= Foot $app_mps_foot
+			contact <= contact \rotan
+	Home $app_mps_home
+	Directions $app_mps_directions
+	Consortium $app_mps_consortium
+	Contact $app_mps_contact
+	Doc $app_mps_doc
+		page_id <= page \
+	page \
+	contact \rotan

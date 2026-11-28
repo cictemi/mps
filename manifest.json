@@ -1,0 +1,10 @@
+{
+	"name": "app_mps",
+	"short_name": "app_mps",
+	"description": "",
+	"id": "app_mps",
+	"start_url": ".",
+	"display": "standalone",
+	"background_color": "#000000",
+	"theme_color": "#000000"
+}
