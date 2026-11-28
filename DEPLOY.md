@@ -1,28 +1,22 @@
 # Как включить автовыкладку (один раз)
 
 Робот уже лежит в `.github/workflows/deploy.yml`.
-Осталось связать папку с GitHub и доменом.
+Осталось связать репозиторий с секретом и GitHub Pages.
 
-## 1. Создайте пустой репозиторий на GitHub
+## 1. Репозиторий
 
-1. Откройте https://github.com/new
-2. Name: `mospromstroy` (или любое имя)
-3. **без** README / .gitignore / license
-4. Create repository
+Код: https://github.com/cictemi/mps  
 
-## 2. Залейте код
-
-В PowerShell:
+Локально (вложенный git в папке приложения):
 
 ```powershell
 cd "D:\lib\app\$mol\app\mps"
-git remote add origin https://github.com/VitaliyRotan/mospromstroy.git
+git remote -v
+# origin  https://github.com/cictemi/mps.git
 git push -u origin main
 ```
 
-(подставьте свой логин/имя репо, если другие)
-
-## 3. Токен `GH_PAT`
+## 2. Токен `GH_PAT`
 
 1. https://github.com/settings/tokens → Generate new token (classic)
 2. Галочки: `repo`, `workflow`
@@ -31,17 +25,32 @@ git push -u origin main
 5. Name: `GH_PAT`
 6. Value: вставьте токен → Add secret
 
-## 4. Pages + домен
+## 3. Pages + домен
 
-1. В репозитории: **Settings → Pages**
-2. Source: Deploy from a branch → ветка `gh-pages` / папка `/ (root)` → Save  
-   (ветка появится после первого успешного прогона Actions)
-3. Custom domain: `mospromstroy.ru` → Save
-4. Если домен сейчас на старом репо `mospromsroy` — уберите custom domain там, чтобы не конфликтовал
+1. Сделайте push в `main` (или **Actions → Deploy → Run workflow**)
+2. Дождитесь зелёного job **Deploy** — появится ветка `gh-pages`
+3. В репозитории: **Settings → Pages**
+4. Source: Deploy from a branch → ветка `gh-pages` / папка `/ (root)` → Save
+5. Custom domain: `mospromstroy.ru` → Save  
+   (файл `CNAME` в репо уже есть; workflow также пишет его в артефакт)
 
-## 5. Проверка
+## 4. Проверка
 
-1. **Actions** → должен пройти workflow **Deploy**
-2. Откройте https://mospromstroy.ru
+1. **Actions** → workflow **Deploy** должен быть зелёным
+2. Откройте https://mospromstroy.ru  
+   или https://cictemi.github.io/mps/
 
-Дальше обычный цикл: правите локально → смотрите `:9080` → `git push` → сайт обновляется сам.
+Дальше обычный цикл: правите локально → смотрите `:9080` → `git push` из `app/mps` → сайт обновляется сам.
+
+```powershell
+cd D:\lib\app\$mol\mam
+npx mam app/mps
+# http://localhost:9080/app/mps/-/test.html
+
+cd D:\lib\app\$mol\app\mps
+git add -A
+git commit -m "..."
+git push
+```
+
+**Важно:** в git только исходники модуля. `mam/`, `$mol` и папки `-/` на CI не коммитятся — их собирает `hyoo-ru/mam_build`.
