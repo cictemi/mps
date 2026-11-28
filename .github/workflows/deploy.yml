@@ -10,9 +10,10 @@ jobs:
       with:
         token: ${{ secrets.GH_PAT }}
         package: 'app/mps'
-    - name: Custom domain
+    - name: Pages extras
       run: |
-        printf 'mospromstroy.ru\n' > app/mps/-/CNAME
+        # Re-enable CNAME after releasing mospromstroy.ru from the old Pages site:
+        # printf 'mospromstroy.ru\n' > app/mps/-/CNAME
         touch app/mps/-/.nojekyll
     - uses: alex-page/blazing-fast-gh-pages-deploy@v1.1.0
       if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'

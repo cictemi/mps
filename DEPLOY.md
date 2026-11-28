@@ -27,18 +27,19 @@ git push -u origin main
 
 ## 3. Pages + домен
 
-1. Сделайте push в `main` (или **Actions → Deploy → Run workflow**)
-2. Дождитесь зелёного job **Deploy** — появится ветка `gh-pages`
-3. В репозитории: **Settings → Pages**
-4. Source: Deploy from a branch → ветка `gh-pages` / папка `/ (root)` → Save
-5. Custom domain: `mospromstroy.ru` → Save  
-   (файл `CNAME` в репо уже есть; workflow также пишет его в артефакт)
+1. Репозиторий должен быть **Public** (на бесплатном плане GitHub Pages для private недоступен)
+2. Сделайте push в `main` (или **Actions → Deploy → Run workflow**)
+3. Дождитесь зелёного job **Deploy** — появится ветка `gh-pages`
+4. В репозитории: **Settings → Pages**
+5. Source: Deploy from a branch → ветка `gh-pages` / папка `/ (root)` → Save
+6. Сайт по умолчанию: https://cictemi.github.io/mps/
+7. Custom domain `mospromstroy.ru`: снимите его со **старого** репо Pages (сейчас GitHub: «domain already taken»), в `deploy.yml` раскомментируйте запись `CNAME`, запушьте, затем в Settings → Pages укажите домен → Save
 
 ## 4. Проверка
 
 1. **Actions** → workflow **Deploy** должен быть зелёным
-2. Откройте https://mospromstroy.ru  
-   или https://cictemi.github.io/mps/
+2. Откройте https://cictemi.github.io/mps/  
+   после переноса домена — https://mospromstroy.ru
 
 Дальше обычный цикл: правите локально → смотрите `:9080` → `git push` из `app/mps` → сайт обновляется сам.
 
