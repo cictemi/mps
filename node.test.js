@@ -5830,7 +5830,7 @@ var $;
 		Emblem(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/mps-emblem-small.webp");
-			(obj.title) = () => ("Эмблема МосПромСтрой");
+			(obj.title) = () => ("Эмблема МОСПРОМСТРОЙ");
 			(obj.loading) = () => ("eager");
 			return obj;
 		}
@@ -5963,7 +5963,7 @@ var $;
             cta_uri() {
                 return this.contact() === 'korobeinikov'
                     ? 'tel:+74951287750'
-                    : 'https://t.me/Sunandmoon201';
+                    : 'https://t.me/mospromstroy_bot';
             }
             cta_title() {
                 return this.contact() === 'korobeinikov'
@@ -5973,7 +5973,7 @@ var $;
             cta_hint() {
                 return this.contact() === 'korobeinikov'
                     ? 'Владимир Коробейников'
-                    : 'Виталий Ротань';
+                    : '@mospromstroy_bot';
             }
         }
         __decorate([
@@ -5993,14 +5993,14 @@ var $;
 "use strict";
 var $;
 (function ($) {
-    $mol_style_attach("app/mps/nav/nav.view.css", "[app_mps_nav] {\n\tflex: none;\n\tbackground: #0b202b;\n\tcolor: #fff;\n\tz-index: 20;\n\tposition: sticky;\n\ttop: 0;\n}\n\n[app_mps_nav_wrap] {\n\twidth: min(1320px, calc(100% - 48px));\n\tmargin: 0 auto;\n\tmin-height: 84px;\n\talign-items: center;\n\tjustify-content: space-between;\n\tgap: 24px;\n\tflex-wrap: wrap;\n\tpadding: 12px 0;\n}\n\n[app_mps_nav_brand] {\n\talign-items: center;\n\tgap: 14px;\n\ttext-decoration: none;\n\tcolor: #fff;\n\tflex: none;\n}\n\n[app_mps_nav_brand][mol_link_current] {\n\topacity: 1;\n}\n\n[app_mps_nav_emblem] {\n\tdisplay: block;\n\twidth: 60px;\n\theight: 60px;\n\tobject-fit: contain;\n\tflex: none;\n}\n\n[app_mps_nav_brand_text] {\n\tflex-direction: column;\n\tgap: 4px;\n\tjustify-content: center;\n}\n\n[app_mps_nav_brand_title] {\n\tfont-size: 17px;\n\tfont-weight: 750;\n\tletter-spacing: 0.02em;\n\tline-height: 1.2;\n\twhite-space: nowrap;\n}\n\n[app_mps_nav_brand_sub] {\n\tfont-size: 12px;\n\topacity: 0.78;\n\tline-height: 1.3;\n}\n\n[app_mps_nav_links] {\n\talign-items: center;\n\tgap: 18px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_nav_links] > a {\n\tcolor: #d7e2e7;\n\ttext-decoration: none;\n\tfont-size: 13px;\n\tfont-weight: 650;\n\tpadding: 8px 2px;\n\tborder-bottom: 2px solid transparent;\n}\n\n[app_mps_nav_links] > a[mol_link_current] {\n\tcolor: #ffd67a;\n\tborder-bottom-color: #f6c858;\n}\n\n[app_mps_nav_actions] {\n\tflex: none;\n}\n\n[app_mps_nav_cta] {\n\tdisplay: inline-flex;\n\talign-items: center;\n\tjustify-content: center;\n\tpadding: 12px 18px;\n\tbackground: #f6c858;\n\tcolor: #142630;\n\tfont-size: 13px;\n\tfont-weight: 800;\n\ttext-decoration: none;\n\tborder-radius: 5px;\n}\n\n/* hover / active — shared in app/mps/mps.view.css */\n\n@media (max-width: 900px) {\n\t[app_mps_nav_wrap] {\n\t\twidth: calc(100% - 32px);\n\t}\n\t[app_mps_nav_brand_sub] {\n\t\tdisplay: none;\n\t}\n}\n\n@media (max-width: 650px) {\n\t[app_mps_nav_links] {\n\t\twidth: 100%;\n\t\tgap: 12px;\n\t}\n\t[app_mps_nav_actions] {\n\t\twidth: 100%;\n\t}\n\t[app_mps_nav_cta] {\n\t\twidth: 100%;\n\t}\n}\n");
+    $mol_style_attach("app/mps/nav/nav.view.css", "[app_mps_nav] {\n\tflex: none;\n\tbackground: #0b202b;\n\tcolor: #fff;\n\tz-index: 20;\n\tposition: sticky;\n\ttop: 0;\n}\n\n[app_mps_nav_wrap] {\n\twidth: min(1320px, calc(100% - 48px));\n\tmargin: 0 auto;\n\tmin-height: 84px;\n\talign-items: center;\n\tjustify-content: space-between;\n\tgap: 24px;\n\tflex-wrap: wrap;\n\tpadding: 12px 0;\n}\n\n[app_mps_nav_brand] {\n\talign-items: center;\n\tgap: 14px;\n\ttext-decoration: none;\n\tcolor: #fff;\n\tflex: none;\n}\n\n[app_mps_nav_brand][mol_link_current] {\n\topacity: 1;\n}\n\n[app_mps_nav_emblem] {\n\tdisplay: block;\n\twidth: 60px;\n\theight: 60px;\n\tobject-fit: contain;\n\tflex: none;\n}\n\n[app_mps_nav_brand_text] {\n\tflex-direction: column;\n\tgap: 4px;\n\tjustify-content: center;\n}\n\n[app_mps_nav_brand_title] {\n\tfont-size: 17px;\n\tfont-weight: 750;\n\tletter-spacing: 0.02em;\n\tline-height: 1.2;\n\twhite-space: nowrap;\n}\n\n[app_mps_nav_brand_sub] {\n\tfont-size: 12px;\n\topacity: 0.78;\n\tline-height: 1.3;\n}\n\n[app_mps_nav_links] {\n\talign-items: center;\n\tgap: 18px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_nav_links] > a {\n\tcolor: #d7e2e7;\n\ttext-decoration: none;\n\tfont-size: 16px;\n\tfont-weight: 650;\n\tpadding: 8px 2px;\n\tborder-bottom: 2px solid transparent;\n}\n\n[app_mps_nav_links] > a[mol_link_current] {\n\tcolor: #ffd67a;\n\tborder-bottom-color: #f6c858;\n}\n\n[app_mps_nav_actions] {\n\tflex: none;\n}\n\n[app_mps_nav_cta] {\n\tdisplay: inline-flex;\n\talign-items: center;\n\tjustify-content: center;\n\tpadding: 12px 18px;\n\tbackground: #f6c858;\n\tcolor: #142630;\n\tfont-size: 13px;\n\tfont-weight: 800;\n\ttext-decoration: none;\n\tborder-radius: 5px;\n}\n\n/* hover / active — shared in app/mps/mps.view.css */\n\n@media (max-width: 900px) {\n\t[app_mps_nav_wrap] {\n\t\twidth: calc(100% - 32px);\n\t}\n\t[app_mps_nav_brand_sub] {\n\t\tdisplay: none;\n\t}\n}\n\n@media (max-width: 650px) {\n\t[app_mps_nav_links] {\n\t\twidth: 100%;\n\t\tgap: 12px;\n\t}\n\t[app_mps_nav_actions] {\n\t\twidth: 100%;\n\t}\n\t[app_mps_nav_cta] {\n\t\twidth: 100%;\n\t}\n}\n");
 })($ || ($ = {}));
 
 ;
 	($.$app_mps_foot) = class $app_mps_foot extends ($.$mol_view) {
 		Claim(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => (["Консорциум МосПромСтрой объединяет компетенции для реализации"]);
+			(obj.sub) = () => (["Консорциум МОСПРОМСТРОЙ объединяет компетенции для реализации"]);
 			return obj;
 		}
 		contact_uri(){
@@ -6051,11 +6051,49 @@ var $;
 			(obj.sub) = () => ([(this.Claim()), (this.Contacts())]);
 			return obj;
 		}
+		Privacy(){
+			const obj = new this.$.$mol_link();
+			(obj.arg) = () => ({"page": "privacy"});
+			(obj.title) = () => ("Политика ПДн");
+			return obj;
+		}
+		Cookies(){
+			const obj = new this.$.$mol_link();
+			(obj.arg) = () => ({"page": "cookies"});
+			(obj.title) = () => ("Cookie");
+			return obj;
+		}
+		Consent(){
+			const obj = new this.$.$mol_link();
+			(obj.arg) = () => ({"page": "consent"});
+			(obj.title) = () => ("Согласие на обработку данных");
+			return obj;
+		}
+		Legal_note(){
+			const obj = new this.$.$mol_view();
+			(obj.sub) = () => (["Сайт не собирает аналитику посетителя · хостинг GitHub Pages может фиксировать техническую информацию · иллюстрации могут быть концепт‑визуализациями"]);
+			return obj;
+		}
+		Legal_wrap(){
+			const obj = new this.$.$mol_view();
+			(obj.sub) = () => ([
+				(this.Privacy()), 
+				(this.Cookies()), 
+				(this.Consent()), 
+				(this.Legal_note())
+			]);
+			return obj;
+		}
+		Legal(){
+			const obj = new this.$.$mol_view();
+			(obj.sub) = () => ([(this.Legal_wrap())]);
+			return obj;
+		}
 		contact(){
 			return "rotan";
 		}
 		sub(){
-			return [(this.Wrap())];
+			return [(this.Wrap()), (this.Legal())];
 		}
 	};
 	($mol_mem(($.$app_mps_foot.prototype), "Claim"));
@@ -6064,6 +6102,12 @@ var $;
 	($mol_mem(($.$app_mps_foot.prototype), "Email"));
 	($mol_mem(($.$app_mps_foot.prototype), "Contacts"));
 	($mol_mem(($.$app_mps_foot.prototype), "Wrap"));
+	($mol_mem(($.$app_mps_foot.prototype), "Privacy"));
+	($mol_mem(($.$app_mps_foot.prototype), "Cookies"));
+	($mol_mem(($.$app_mps_foot.prototype), "Consent"));
+	($mol_mem(($.$app_mps_foot.prototype), "Legal_note"));
+	($mol_mem(($.$app_mps_foot.prototype), "Legal_wrap"));
+	($mol_mem(($.$app_mps_foot.prototype), "Legal"));
 
 
 ;
@@ -6078,7 +6122,7 @@ var $;
     (function ($$) {
         class $app_mps_foot extends $.$app_mps_foot {
             contact_uri() {
-                return 'https://t.me/Sunandmoon201';
+                return 'https://t.me/mospromstroy_bot';
             }
             contact_title() {
                 return 'Написать в Telegram';
@@ -6086,7 +6130,7 @@ var $;
             contact_hint() {
                 return this.contact() === 'korobeinikov'
                     ? 'Владимир Коробейников'
-                    : 'Виталий Ротань';
+                    : '@mospromstroy_bot';
             }
         }
         __decorate([
@@ -6106,7 +6150,7 @@ var $;
 "use strict";
 var $;
 (function ($) {
-    $mol_style_attach("app/mps/foot/foot.view.css", "[app_mps_foot] {\n\tflex: none;\n\tbackground: #0b202b;\n\tcolor: #c9d7dd;\n}\n\n[app_mps_foot_wrap] {\n\twidth: min(1320px, calc(100% - 48px));\n\tmargin: 0 auto;\n\tpadding: 28px 0;\n\tjustify-content: space-between;\n\talign-items: center;\n\tgap: 18px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_foot_claim] {\n\tfont-weight: 700;\n\tcolor: #fff;\n\tmax-width: 52rem;\n\tline-height: 1.45;\n}\n\n[app_mps_foot_contacts] {\n\tgap: 16px;\n\tflex-wrap: wrap;\n\talign-items: center;\n}\n\n[app_mps_foot_phone],\n[app_mps_foot_email],\n[app_mps_foot_contact] {\n\tcolor: #ffd67a;\n\ttext-decoration: none;\n\tfont-weight: 650;\n}\n\n/* hover / active — shared in app/mps/mps.view.css */\n\n@media (max-width: 650px) {\n\t[app_mps_foot_wrap] {\n\t\twidth: calc(100% - 32px);\n\t\tflex-direction: column;\n\t\talign-items: flex-start;\n\t}\n}\n");
+    $mol_style_attach("app/mps/foot/foot.view.css", "[app_mps_foot] {\n\tflex: none;\n\tbackground: #0b202b;\n\tcolor: #c9d7dd;\n}\n\n[app_mps_foot_wrap] {\n\twidth: min(1320px, calc(100% - 48px));\n\tmargin: 0 auto;\n\tpadding: 28px 0;\n\tjustify-content: space-between;\n\talign-items: center;\n\tgap: 18px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_foot_claim] {\n\tfont-weight: 700;\n\tcolor: #fff;\n\tmax-width: 52rem;\n\tline-height: 1.45;\n}\n\n[app_mps_foot_contacts] {\n\tgap: 16px;\n\tflex-wrap: wrap;\n\talign-items: center;\n}\n\n[app_mps_foot_phone],\n[app_mps_foot_email],\n[app_mps_foot_contact] {\n\tcolor: #ffd67a;\n\ttext-decoration: none;\n\tfont-weight: 650;\n}\n\n[app_mps_foot_legal] {\n\tflex: none;\n\tborder-top: 1px solid rgba(201, 215, 221, 0.18);\n\tbackground: #081820;\n}\n\n[app_mps_foot_legal_wrap] {\n\twidth: min(1320px, calc(100% - 48px));\n\tmargin: 0 auto;\n\tpadding: 14px 0 22px;\n\tgap: 14px 22px;\n\tflex-wrap: wrap;\n\talign-items: baseline;\n}\n\n[app_mps_foot_privacy],\n[app_mps_foot_cookies],\n[app_mps_foot_consent] {\n\tcolor: #9eb4bd;\n\ttext-decoration: none;\n\tfont-size: 0.92rem;\n\tfont-weight: 550;\n}\n\n[app_mps_foot_legal_note] {\n\tflex: 1 1 16rem;\n\tcolor: #7f97a2;\n\tfont-size: 0.84rem;\n\tline-height: 1.4;\n}\n\n/* hover / active — shared in app/mps/mps.view.css */\n\n@media (max-width: 650px) {\n\t[app_mps_foot_wrap],\n\t[app_mps_foot_legal_wrap] {\n\t\twidth: calc(100% - 32px);\n\t\tflex-direction: column;\n\t\talign-items: flex-start;\n\t}\n}\n");
 })($ || ($ = {}));
 
 ;
@@ -6114,7 +6158,7 @@ var $;
 		Hero_image(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/industrial-hub.webp");
-			(obj.title) = () => ("Архитектурная визуализация современного промышленно-логистического комплекса");
+			(obj.title) = () => ("Концепт‑визуализация промышленно-логистического комплекса (не фото готового объекта)");
 			(obj.loading) = () => ("eager");
 			return obj;
 		}
@@ -6139,7 +6183,7 @@ var $;
 		}
 		Hero_lead(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => (["Консорциум «МосПромСтрой» объединяет компетенции строительных, проектных, инженерных, инжиниринговых и производственных компаний для реализации совместных проектов и развития территорий России. Расскажите о задаче — начнём с предметного разговора."]);
+			(obj.sub) = () => (["Консорциум «МОСПРОМСТРОЙ» объединяет компетенции строительных, проектных, инженерных, инжиниринговых и производственных компаний для реализации совместных проектов и развития территорий России. Расскажите о задаче — начнём с предметного разговора."]);
 			return obj;
 		}
 		Discuss(){
@@ -6186,7 +6230,7 @@ var $;
 		Future_image(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/settlement-circle-svetlana.webp");
-			(obj.title) = () => ("Авторская схема организации пешеходных и транспортных связей поселения");
+			(obj.title) = () => ("Концептуальная схема организации связей поселения (иллюстрация идеи)");
 			return obj;
 		}
 		Future_visual(){
@@ -6245,12 +6289,12 @@ var $;
 		Feature_image(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/home-winter-light.webp");
-			(obj.title) = () => ("Загородная архитектура и пространства для жизни");
+			(obj.title) = () => ("Архитектурная концепция загородного дома — визуализация, не фото готового объекта");
 			return obj;
 		}
 		Feature_label(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => (["АРХИТЕКТУРНАЯ КОНЦЕПЦИЯ"]);
+			(obj.sub) = () => (["ВИЗУАЛИЗАЦИЯ · КОНЦЕПЦИЯ"]);
 			return obj;
 		}
 		Feature_picture(){
@@ -6324,7 +6368,7 @@ var $;
 		Service_build_img(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/industrial-factory.webp");
-			(obj.title) = () => ("Визуализация современного промышленного здания");
+			(obj.title) = () => ("Концепт‑визуализация промышленного здания (не фото готового объекта)");
 			return obj;
 		}
 		Service_build_scrim(){
@@ -6459,7 +6503,7 @@ var $;
 		Service_interior_img(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/interior-lounge.webp");
-			(obj.title) = () => ("Современное интерьерное пространство");
+			(obj.title) = () => ("Концепт интерьера — визуализация пространства");
 			return obj;
 		}
 		Service_interior_scrim(){
@@ -6810,7 +6854,7 @@ var $;
 	($.$app_mps_directions) = class $app_mps_directions extends ($.$mol_view) {
 		Eyebrow(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => (["МосПромСтрой · строительный консорциум"]);
+			(obj.sub) = () => (["МОСПРОМСТРОЙ · строительный консорциум"]);
 			return obj;
 		}
 		Title(){
@@ -6821,7 +6865,7 @@ var $;
 		}
 		Lead(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => (["Выберите направление и расскажите о задаче. Под конкретный проект МосПромСтрой объединяет строительные, проектные, инженерные, инжиниринговые и производственные компетенции."]);
+			(obj.sub) = () => (["Выберите направление и расскажите о задаче. Под конкретный проект МОСПРОМСТРОЙ объединяет строительные, проектные, инженерные, инжиниринговые и производственные компетенции."]);
 			return obj;
 		}
 		Discuss(){
@@ -6832,8 +6876,8 @@ var $;
 		}
 		Telegram(){
 			const obj = new this.$.$mol_link();
-			(obj.uri) = () => ("https://t.me/Sunandmoon201");
-			(obj.uri_toggle) = () => ("https://t.me/Sunandmoon201");
+			(obj.uri) = () => ("https://t.me/mospromstroy_bot");
+			(obj.uri_toggle) = () => ("https://t.me/mospromstroy_bot");
 			(obj.relation) = () => ("noopener noreferrer");
 			(obj.title) = () => ("Написать в Telegram");
 			return obj;
@@ -6940,7 +6984,7 @@ var $;
 		Card_fast_img(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/fast-finished-hangar.webp");
-			(obj.title) = () => ("Быстровозводимое готовое здание");
+			(obj.title) = () => ("Концепт‑визуализация быстровозводимого здания");
 			return obj;
 		}
 		Card_fast_title(){
@@ -6977,7 +7021,7 @@ var $;
 		Card_home_img(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/home-river.webp");
-			(obj.title) = () => ("Современный загородный дом");
+			(obj.title) = () => ("Архитектурная визуализация загородного дома (концепт)");
 			return obj;
 		}
 		Card_home_title(){
@@ -7014,7 +7058,7 @@ var $;
 		Card_ind_img(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/industrial-logistics-new.webp");
-			(obj.title) = () => ("Современный промышленный корпус и логистика");
+			(obj.title) = () => ("Концепт‑визуализация промышленного корпуса");
 			return obj;
 		}
 		Card_ind_title(){
@@ -7051,7 +7095,7 @@ var $;
 		Card_com_img(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/commercial-cover-office-russia-flag.webp");
-			(obj.title) = () => ("Современный коммерческий комплекс");
+			(obj.title) = () => ("Концепт‑визуализация коммерческого комплекса");
 			return obj;
 		}
 		Card_com_title(){
@@ -7449,7 +7493,7 @@ var $;
 		Card_int_img(){
 			const obj = new this.$.$mol_image();
 			(obj.uri) = () => ("./app/mps/assets/interior-panoramic-living-41.webp");
-			(obj.title) = () => ("Современный интерьер с панорамным остеклением");
+			(obj.title) = () => ("Концепт интерьера с панорамным остеклением");
 			return obj;
 		}
 		Card_int_title(){
@@ -7512,7 +7556,7 @@ var $;
 		}
 		Bridge_text(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => (["Для сложного объекта могут понадобиться проектировщики, производители, проектные, инженерные, инжиниринговые и строительные компании. МосПромСтрой формирует состав участников под задачу и организует взаимодействие по согласованному плану."]);
+			(obj.sub) = () => (["Для сложного объекта могут понадобиться проектировщики, производители, проектные, инженерные, инжиниринговые и строительные компании. МОСПРОМСТРОЙ формирует состав участников под задачу и организует взаимодействие по согласованному плану."]);
 			return obj;
 		}
 		Bridge_discuss(){
@@ -9118,8 +9162,8 @@ var $;
 		}
 		Manifest_tg(){
 			const obj = new this.$.$mol_link();
-			(obj.uri) = () => ("https://t.me/Sunandmoon201");
-			(obj.uri_toggle) = () => ("https://t.me/Sunandmoon201");
+			(obj.uri) = () => ("https://t.me/mospromstroy_bot");
+			(obj.uri_toggle) = () => ("https://t.me/mospromstroy_bot");
 			(obj.relation) = () => ("noopener noreferrer");
 			(obj.title) = () => ("Или обсудить лично в Telegram");
 			return obj;
@@ -9155,7 +9199,7 @@ var $;
 		}
 		Manifest_body(){
 			const obj = new this.$.$mol_expander();
-			(obj.title) = () => ("Прочитать манифест консорциума «МосПромСтрой»");
+			(obj.title) = () => ("Прочитать манифест консорциума «МОСПРОМСТРОЙ»");
 			(obj.content) = () => ([(this.Manifest_content())]);
 			return obj;
 		}
@@ -9189,12 +9233,12 @@ var $;
 		}
 		Management_text(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => (["МосПромСтрой формирует пул компетентных компаний и выстраивает взаимодействие под конкретный строительный проект. Заказчик обращается в единый центр, а не собирает исполнителей по отдельности."]);
+			(obj.sub) = () => (["МОСПРОМСТРОЙ формирует пул компетентных компаний и выстраивает взаимодействие под конкретный строительный проект. Заказчик обращается в единый центр, а не собирает исполнителей по отдельности."]);
 			return obj;
 		}
 		Management_note(){
 			const obj = new this.$.$mol_view();
-			(obj.sub) = () => (["Модель работы: договор с уполномоченной компанией МосПромСтрой, распределение задач между участниками, управление графиком, бюджетом и качеством."]);
+			(obj.sub) = () => (["Модель работы: договор с уполномоченной компанией МОСПРОМСТРОЙ, распределение задач между участниками, управление графиком, бюджетом и качеством."]);
 			return obj;
 		}
 		Management_link(){
@@ -9516,8 +9560,8 @@ var $;
 		}
 		Telegram(){
 			const obj = new this.$.$mol_link();
-			(obj.uri) = () => ("https://t.me/Sunandmoon201");
-			(obj.uri_toggle) = () => ("https://t.me/Sunandmoon201");
+			(obj.uri) = () => ("https://t.me/mospromstroy_bot");
+			(obj.uri_toggle) = () => ("https://t.me/mospromstroy_bot");
 			(obj.relation) = () => ("noopener noreferrer");
 			(obj.title) = () => ("Написать в Telegram ↗");
 			return obj;
@@ -9670,8 +9714,8 @@ var $;
 		}
 		Call_link(){
 			const obj = new this.$.$mol_link();
-			(obj.uri) = () => ("https://t.me/Sunandmoon201");
-			(obj.uri_toggle) = () => ("https://t.me/Sunandmoon201");
+			(obj.uri) = () => ("https://t.me/mospromstroy_bot");
+			(obj.uri_toggle) = () => ("https://t.me/mospromstroy_bot");
 			(obj.relation) = () => ("noopener noreferrer");
 			(obj.title) = () => ("Написать в Telegram ↗");
 			return obj;
@@ -9701,12 +9745,35 @@ var $;
 			]);
 			return obj;
 		}
+		Privacy(){
+			const obj = new this.$.$mol_link();
+			(obj.arg) = () => ({"page": "privacy"});
+			(obj.title) = () => ("Политика ПДн");
+			return obj;
+		}
+		Consent(){
+			const obj = new this.$.$mol_link();
+			(obj.arg) = () => ({"page": "consent"});
+			(obj.title) = () => ("Текст согласия");
+			return obj;
+		}
+		Legal_note(){
+			const obj = new this.$.$mol_view();
+			(obj.sub) = () => ([
+				"Отправляя обращение, вы соглашаетесь на обработку персональных данных для ответа. ", 
+				(this.Privacy()), 
+				" · ", 
+				(this.Consent())
+			]);
+			return obj;
+		}
 		Call(){
 			const obj = new this.$.$mol_view();
 			(obj.sub) = () => ([
 				(this.Call_title()), 
 				(this.Call_text()), 
-				(this.Call_actions())
+				(this.Call_actions()), 
+				(this.Legal_note())
 			]);
 			return obj;
 		}
@@ -9759,6 +9826,9 @@ var $;
 	($mol_mem(($.$app_mps_contact.prototype), "Call_phone"));
 	($mol_mem(($.$app_mps_contact.prototype), "Call_email"));
 	($mol_mem(($.$app_mps_contact.prototype), "Call_actions"));
+	($mol_mem(($.$app_mps_contact.prototype), "Privacy"));
+	($mol_mem(($.$app_mps_contact.prototype), "Consent"));
+	($mol_mem(($.$app_mps_contact.prototype), "Legal_note"));
 	($mol_mem(($.$app_mps_contact.prototype), "Call"));
 	($mol_mem(($.$app_mps_contact.prototype), "Prep_box"));
 	($mol_mem(($.$app_mps_contact.prototype), "Prep"));
@@ -9768,7 +9838,7 @@ var $;
 "use strict";
 var $;
 (function ($) {
-    $mol_style_attach("app/mps/contact/contact.view.css", "[app_mps_contact] {\n\tflex-direction: column;\n\twidth: 100%;\n}\n\n[app_mps_contact_hero] {\n\tbackground: #0d2735;\n\tcolor: #fff;\n\tpadding: 72px 0 56px;\n}\n\n[app_mps_contact_hero_box],\n[app_mps_contact_prep_box] {\n\twidth: min(1320px, calc(100% - 64px));\n\tmargin: 0 auto;\n\tflex-direction: column;\n}\n\n[app_mps_contact_label],\n[app_mps_contact_kicker] {\n\tfont-size: 12px;\n\tletter-spacing: 0.16em;\n\tfont-weight: 800;\n\tcolor: #ffd67a;\n\tmargin: 0 0 16px;\n}\n\n[app_mps_contact_kicker] {\n\tcolor: #a17b28;\n}\n\n[app_mps_contact_title] {\n\tmargin: 0 0 18px;\n\tfont-size: clamp(34px, 4.2vw, 56px);\n\tletter-spacing: -0.045em;\n\tline-height: 1.1;\n\tfont-weight: 750;\n\tmax-width: 14em;\n}\n\n[app_mps_contact_lead] {\n\tmax-width: 42rem;\n\tcolor: #d5e2e8;\n\tfont-size: 18px;\n\tline-height: 1.65;\n\tmargin: 0 0 28px;\n}\n\n[app_mps_contact_actions],\n[app_mps_contact_call_actions] {\n\tgap: 12px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_contact_phone],\n[app_mps_contact_email],\n[app_mps_contact_telegram],\n[app_mps_contact_call_phone],\n[app_mps_contact_call_email],\n[app_mps_contact_call_link] {\n\tdisplay: inline-flex;\n\talign-items: center;\n\tpadding: 14px 20px;\n\tfont-weight: 800;\n\ttext-decoration: none;\n\tborder-radius: 5px;\n\talign-self: flex-start;\n}\n\n[app_mps_contact_telegram],\n[app_mps_contact_call_link] {\n\tbackground: #f6c858;\n\tcolor: #142630;\n}\n\n[app_mps_contact_phone],\n[app_mps_contact_email],\n[app_mps_contact_call_phone],\n[app_mps_contact_call_email] {\n\tbackground: transparent;\n\tcolor: #ffd67a;\n\tborder: 1px solid rgba(255, 214, 122, 0.45);\n}\n\n/* hover / active — shared in app/mps/mps.view.css */\n\n[app_mps_contact_prep] {\n\tpadding: 72px 0 96px;\n\tbackground: #fff;\n}\n\n[app_mps_contact_prep_title] {\n\tmargin: 0 0 28px;\n\tfont-size: clamp(28px, 3vw, 42px);\n\tletter-spacing: -0.035em;\n\tfont-weight: 750;\n\tcolor: #102635;\n}\n\n[app_mps_contact_grid] {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(3, minmax(0, 1fr));\n\tgap: 16px;\n\tmargin: 0 0 28px;\n}\n\n[app_mps_contact_item1],\n[app_mps_contact_item2],\n[app_mps_contact_item3] {\n\tflex-direction: column;\n\tpadding: 24px;\n\tbackground: #f3f4f1;\n\tborder-top: 3px solid #d4ac50;\n\tgap: 10px;\n}\n\n[app_mps_contact_item1_num],\n[app_mps_contact_item2_num],\n[app_mps_contact_item3_num] {\n\tfont-weight: 800;\n\tcolor: #ae842a;\n}\n\n[app_mps_contact_item1_title],\n[app_mps_contact_item2_title],\n[app_mps_contact_item3_title],\n[app_mps_contact_call_title] {\n\tmargin: 0;\n\tfont-size: 22px;\n\tcolor: #102635;\n}\n\n[app_mps_contact_item1_text],\n[app_mps_contact_item2_text],\n[app_mps_contact_item3_text],\n[app_mps_contact_call_text] {\n\tcolor: #54656a;\n\tfont-size: 15px;\n\tline-height: 1.65;\n}\n\n[app_mps_contact_call] {\n\tflex-direction: column;\n\tgap: 12px;\n\tpadding: 28px;\n\tbackground: #0d2735;\n\tcolor: #fff;\n\tborder-radius: 8px;\n}\n\n[app_mps_contact_call_title] {\n\tcolor: #fff;\n}\n\n[app_mps_contact_call_text] {\n\tcolor: #c9d7dd;\n\tmax-width: 42rem;\n}\n\n@media (max-width: 950px) {\n\t[app_mps_contact_grid] {\n\t\tgrid-template-columns: 1fr;\n\t}\n}\n\n@media (max-width: 650px) {\n\t[app_mps_contact_hero_box],\n\t[app_mps_contact_prep_box] {\n\t\twidth: calc(100% - 36px);\n\t}\n\t[app_mps_contact_phone],\n\t[app_mps_contact_email],\n\t[app_mps_contact_telegram],\n\t[app_mps_contact_call_phone],\n\t[app_mps_contact_call_email],\n\t[app_mps_contact_call_link] {\n\t\twidth: 100%;\n\t\tjustify-content: center;\n\t}\n}\n");
+    $mol_style_attach("app/mps/contact/contact.view.css", "[app_mps_contact] {\n\tflex-direction: column;\n\twidth: 100%;\n}\n\n[app_mps_contact_hero] {\n\tbackground: #0d2735;\n\tcolor: #fff;\n\tpadding: 72px 0 56px;\n}\n\n[app_mps_contact_hero_box],\n[app_mps_contact_prep_box] {\n\twidth: min(1320px, calc(100% - 64px));\n\tmargin: 0 auto;\n\tflex-direction: column;\n}\n\n[app_mps_contact_label],\n[app_mps_contact_kicker] {\n\tfont-size: 12px;\n\tletter-spacing: 0.16em;\n\tfont-weight: 800;\n\tcolor: #ffd67a;\n\tmargin: 0 0 16px;\n}\n\n[app_mps_contact_kicker] {\n\tcolor: #a17b28;\n}\n\n[app_mps_contact_title] {\n\tmargin: 0 0 18px;\n\tfont-size: clamp(34px, 4.2vw, 56px);\n\tletter-spacing: -0.045em;\n\tline-height: 1.1;\n\tfont-weight: 750;\n\tmax-width: 14em;\n}\n\n[app_mps_contact_lead] {\n\tmax-width: 42rem;\n\tcolor: #d5e2e8;\n\tfont-size: 18px;\n\tline-height: 1.65;\n\tmargin: 0 0 28px;\n}\n\n[app_mps_contact_actions],\n[app_mps_contact_call_actions] {\n\tgap: 12px;\n\tflex-wrap: wrap;\n}\n\n[app_mps_contact_phone],\n[app_mps_contact_email],\n[app_mps_contact_telegram],\n[app_mps_contact_call_phone],\n[app_mps_contact_call_email],\n[app_mps_contact_call_link] {\n\tdisplay: inline-flex;\n\talign-items: center;\n\tpadding: 14px 20px;\n\tfont-weight: 800;\n\ttext-decoration: none;\n\tborder-radius: 5px;\n\talign-self: flex-start;\n}\n\n[app_mps_contact_telegram],\n[app_mps_contact_call_link] {\n\tbackground: #f6c858;\n\tcolor: #142630;\n}\n\n[app_mps_contact_phone],\n[app_mps_contact_email],\n[app_mps_contact_call_phone],\n[app_mps_contact_call_email] {\n\tbackground: transparent;\n\tcolor: #ffd67a;\n\tborder: 1px solid rgba(255, 214, 122, 0.45);\n}\n\n/* hover / active — shared in app/mps/mps.view.css */\n\n[app_mps_contact_prep] {\n\tpadding: 72px 0 96px;\n\tbackground: #fff;\n}\n\n[app_mps_contact_prep_title] {\n\tmargin: 0 0 28px;\n\tfont-size: clamp(28px, 3vw, 42px);\n\tletter-spacing: -0.035em;\n\tfont-weight: 750;\n\tcolor: #102635;\n}\n\n[app_mps_contact_grid] {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(3, minmax(0, 1fr));\n\tgap: 16px;\n\tmargin: 0 0 28px;\n}\n\n[app_mps_contact_item1],\n[app_mps_contact_item2],\n[app_mps_contact_item3] {\n\tflex-direction: column;\n\tpadding: 24px;\n\tbackground: #f3f4f1;\n\tborder-top: 3px solid #d4ac50;\n\tgap: 10px;\n}\n\n[app_mps_contact_item1_num],\n[app_mps_contact_item2_num],\n[app_mps_contact_item3_num] {\n\tfont-weight: 800;\n\tcolor: #ae842a;\n}\n\n[app_mps_contact_item1_title],\n[app_mps_contact_item2_title],\n[app_mps_contact_item3_title],\n[app_mps_contact_call_title] {\n\tmargin: 0;\n\tfont-size: 22px;\n\tcolor: #102635;\n}\n\n[app_mps_contact_item1_text],\n[app_mps_contact_item2_text],\n[app_mps_contact_item3_text],\n[app_mps_contact_call_text] {\n\tcolor: #54656a;\n\tfont-size: 15px;\n\tline-height: 1.65;\n}\n\n[app_mps_contact_call] {\n\tflex-direction: column;\n\tgap: 12px;\n\tpadding: 28px;\n\tbackground: #0d2735;\n\tcolor: #fff;\n\tborder-radius: 8px;\n}\n\n[app_mps_contact_call_title] {\n\tcolor: #fff;\n}\n\n[app_mps_contact_call_text] {\n\tcolor: #c9d7dd;\n\tmax-width: 42rem;\n}\n\n[app_mps_contact_legal_note] {\n\tcolor: #9eb4bd;\n\tfont-size: 0.9rem;\n\tline-height: 1.45;\n\tmax-width: 42rem;\n\tflex-wrap: wrap;\n\tgap: 0 0.35rem;\n\talign-items: baseline;\n}\n\n[app_mps_contact_privacy],\n[app_mps_contact_consent] {\n\tcolor: #ffd67a;\n\ttext-decoration: underline;\n\ttext-underline-offset: 2px;\n\tfont-weight: 550;\n}\n\n@media (max-width: 950px) {\n\t[app_mps_contact_grid] {\n\t\tgrid-template-columns: 1fr;\n\t}\n}\n\n@media (max-width: 650px) {\n\t[app_mps_contact_hero_box],\n\t[app_mps_contact_prep_box] {\n\t\twidth: calc(100% - 36px);\n\t}\n\t[app_mps_contact_phone],\n\t[app_mps_contact_email],\n\t[app_mps_contact_telegram],\n\t[app_mps_contact_call_phone],\n\t[app_mps_contact_call_email],\n\t[app_mps_contact_call_link] {\n\t\twidth: 100%;\n\t\tjustify-content: center;\n\t}\n}\n");
 })($ || ($ = {}));
 
 ;
@@ -10989,7 +11059,7 @@ var $;
 "use strict";
 var $;
 (function ($) {
-    $mol_style_attach("app/mps/mps.view.css", "/* Shared CTA press states — whole site\n   Beat [mol_link]:hover background-color via higher specificity + background-color. */\n\n[app_mps_nav_cta][mol_link]:hover,\n[app_mps_nav_cta][mol_link]:focus-visible,\n[app_mps_nav_cta][mol_link]:active,\n[app_mps_home_discuss][mol_link]:hover,\n[app_mps_home_discuss][mol_link]:focus-visible,\n[app_mps_home_discuss][mol_link]:active,\n[app_mps_home_final_discuss][mol_link]:hover,\n[app_mps_home_final_discuss][mol_link]:focus-visible,\n[app_mps_home_final_discuss][mol_link]:active,\n[app_mps_directions_discuss][mol_link]:hover,\n[app_mps_directions_discuss][mol_link]:focus-visible,\n[app_mps_directions_discuss][mol_link]:active,\n[app_mps_directions_bridge_discuss][mol_link]:hover,\n[app_mps_directions_bridge_discuss][mol_link]:focus-visible,\n[app_mps_directions_bridge_discuss][mol_link]:active,\n[app_mps_consortium_manifest_jump][mol_link]:hover,\n[app_mps_consortium_manifest_jump][mol_link]:focus-visible,\n[app_mps_consortium_manifest_jump][mol_link]:active,\n[app_mps_consortium_manifest_join][mol_link]:hover,\n[app_mps_consortium_manifest_join][mol_link]:focus-visible,\n[app_mps_consortium_manifest_join][mol_link]:active,\n[app_mps_consortium_next_join][mol_link]:hover,\n[app_mps_consortium_next_join][mol_link]:focus-visible,\n[app_mps_consortium_next_join][mol_link]:active,\n[app_mps_consortium_end_join][mol_link]:hover,\n[app_mps_consortium_end_join][mol_link]:focus-visible,\n[app_mps_consortium_end_join][mol_link]:active,\n[app_mps_doc_action][mol_link]:hover,\n[app_mps_doc_action][mol_link]:focus-visible,\n[app_mps_doc_action][mol_link]:active,\n[app_mps_contact_telegram][mol_link]:hover,\n[app_mps_contact_telegram][mol_link]:focus-visible,\n[app_mps_contact_telegram][mol_link]:active,\n[app_mps_contact_call_link][mol_link]:hover,\n[app_mps_contact_call_link][mol_link]:focus-visible,\n[app_mps_contact_call_link][mol_link]:active {\n\tbackground: #142630 !important;\n\tbackground-color: #142630 !important;\n\tcolor: #f6c858 !important;\n\tborder: 1px solid #f6c858 !important;\n\tfilter: none !important;\n}\n\n[app_mps_doc_action][mol_link]:nth-child(n+2):hover,\n[app_mps_doc_action][mol_link]:nth-child(n+2):focus-visible,\n[app_mps_home_join][mol_link]:hover,\n[app_mps_home_join][mol_link]:focus-visible,\n[app_mps_directions_telegram][mol_link]:hover,\n[app_mps_directions_telegram][mol_link]:focus-visible,\n[app_mps_directions_bridge_cons][mol_link]:hover,\n[app_mps_directions_bridge_cons][mol_link]:focus-visible,\n[app_mps_consortium_benefits_jump][mol_link]:hover,\n[app_mps_consortium_benefits_jump][mol_link]:focus-visible,\n[app_mps_consortium_next_partners][mol_link]:hover,\n[app_mps_consortium_next_partners][mol_link]:focus-visible,\n[app_mps_contact_phone][mol_link]:hover,\n[app_mps_contact_phone][mol_link]:focus-visible,\n[app_mps_contact_email][mol_link]:hover,\n[app_mps_contact_email][mol_link]:focus-visible,\n[app_mps_contact_call_phone][mol_link]:hover,\n[app_mps_contact_call_phone][mol_link]:focus-visible,\n[app_mps_contact_call_email][mol_link]:hover,\n[app_mps_contact_call_email][mol_link]:focus-visible,\n[app_mps_foot_phone][mol_link]:hover,\n[app_mps_foot_phone][mol_link]:focus-visible,\n[app_mps_foot_email][mol_link]:hover,\n[app_mps_foot_email][mol_link]:focus-visible,\n[app_mps_foot_contact][mol_link]:hover,\n[app_mps_foot_contact][mol_link]:focus-visible {\n\tbackground: rgba(255, 214, 122, 0.14) !important;\n\tbackground-color: rgba(255, 214, 122, 0.14) !important;\n\tcolor: #ffd67a !important;\n\tborder-color: rgba(255, 214, 122, 0.45) !important;\n\tfilter: none !important;\n}\n\n[app_mps_doc_action][mol_link]:nth-child(n+2):active,\n[app_mps_home_join][mol_link]:active,\n[app_mps_directions_telegram][mol_link]:active,\n[app_mps_directions_bridge_cons][mol_link]:active,\n[app_mps_consortium_benefits_jump][mol_link]:active,\n[app_mps_consortium_next_partners][mol_link]:active,\n[app_mps_contact_phone][mol_link]:active,\n[app_mps_contact_email][mol_link]:active,\n[app_mps_contact_call_phone][mol_link]:active,\n[app_mps_contact_call_email][mol_link]:active,\n[app_mps_foot_phone][mol_link]:active,\n[app_mps_foot_email][mol_link]:active,\n[app_mps_foot_contact][mol_link]:active {\n\tbackground: #ffd67a !important;\n\tbackground-color: #ffd67a !important;\n\tcolor: #142630 !important;\n\tborder-color: #ffd67a !important;\n\tfilter: none !important;\n}\n");
+    $mol_style_attach("app/mps/mps.view.css", "/* Shared CTA press states — whole site\n   Beat [mol_link]:hover background-color via higher specificity + background-color. */\n\n[app_mps_nav_cta][mol_link]:hover,\n[app_mps_nav_cta][mol_link]:focus-visible,\n[app_mps_nav_cta][mol_link]:active,\n[app_mps_home_discuss][mol_link]:hover,\n[app_mps_home_discuss][mol_link]:focus-visible,\n[app_mps_home_discuss][mol_link]:active,\n[app_mps_home_final_discuss][mol_link]:hover,\n[app_mps_home_final_discuss][mol_link]:focus-visible,\n[app_mps_home_final_discuss][mol_link]:active,\n[app_mps_directions_discuss][mol_link]:hover,\n[app_mps_directions_discuss][mol_link]:focus-visible,\n[app_mps_directions_discuss][mol_link]:active,\n[app_mps_directions_bridge_discuss][mol_link]:hover,\n[app_mps_directions_bridge_discuss][mol_link]:focus-visible,\n[app_mps_directions_bridge_discuss][mol_link]:active,\n[app_mps_consortium_manifest_jump][mol_link]:hover,\n[app_mps_consortium_manifest_jump][mol_link]:focus-visible,\n[app_mps_consortium_manifest_jump][mol_link]:active,\n[app_mps_consortium_manifest_join][mol_link]:hover,\n[app_mps_consortium_manifest_join][mol_link]:focus-visible,\n[app_mps_consortium_manifest_join][mol_link]:active,\n[app_mps_consortium_next_join][mol_link]:hover,\n[app_mps_consortium_next_join][mol_link]:focus-visible,\n[app_mps_consortium_next_join][mol_link]:active,\n[app_mps_consortium_end_join][mol_link]:hover,\n[app_mps_consortium_end_join][mol_link]:focus-visible,\n[app_mps_consortium_end_join][mol_link]:active,\n[app_mps_doc_action][mol_link]:hover,\n[app_mps_doc_action][mol_link]:focus-visible,\n[app_mps_doc_action][mol_link]:active,\n[app_mps_contact_telegram][mol_link]:hover,\n[app_mps_contact_telegram][mol_link]:focus-visible,\n[app_mps_contact_telegram][mol_link]:active,\n[app_mps_contact_call_link][mol_link]:hover,\n[app_mps_contact_call_link][mol_link]:focus-visible,\n[app_mps_contact_call_link][mol_link]:active {\n\tbackground: #142630 !important;\n\tbackground-color: #142630 !important;\n\tcolor: #f6c858 !important;\n\tborder: 1px solid #f6c858 !important;\n\tfilter: none !important;\n}\n\n[app_mps_doc_action][mol_link]:nth-child(n+2):hover,\n[app_mps_doc_action][mol_link]:nth-child(n+2):focus-visible,\n[app_mps_home_join][mol_link]:hover,\n[app_mps_home_join][mol_link]:focus-visible,\n[app_mps_directions_telegram][mol_link]:hover,\n[app_mps_directions_telegram][mol_link]:focus-visible,\n[app_mps_directions_bridge_cons][mol_link]:hover,\n[app_mps_directions_bridge_cons][mol_link]:focus-visible,\n[app_mps_consortium_benefits_jump][mol_link]:hover,\n[app_mps_consortium_benefits_jump][mol_link]:focus-visible,\n[app_mps_consortium_next_partners][mol_link]:hover,\n[app_mps_consortium_next_partners][mol_link]:focus-visible,\n[app_mps_contact_phone][mol_link]:hover,\n[app_mps_contact_phone][mol_link]:focus-visible,\n[app_mps_contact_email][mol_link]:hover,\n[app_mps_contact_email][mol_link]:focus-visible,\n[app_mps_contact_call_phone][mol_link]:hover,\n[app_mps_contact_call_phone][mol_link]:focus-visible,\n[app_mps_contact_call_email][mol_link]:hover,\n[app_mps_contact_call_email][mol_link]:focus-visible,\n[app_mps_foot_phone][mol_link]:hover,\n[app_mps_foot_phone][mol_link]:focus-visible,\n[app_mps_foot_email][mol_link]:hover,\n[app_mps_foot_email][mol_link]:focus-visible,\n[app_mps_foot_contact][mol_link]:hover,\n[app_mps_foot_contact][mol_link]:focus-visible,\n[app_mps_foot_privacy][mol_link]:hover,\n[app_mps_foot_privacy][mol_link]:focus-visible,\n[app_mps_foot_cookies][mol_link]:hover,\n[app_mps_foot_cookies][mol_link]:focus-visible,\n[app_mps_foot_consent][mol_link]:hover,\n[app_mps_foot_consent][mol_link]:focus-visible {\n\tbackground: rgba(255, 214, 122, 0.14) !important;\n\tbackground-color: rgba(255, 214, 122, 0.14) !important;\n\tcolor: #ffd67a !important;\n\tborder-color: rgba(255, 214, 122, 0.45) !important;\n\tfilter: none !important;\n}\n\n[app_mps_doc_action][mol_link]:nth-child(n+2):active,\n[app_mps_home_join][mol_link]:active,\n[app_mps_directions_telegram][mol_link]:active,\n[app_mps_directions_bridge_cons][mol_link]:active,\n[app_mps_consortium_benefits_jump][mol_link]:active,\n[app_mps_consortium_next_partners][mol_link]:active,\n[app_mps_contact_phone][mol_link]:active,\n[app_mps_contact_email][mol_link]:active,\n[app_mps_contact_call_phone][mol_link]:active,\n[app_mps_contact_call_email][mol_link]:active,\n[app_mps_foot_phone][mol_link]:active,\n[app_mps_foot_email][mol_link]:active,\n[app_mps_foot_contact][mol_link]:active {\n\tbackground: #ffd67a !important;\n\tbackground-color: #ffd67a !important;\n\tcolor: #142630 !important;\n\tborder-color: #ffd67a !important;\n\tfilter: none !important;\n}\n");
 })($ || ($ = {}));
 
 ;
@@ -11035,7 +11105,7 @@ var $;
                     title: 'Сначала поговорим о вашей задаче',
                     lead: 'Не предлагаем заполнять длинную анкету или сразу вступать в объединение. Расскажите, чем занимается ваша компания и что вы хотите развивать. Найдём, в чём можем быть полезны друг другу.',
                     actions: [
-                        { title: 'Написать в Telegram', uri: 'https://t.me/Sunandmoon201' },
+                        { title: 'Написать в Telegram', uri: 'https://t.me/mospromstroy_bot' },
                         { title: 'О консорциуме', page: 'consortium' },
                     ],
                 },
@@ -11065,7 +11135,7 @@ var $;
                     title: 'Начнём с личного разговора',
                     text: 'Напишите в Telegram — кратко представьте компанию и задачу. Подскажем, какие данные полезны для следующего шага.',
                     actions: [
-                        { title: 'Написать в Telegram', uri: 'https://t.me/Sunandmoon201' },
+                        { title: 'Написать в Telegram', uri: 'https://t.me/mospromstroy_bot' },
                         { title: 'Условия партнёрства', page: 'partners' },
                     ],
                 },
@@ -11123,7 +11193,7 @@ var $;
                     lead: 'Проектирование и строительство индивидуальных домов. Сначала — образ жизни и архитектура; затем — инженерия, стоимость и понятная последовательность решений.',
                     actions: [
                         { title: 'Обсудить проект', page: 'contact' },
-                        { title: 'Написать в Telegram', uri: 'https://t.me/Sunandmoon201' },
+                        { title: 'Написать в Telegram', uri: 'https://t.me/mospromstroy_bot' },
                     ],
                 },
                 {
@@ -11132,12 +11202,12 @@ var $;
                     title: 'Дом начинается с образа жизни',
                     lead: 'Не типовой выбор из каталога, а продуманный дом под задачи семьи, участка, климата и бюджета.',
                     items: [
-                        { title: 'Дом у воды', text: 'Ориентация на ландшафт, виды и связь дома с участком.', image: 'home-river.webp' },
-                        { title: 'Зимний свет', text: 'Остекление и архитектура для круглогодичного проживания.', image: 'home-winter-light.webp' },
-                        { title: 'Современная резиденция', text: 'Пространство для семьи, приватность и индивидуальный характер.', image: '15_home_panoramic_evening.webp' },
-                        { title: 'Резиденция с внутренним двором', text: 'Приватное пространство, собственный сад и защищённые зоны отдыха.', image: '14_home_courtyard_residence.webp' },
-                        { title: 'Архив решений', text: 'Примеры индивидуальных домов и планировочных подходов.', image: 'house-archive-01.webp' },
-                        { title: 'Детали образа', text: 'Фасады, террасы и работа с окружением участка.', image: 'house-archive-02.webp' },
+                        { title: 'Дом у воды', text: 'Концепт‑визуализация: ориентация на ландшафт, виды и связь дома с участком.', image: 'home-river.webp' },
+                        { title: 'Зимний свет', text: 'Концепт‑визуализация: остекление и архитектура для круглогодичного проживания.', image: 'home-winter-light.webp' },
+                        { title: 'Современная резиденция', text: 'Концепт‑визуализация: пространство для семьи, приватность и индивидуальный характер.', image: '15_home_panoramic_evening.webp' },
+                        { title: 'Резиденция с внутренним двором', text: 'Концепт‑визуализация: приватное пространство, сад и защищённые зоны отдыха.', image: '14_home_courtyard_residence.webp' },
+                        { title: 'Архив решений', text: 'Концепт‑визуализации индивидуальных домов и планировочных подходов.', image: 'house-archive-01.webp' },
+                        { title: 'Детали образа', text: 'Концепт‑визуализация: фасады, террасы и работа с окружением участка.', image: 'house-archive-02.webp' },
                     ],
                 },
                 {
@@ -11242,7 +11312,7 @@ var $;
                     lead: 'Проектируем впечатление и повседневный опыт: планировка, свет, материалы, эргономика и характер пространства.',
                     actions: [
                         { title: 'Обсудить проект', page: 'contact' },
-                        { title: 'Написать в Telegram', uri: 'https://t.me/Sunandmoon201' },
+                        { title: 'Написать в Telegram', uri: 'https://t.me/mospromstroy_bot' },
                     ],
                 },
                 {
@@ -11250,12 +11320,12 @@ var $;
                     overline: 'ПРОСТРАНСТВА',
                     title: 'Интерьеры с характером',
                     items: [
-                        { title: 'Гостиная', text: 'Пространство для встреч, отдыха и жизни.', image: 'interior-living.webp' },
-                        { title: 'Обеденная зона', text: 'Материалы и свет в ежедневном сценарии.', image: 'interior-dining.webp' },
-                        { title: 'Галерейное пространство', text: 'Экспозиция, маршруты и работа со светом.', image: 'interior-gallery.webp' },
-                        { title: 'Панорамная гостиная', text: 'Естественный свет и выразительные материалы.', image: 'interior-panoramic-living-41.webp' },
-                        { title: 'Lounge', text: 'Атмосфера отдыха и общения.', image: 'interior-lounge.webp' },
-                        { title: 'Коммерческое лобби', text: 'Общественный интерьер с зоной приёма посетителей.', image: 'interior-commercial-lobby-new.webp' },
+                        { title: 'Гостиная', text: 'Концепт интерьера: пространство для встреч, отдыха и жизни.', image: 'interior-living.webp' },
+                        { title: 'Обеденная зона', text: 'Концепт интерьера: материалы и свет в ежедневном сценарии.', image: 'interior-dining.webp' },
+                        { title: 'Галерейное пространство', text: 'Концепт интерьера: экспозиция, маршруты и работа со светом.', image: 'interior-gallery.webp' },
+                        { title: 'Панорамная гостиная', text: 'Концепт интерьера: естественный свет и выразительные материалы.', image: 'interior-panoramic-living-41.webp' },
+                        { title: 'Lounge', text: 'Концепт интерьера: атмосфера отдыха и общения.', image: 'interior-lounge.webp' },
+                        { title: 'Коммерческое лобби', text: 'Концепт интерьера: общественное пространство с зоной приёма.', image: 'interior-commercial-lobby-new.webp' },
                     ],
                 },
                 {
@@ -11353,7 +11423,7 @@ var $;
                     lead: 'Производственные корпуса, складская инфраструктура и комплексные строительные задачи. Объединяем профильные компетенции под параметры конкретного объекта.',
                     actions: [
                         { title: 'Обсудить проект', page: 'contact' },
-                        { title: 'Написать в Telegram', uri: 'https://t.me/Sunandmoon201' },
+                        { title: 'Написать в Telegram', uri: 'https://t.me/mospromstroy_bot' },
                     ],
                 },
                 {
@@ -11404,7 +11474,7 @@ var $;
                     kind: 'hero',
                     crumb: 'Главная / Направления / Строительство',
                     overline: 'КОНСОРЦИУМ «МОСПРОМСТРОЙ»',
-                    title: 'Коммерческое строительство под ключ',
+                    title: 'Коммерческое строительство',
                     lead: 'Гостиницы, кафе, рестораны, магазины, офисы, банные и СПА-комплексы — коммерческие объекты со своими требованиями к технологии, клиентскому потоку и эксплуатации.',
                     actions: [
                         { title: 'Обсудить проект', page: 'contact' },
@@ -11415,10 +11485,10 @@ var $;
                     kind: 'cards',
                     title: 'Какие коммерческие объекты рассматриваем',
                     items: [
-                        { title: 'Гостиницы и мини-отели', text: 'Планировка номеров, лобби, технические помещения и пространства для гостей.', image: 'commercial-hotel-entrance.webp' },
-                        { title: 'Кафе и рестораны', text: 'Посадочные залы, кухни, технологические зоны, фасад и терраса.', image: 'commercial-cafe-moscow-terrace.webp' },
-                        { title: 'Магазины и торговые помещения', text: 'Входные группы, торговый зал, подсобные помещения и логика движения.', image: 'commercial-store-urban-block.webp' },
-                        { title: 'Бани и СПА-комплексы', text: 'Зоны отдыха, водные и сервисные пространства для загородного и городского формата.', image: 'commercial-spa-complex.webp' },
+                        { title: 'Гостиницы и мини-отели', text: 'Концепт‑визуализация: планировка номеров, лобби и пространства для гостей.', image: 'commercial-hotel-entrance.webp' },
+                        { title: 'Кафе и рестораны', text: 'Концепт‑визуализация: залы, кухни, фасад и терраса.', image: 'commercial-cafe-moscow-terrace.webp' },
+                        { title: 'Магазины и торговые помещения', text: 'Концепт‑визуализация: входные группы, торговый зал и логика движения.', image: 'commercial-store-urban-block.webp' },
+                        { title: 'Бани и СПА-комплексы', text: 'Концепт‑визуализация: зоны отдыха и сервисные пространства.', image: 'commercial-spa-complex.webp' },
                     ],
                 },
                 {
@@ -11427,7 +11497,7 @@ var $;
                     title: 'Под задачу бизнеса',
                     paragraphs: [
                         'Учитываем назначение объекта, клиентский поток, сценарии эксплуатации и требования к будущим арендаторам или гостям.',
-                        'Можно обсудить проектирование, технического заказчика, координацию подрядчиков и строительство коммерческого объекта под ключ.',
+                        'Можно обсудить проектирование, технического заказчика, координацию подрядчиков и возможный формат реализации коммерческого объекта — состав работ согласовывается отдельно.',
                         'Рассматриваем объекты в Москве и Подмосковье. Также может потребоваться дизайн помещений, быстровозводимая конструкция или подготовка площадки.',
                     ],
                 },
@@ -11541,7 +11611,7 @@ var $;
                     lead: 'Электротехническое оборудование, кабель и сопутствующие позиции по спецификации. Обсуждаем технические параметры, объёмы, логистику и условия поставки.',
                     actions: [
                         { title: 'Обсудить проект', page: 'contact' },
-                        { title: 'Написать в Telegram', uri: 'https://t.me/Sunandmoon201' },
+                        { title: 'Написать в Telegram', uri: 'https://t.me/mospromstroy_bot' },
                     ],
                 },
                 {
@@ -11566,7 +11636,7 @@ var $;
                     kind: 'cta',
                     title: 'Есть спецификация?',
                     text: 'Пришлите номенклатуру, объёмы и сроки — подготовим следующий шаг.',
-                    actions: [{ title: 'Написать в Telegram', uri: 'https://t.me/Sunandmoon201' }],
+                    actions: [{ title: 'Написать в Telegram', uri: 'https://t.me/mospromstroy_bot' }],
                 },
             ],
         },
@@ -11636,7 +11706,7 @@ var $;
                     lead: 'Помогаем сформировать техническое задание, организовать инженерные обследования, определить проектные и инжиниринговые компетенции для модернизации и строительства.',
                     actions: [
                         { title: 'Обсудить проект', page: 'contact' },
-                        { title: 'Написать в Telegram', uri: 'https://t.me/Sunandmoon201' },
+                        { title: 'Написать в Telegram', uri: 'https://t.me/mospromstroy_bot' },
                     ],
                 },
                 {
@@ -11681,7 +11751,7 @@ var $;
                     lead: 'Физический архитектурный макет или цифровая 3D-модель помогают обсуждать масштаб, архитектуру, территорию и будущий результат.',
                     actions: [
                         { title: 'Обсудить проект', page: 'contact' },
-                        { title: 'Написать в Telegram', uri: 'https://t.me/Sunandmoon201' },
+                        { title: 'Написать в Telegram', uri: 'https://t.me/mospromstroy_bot' },
                     ],
                 },
                 {
@@ -11717,7 +11787,7 @@ var $;
             blocks: [
                 {
                     kind: 'hero',
-                    crumb: 'Главная / МосПромСтрой',
+                    crumb: 'Главная / МОСПРОМСТРОЙ',
                     overline: 'РУКОВОДИТЕЛЯМ КОМПАНИЙ',
                     title: 'Какую задачу вашей компании проще решить вместе?',
                     lead: 'У вас есть опыт, команда и бизнес. У других руководителей — решения, технологии и ресурсы, которые могут усилить ваши возможности. Давайте познакомимся и найдём точки совместного роста.',
@@ -11729,8 +11799,8 @@ var $;
                 {
                     kind: 'media',
                     image: 'partners-project-meeting.webp',
-                    alt: 'Встреча партнёров по проекту',
-                    caption: 'Самостоятельные компании. Общие возможности.',
+                    alt: 'Фото или иллюстрация встречи партнёров по проекту',
+                    caption: 'Самостоятельные компании. Общие возможности. Участники консорциума.',
                 },
                 {
                     kind: 'steps',
@@ -11747,7 +11817,7 @@ var $;
                     overline: 'ОБЩИЙ ИНТЕРЕС',
                     title: 'Ваш бизнес остаётся вашим',
                     paragraphs: [
-                        'МосПромСтрой объединяет руководителей и компании вокруг конкретных задач. Участники сохраняют самостоятельность, специализацию и репутацию, а формат работы по каждому проекту согласуют отдельно.',
+                        'МОСПРОМСТРОЙ объединяет руководителей и компании вокруг конкретных задач. Участники сохраняют самостоятельность, специализацию и репутацию, а формат работы по каждому проекту согласуют отдельно.',
                     ],
                 },
                 {
@@ -11764,7 +11834,7 @@ var $;
             blocks: [
                 {
                     kind: 'hero',
-                    crumb: 'Главная / МосПромСтрой',
+                    crumb: 'Главная / МОСПРОМСТРОЙ',
                     overline: 'ПРОЕКТЫ',
                     title: 'Направления проектов и компетенции участников',
                     lead: 'Строительство, архитектура и инженерия — от замысла и обследования до организации работ. Узнайте, какие компетенции можно объединить для вашей задачи.',
@@ -11800,7 +11870,7 @@ var $;
             blocks: [
                 {
                     kind: 'hero',
-                    crumb: 'Главная / МосПромСтрой',
+                    crumb: 'Главная / МОСПРОМСТРОЙ',
                     overline: 'ПЛОЩАДКИ И ТЕРРИТОРИИ',
                     title: 'У участка может быть следующий сценарий развития',
                     lead: 'Реконструкция, новое строительство или совместная инициатива. Начинаем с понимания площадки, её статуса и задачи собственника.',
@@ -11812,8 +11882,8 @@ var $;
                 {
                     kind: 'media',
                     image: 'offer-site-land.webp',
-                    alt: 'Участок для развития',
-                    caption: 'Объединяем компетенции. Развиваем проекты.',
+                    alt: 'Концепт‑иллюстрация участка для развития',
+                    caption: 'Объединяем компетенции. Развиваем проекты. Иллюстрация носит ознакомительный характер.',
                 },
                 {
                     kind: 'steps',
@@ -11840,6 +11910,181 @@ var $;
                     title: 'Есть площадка или существующее здание?',
                     text: 'Опишите местоположение, примерную площадь и задачу.',
                     actions: [{ title: 'Обсудить площадку', page: 'contact' }],
+                },
+            ],
+        },
+        privacy: {
+            id: 'privacy',
+            contact: 'rotan',
+            blocks: [
+                {
+                    kind: 'hero',
+                    crumb: 'Правовая информация',
+                    overline: '152‑ФЗ · ВЕРСИЯ 2 · 01.03.2026',
+                    title: 'Политика обработки персональных данных',
+                    lead: 'Сайт mospromstroy.ru спроектирован так, чтобы не собирать информацию о пользователе: без форм анкет, без профилирующей аналитики и без скрытого трекинга. Политика нужна на случай добровольного обращения через Telegram, телефон или почту и для технических логов инфраструктуры.',
+                },
+                {
+                    kind: 'text',
+                    overline: '1. ОБЩИЕ ПОЛОЖЕНИЯ',
+                    title: 'Зачем нужна политика',
+                    paragraphs: [
+                        'Консорциум «МОСПРОМСТРОЙ» в лице Коробейникова В.В. (далее — оператор персональных данных на данном информационном ресурсе) действует в форме кооперации, без образования юридического лица. Принимает и обрабатывает переданную информацию в соответствии с Федеральным законом от 27.07.2006 № 152‑ФЗ «О персональных данных» и разъясняет права субъекта персональных данных и обязанности оператора.',
+                        'Запросы к оператору персональных данных: mail@mospromstroy.ru, +7 (495) 128-77-50, Telegram @mospromstroy_bot. Договоры с заказчиками и участниками заключаются отдельно: стороной договора выступает соответствующий участник или иное согласованное лицо.',
+                        'Сайт информационный и спроектирован так, чтобы не собирать сведения о посетителе: нет форм сбора персональных данных, нет счётчиков веб‑аналитики и маркетинговых пикселей. Просмотр страниц сам по себе не создаёт анкету или профиль пользователя.',
+                        'Если вы сами обращаетесь через Telegram‑бот @mospromstroy_bot, телефон или mail@mospromstroy.ru, обработка касается только данных, которые вы добровольно сообщаете для ответа. Отдельное согласие запрашивается в боте и в формах, если они появятся. Сайт не является публичной офертой.',
+                    ],
+                },
+                {
+                    kind: 'text',
+                    overline: '2. КАКИЕ ДАННЫЕ ОБРАБАТЫВАЕМ',
+                    title: 'Состав персональных данных',
+                    paragraphs: [
+                        'Сайт как информационный ресурс персональные данные посетителя не запрашивает и не накапливает, аналитику поведения пользователя не ведёт. Обработка анкетных данных начинается только если вы инициируете контакт.',
+                        'При обращении по проекту или знакомстве компании мы можем получать: имя и фамилию; должность; наименование организации; номер телефона; адрес электронной почты; никнейм и идентификатор в Telegram; сведения о задаче, объекте, регионе и сроках; иные данные, которые вы добровольно сообщаете в переписке.',
+                        'Предупреждение о хостинге: сайт размещается на GitHub Pages (инфраструктура github.io / GitHub). Сам сайт аналитику пользователя не собирает, однако хостинг‑провайдер может автоматически обрабатывать техническую информацию, необходимую для отдачи страниц (в частности IP‑адрес, сведения о браузере и устройстве, время и адрес запроса, служебные журналы). Такая обработка выполняется средствами GitHub по его правилам; мы не подключаем на сайте отдельные счётчики веб‑аналитики. Актуальные условия: политика конфиденциальности GitHub (docs.github.com / github.com/privacy). Подробнее — на странице «Файлы cookie».',
+                        'На сайте могут публиковаться имя, должность, фотография и иные сведения об участниках консорциума и представителях (в том числе Коробейников В.В., Сердюкова С. и иные члены), а также материалы совместных встреч — в связи с их участием в консорциуме и для представления компетенций объединения. Публикация касается делового контекста участия, а не частных сведений.'
+                    ],
+                },
+                {
+                    kind: 'text',
+                    overline: '3. ЦЕЛИ И ПРАВОВЫЕ ОСНОВАНИЯ',
+                    title: 'Для чего нужны данные',
+                    paragraphs: [
+                        'Цели обработки: ответ на обращения; подготовка коммерческого предложения и переговоры; организация встреч и совместных проектов; ведение деловой переписки; исполнение договора, если он заключён; соблюдение требований законодательства; защита прав и законных интересов оператора.',
+                        'Правовые основания (ст. 6 152‑ФЗ): согласие субъекта; обработка, необходимая для заключения и исполнения договора по инициативе субъекта; обработка, необходимая для осуществления прав и законных интересов оператора при условии, что не нарушаются права субъекта; иные основания, предусмотренные законом.',
+                        'Специальные категории персональных данных и биометрия через сайт и бот намеренно не собираются. Просим не направлять паспортные данные, СНИЛС и иные избыточные сведения без отдельного запроса.',
+                    ],
+                },
+                {
+                    kind: 'text',
+                    overline: '4. КАК ОБРАБАТЫВАЕМ И ХРАНИМ',
+                    title: 'Действия с данными, сроки, передача',
+                    paragraphs: [
+                        'Обработка включает сбор, запись, систематизацию, накопление, хранение, уточнение, использование, передачу (предоставление, доступ), блокирование, удаление и уничтожение — в объёме, необходимом для целей обращения.',
+                        'Данные обрабатываются с использованием средств автоматизации (сайт, мессенджеры, почта, облачные сервисы) и без них (телефонные переговоры, бумажные материалы при необходимости).',
+                        'Срок хранения: до достижения целей обработки либо до отзыва согласия / требования об удалении — если иное не требуется законом или договором. Переписка по незаключённым обращениям, как правило, хранится не дольше 12 месяцев с даты последнего контакта, если нет оснований для более длительного хранения.',
+                        'Передача третьим лицам возможна: подрядчикам и участникам консорциума — только в объёме, нужном для ответа на вашу задачу и с соблюдением конфиденциальности; хостинг‑провайдеру GitHub Pages и оператору связи/мессенджера — как инфраструктуре доставки; государственным органам — по законному требованию.',
+                        'Трансграничная передача персональных данных не является нашей целью. Просмотр сайта через GitHub Pages может означать обработку технических данных инфраструктурой GitHub, в том числе за пределами РФ, по правилам GitHub. Для переписки при необходимости предложим канал на территории РФ (телефон, почта на домене .ru).',
+                    ],
+                },
+                {
+                    kind: 'text',
+                    overline: '5. ПРАВА СУБЪЕКТА',
+                    title: 'Что вы можете запросить',
+                    paragraphs: [
+                        'Вы вправе получить сведения об обработке ваших данных, требовать уточнения, блокирования или уничтожения при наличии оснований, отозвать согласие, обжаловать действия оператора в Роскомнадзор или суд.',
+                        'Запросы направляйте на mail@mospromstroy.ru с темой «Персональные данные». Мы ответим в сроки, установленные 152‑ФЗ. Для идентификации можем запросить подтверждение, что запрос исходит от субъекта данных.',
+                        'Отзыв согласия не влияет на законность обработки, совершённой до отзыва, и не отменяет обработку, которая допускается без согласия.',
+                    ],
+                },
+                {
+                    kind: 'text',
+                    overline: '6. ЗАЩИТА И ИНЫЕ СВЕДЕНИЯ',
+                    title: 'Меры, изображения, изменения',
+                    paragraphs: [
+                        'Оператор принимает организационные и технические меры, разумные для характера обработки: ограничение доступа к переписке, использование рабочих аккаунтов, актуализация доступов, осторожность при обмене файлами.',
+                        'Изображения на сайте: часть иллюстраций — архитектурные концепции, визуализации и обобщённые сцены, а не фотографии конкретных сданных объектов. Подписи и атрибуты изображений уточняют характер материала. Фотографии узнаваемых людей — участников консорциума и деловых встреч — публикуются в связи с их членством / участием в совместной деятельности консорциума.',
+                        'Оператор вправе изменять Политику. Актуальная редакция публикуется на этой странице с указанием версии и даты. Существенные изменения, влияющие на уже данное согласие, могут потребовать повторного информирования.',
+                        'Связанные документы: «Согласие на обработку персональных данных», «Файлы cookie», текст приветствия Telegram‑бота (см. каталог legal/ в исходниках сайта).',
+                    ],
+                },
+                {
+                    kind: 'cta',
+                    overline: 'КОНТАКТЫ ПО ПДн',
+                    title: 'Вопросы об обработке данных',
+                    text: 'Напишите на mail@mospromstroy.ru или в Telegram‑бот. Перед отправкой обращения можно ознакомиться с текстом согласия.',
+                    actions: [
+                        { title: 'Текст согласия', page: 'consent' },
+                        { title: 'Файлы cookie', page: 'cookies' },
+                        { title: 'Написать в Telegram', uri: 'https://t.me/mospromstroy_bot' },
+                    ],
+                },
+            ],
+        },
+        cookies: {
+            id: 'cookies',
+            contact: 'rotan',
+            blocks: [
+                {
+                    kind: 'hero',
+                    crumb: 'Правовая информация',
+                    overline: 'COOKIE · ВЕРСИЯ 2 · 01.03.2026',
+                    title: 'Файлы cookie и схожие технологии',
+                    lead: 'Сайт спроектирован так, чтобы не собирать информацию о пользователе. Ниже — что это значит для cookie и технических данных.',
+                },
+                {
+                    kind: 'text',
+                    overline: 'ТЕКУЩЕЕ СОСТОЯНИЕ',
+                    title: 'Что используется сейчас',
+                    paragraphs: [
+                        'Сам сайт аналитику пользователя не собирает: нет Яндекс.Метрики, Google Analytics, маркетинговых пикселей и форм сбора данных о посетителе. Профиль поведения на стороне сайта не строится.',
+                        'Предупреждение: хостинг — GitHub Pages (github.io / инфраструктура GitHub). При открытии страниц GitHub как провайдер хостинга может собирать и обрабатывать техническую информацию (IP, User‑Agent, журналы запросов и иные сведения, предусмотренные его политикой). Это не наша сайт‑аналитика; объём и цели такой обработки определяются GitHub.',
+                        'Локальное хранилище браузера может использоваться только для навигации и интерфейса (например, адрес текущей страницы). Это функциональные данные, не маркетинговый трекинг.',
+                    ],
+                },
+                {
+                    kind: 'text',
+                    overline: 'ЕСЛИ ПОДКЛЮЧИМ СОБСТВЕННУЮ АНАЛИТИКУ',
+                    title: 'Что изменится при появлении наших счётчиков',
+                    paragraphs: [
+                        'Сейчас собственных счётчиков нет. Если подключим — появится уведомление (баннер) с возможностью принять или отклонить необязательные cookie.',
+                        'В Политике и на этой странице укажем: название сервиса, цели, срок хранения, ссылку на политику поставщика и способ отключения.',
+                        'Отказ от наших аналитических cookie не блокирует просмотр информационных страниц. Техническая обработка на стороне GitHub Pages при этом может сохраняться как часть работы хостинга.',
+                    ],
+                },
+                {
+                    kind: 'cta',
+                    title: 'Связанные документы',
+                    text: 'Порядок обработки персональных данных — в Политике. Текст согласия — на отдельной странице.',
+                    actions: [
+                        { title: 'Политика ПДн', page: 'privacy' },
+                        { title: 'Согласие', page: 'consent' },
+                    ],
+                },
+            ],
+        },
+        consent: {
+            id: 'consent',
+            contact: 'rotan',
+            blocks: [
+                {
+                    kind: 'hero',
+                    crumb: 'Правовая информация',
+                    overline: 'СОГЛАСИЕ · ВЕРСИЯ 2 · 01.03.2026',
+                    title: 'Согласие на обработку персональных данных',
+                    lead: 'Текст для чекбокса веб‑форм, стартового сценария Telegram‑бота и иных каналов, где вы оставляете контакты для ответа на обращение.',
+                },
+                {
+                    kind: 'text',
+                    overline: 'ФОРМУЛИРОВКА ДЛЯ ФОРМ И БОТА',
+                    title: 'Согласие субъекта персональных данных',
+                    paragraphs: [
+                        'Я даю согласие Консорциуму «МОСПРОМСТРОЙ» в лице Коробейникова В.В. (далее — оператор персональных данных на данном информационном ресурсе; контакты: mail@mospromstroy.ru, +7 (495) 128-77-50, Telegram @mospromstroy_bot), на обработку моих персональных данных, указанных в обращении, включая имя, телефон, адрес электронной почты, сведения об организации и содержание запроса.',
+                        'Цель обработки — рассмотрение обращения, обратная связь, подготовка предложения и ведение деловой переписки. Способы обработки: сбор, запись, хранение, использование, передача участникам консорциума и подрядчикам в объёме, необходимом для ответа, удаление по достижении цели или по моему требованию.',
+                        'Мне известно: консорциум действует в форме кооперации, без образования юридического лица; сам сайт аналитику пользователя не собирает; хостинг GitHub Pages (github.io / инфраструктура GitHub) может обрабатывать техническую информацию при просмотре страниц — по правилам GitHub, вне рамок настоящего согласия на ответ на обращение.',
+                        'Согласие действует до его отзыва. Отозвать согласие можно письмом на mail@mospromstroy.ru с темой «Отзыв согласия» (адресат — оператор персональных данных). С Политикой обработки персональных данных и сведениями о cookie я ознакомлен(а).',
+                    ],
+                },
+                {
+                    kind: 'text',
+                    overline: 'КАК ИСПОЛЬЗОВАТЬ',
+                    title: 'Чекбокс и ссылка',
+                    paragraphs: [
+                        'В веб‑форме: обязательный флажок «Согласен(на) на обработку персональных данных для ответа на обращение» со ссылкой на страницы «Согласие» и «Политика». Без отметки отправка формы недоступна.',
+                        'В Telegram‑боте: до запроса телефона или карточки контакта показать краткое уведомление и кнопки «Согласен» / «Открыть политику». Текст приветствия — в файле legal/BOT_START_v2.txt.',
+                        'Не объединяйте согласие на ПДн с согласием на рекламную рассылку. Маркетинговая рассылка — только отдельным явным согласием, если она появится.',
+                    ],
+                },
+                {
+                    kind: 'cta',
+                    title: 'Документы рядом',
+                    text: 'Политика и сведения о cookie помогают субъектам данных понять полный контекст обработки.',
+                    actions: [
+                        { title: 'Политика ПДн', page: 'privacy' },
+                        { title: 'Файлы cookie', page: 'cookies' },
+                        { title: 'Связаться', page: 'contact' },
+                    ],
                 },
             ],
         },

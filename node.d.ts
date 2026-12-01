@@ -2339,9 +2339,9 @@ declare namespace $ {
 //# sourceMappingURL=nav.view.tree.d.ts.map
 declare namespace $.$$ {
     class $app_mps_nav extends $.$app_mps_nav {
-        cta_uri(): "tel:+74951287750" | "https://t.me/Sunandmoon201";
+        cta_uri(): "tel:+74951287750" | "https://t.me/mospromstroy_bot";
         cta_title(): "Позвонить" | "Написать в Telegram";
-        cta_hint(): "Владимир Коробейников" | "Виталий Ротань";
+        cta_hint(): "Владимир Коробейников" | "@mospromstroy_bot";
     }
 }
 
@@ -2430,6 +2430,57 @@ declare namespace $ {
 		,
 		ReturnType< $mol_view['sub'] >
 	>
+	type $mol_link__arg_app_mps_foot_17 = $mol_type_enforce<
+		({ 
+			'page': string,
+		}) 
+		,
+		ReturnType< $mol_link['arg'] >
+	>
+	type $mol_link__title_app_mps_foot_18 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_link__arg_app_mps_foot_19 = $mol_type_enforce<
+		({ 
+			'page': string,
+		}) 
+		,
+		ReturnType< $mol_link['arg'] >
+	>
+	type $mol_link__title_app_mps_foot_20 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_link__arg_app_mps_foot_21 = $mol_type_enforce<
+		({ 
+			'page': string,
+		}) 
+		,
+		ReturnType< $mol_link['arg'] >
+	>
+	type $mol_link__title_app_mps_foot_22 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_view__sub_app_mps_foot_23 = $mol_type_enforce<
+		readonly(any)[]
+		,
+		ReturnType< $mol_view['sub'] >
+	>
+	type $mol_view__sub_app_mps_foot_24 = $mol_type_enforce<
+		readonly(any)[]
+		,
+		ReturnType< $mol_view['sub'] >
+	>
+	type $mol_view__sub_app_mps_foot_25 = $mol_type_enforce<
+		readonly(any)[]
+		,
+		ReturnType< $mol_view['sub'] >
+	>
 	export class $app_mps_foot extends $mol_view {
 		Claim( ): $mol_view
 		contact_uri( ): string
@@ -2440,6 +2491,12 @@ declare namespace $ {
 		Email( ): $mol_link
 		Contacts( ): $mol_view
 		Wrap( ): $mol_view
+		Privacy( ): $mol_link
+		Cookies( ): $mol_link
+		Consent( ): $mol_link
+		Legal_note( ): $mol_view
+		Legal_wrap( ): $mol_view
+		Legal( ): $mol_view
 		contact( ): string
 		sub( ): readonly(any)[]
 	}
@@ -2451,7 +2508,7 @@ declare namespace $.$$ {
     class $app_mps_foot extends $.$app_mps_foot {
         contact_uri(): string;
         contact_title(): string;
-        contact_hint(): "Владимир Коробейников" | "Виталий Ротань";
+        contact_hint(): "Владимир Коробейников" | "@mospromstroy_bot";
     }
 }
 
@@ -5752,17 +5809,46 @@ declare namespace $ {
 		,
 		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_view__sub_app_mps_contact_55 = $mol_type_enforce<
+	type $mol_link__arg_app_mps_contact_55 = $mol_type_enforce<
+		({ 
+			'page': string,
+		}) 
+		,
+		ReturnType< $mol_link['arg'] >
+	>
+	type $mol_link__title_app_mps_contact_56 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_link__arg_app_mps_contact_57 = $mol_type_enforce<
+		({ 
+			'page': string,
+		}) 
+		,
+		ReturnType< $mol_link['arg'] >
+	>
+	type $mol_link__title_app_mps_contact_58 = $mol_type_enforce<
+		string
+		,
+		ReturnType< $mol_link['title'] >
+	>
+	type $mol_view__sub_app_mps_contact_59 = $mol_type_enforce<
 		readonly(any)[]
 		,
 		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_view__sub_app_mps_contact_56 = $mol_type_enforce<
+	type $mol_view__sub_app_mps_contact_60 = $mol_type_enforce<
 		readonly(any)[]
 		,
 		ReturnType< $mol_view['sub'] >
 	>
-	type $mol_view__sub_app_mps_contact_57 = $mol_type_enforce<
+	type $mol_view__sub_app_mps_contact_61 = $mol_type_enforce<
+		readonly(any)[]
+		,
+		ReturnType< $mol_view['sub'] >
+	>
+	type $mol_view__sub_app_mps_contact_62 = $mol_type_enforce<
 		readonly(any)[]
 		,
 		ReturnType< $mol_view['sub'] >
@@ -5798,6 +5884,9 @@ declare namespace $ {
 		Call_phone( ): $mol_link
 		Call_email( ): $mol_link
 		Call_actions( ): $mol_view
+		Privacy( ): $mol_link
+		Consent( ): $mol_link
+		Legal_note( ): $mol_view
 		Call( ): $mol_view
 		Prep_box( ): $mol_view
 		Prep( ): $mol_view
