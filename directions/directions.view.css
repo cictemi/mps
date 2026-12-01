@@ -159,7 +159,8 @@
 [app_mps_directions_bridge_title] {
 	margin: 0;
 	font-size: clamp(28px, 3vw, 40px);
-	letter-spacing: -0.035em;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
 	font-weight: 750;
 	color: #102635;
 }
