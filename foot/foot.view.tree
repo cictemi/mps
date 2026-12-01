@@ -20,10 +20,10 @@ $app_mps_foot $mol_view
 							relation \noopener noreferrer
 							title \+7 (495) 128-77-50
 						<= Email $mol_link
-							uri \mailto:mail@mospromstroy.ru
-							uri_toggle \mailto:mail@mospromstroy.ru
+							uri \mailto:info@mospromstroy.ru
+							uri_toggle \mailto:info@mospromstroy.ru
 							relation \noopener noreferrer
-							title \mail@mospromstroy.ru
+							title \info@mospromstroy.ru
 		<= Legal $mol_view
 			sub /
 				<= Legal_wrap $mol_view
