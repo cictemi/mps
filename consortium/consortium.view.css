@@ -50,9 +50,10 @@
 [app_mps_consortium_manifest_eyebrow],
 [app_mps_consortium_management_eyebrow],
 [app_mps_consortium_next_eyebrow] {
-	font-size: 12px;
-	letter-spacing: 0.16em;
+	font-size: 17px;
+	letter-spacing: 0.1em;
 	font-weight: 800;
+	line-height: 1.4;
 	color: #ffd67a;
 	margin: 0 0 16px;
 }
@@ -127,9 +128,10 @@
 }
 
 [app_mps_consortium_aside_label] {
-	font-size: 11px;
-	letter-spacing: 0.14em;
+	font-size: 17px;
+	letter-spacing: 0.1em;
 	font-weight: 800;
+	line-height: 1.4;
 	color: #ffd67a;
 }
 

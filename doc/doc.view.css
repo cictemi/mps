@@ -62,9 +62,10 @@
 [app_mps_doc_steps_overline],
 [app_mps_doc_cta_overline],
 [app_mps_doc_aside_label] {
-	font-size: 12px;
-	letter-spacing: 0.14em;
+	font-size: 17px;
+	letter-spacing: 0.1em;
 	font-weight: 800;
+	line-height: 1.4;
 	color: #ffd67a;
 	margin: 0 0 14px;
 }

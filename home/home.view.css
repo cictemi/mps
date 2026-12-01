@@ -68,11 +68,11 @@
 [app_mps_home_feature_overline],
 [app_mps_home_path_overline],
 [app_mps_home_final_overline] {
-	font-size: 12px;
-	letter-spacing: 0.18em;
+	font-size: 17px;
+	letter-spacing: 0.1em;
 	font-weight: 800;
 	color: #a17b28;
-	line-height: 1.5;
+	line-height: 1.4;
 	margin: 0 0 20px;
 	align-items: center;
 	gap: 11px;

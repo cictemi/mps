@@ -18,10 +18,10 @@
 
 [app_mps_contact_label],
 [app_mps_contact_kicker] {
-	font-size: 15px;
-	letter-spacing: 0.12em;
+	font-size: 17px;
+	letter-spacing: 0.1em;
 	font-weight: 800;
-	line-height: 1.35;
+	line-height: 1.4;
 	color: #ffd67a;
 	margin: 0 0 16px;
 }
