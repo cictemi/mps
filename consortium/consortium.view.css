@@ -163,7 +163,8 @@
 [app_mps_consortium_end_title] {
 	margin: 0 0 24px;
 	font-size: clamp(28px, 3vw, 42px);
-	letter-spacing: -0.035em;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
 	font-weight: 750;
 	color: #102635;
 	max-width: 16em;
