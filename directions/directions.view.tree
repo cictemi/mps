@@ -6,14 +6,14 @@ $app_mps_directions $mol_view
 					sub /
 						<= Eyebrow $mol_view
 							sub /
-								\МосПромСтрой · строительный консорциум
+								\МоспромСтрой · строительный консорциум
 						<= Title $mol_view
 							dom_name \h1
 							sub /
 								\Строительство, проектирование, инжиниринг и комплексные решения
 						<= Lead $mol_view
 							sub /
-								\Выберите направление и расскажите о задаче. Под конкретный проект МосПромСтрой объединяет строительные, проектные, инженерные, инжиниринговые и производственные компетенции.
+								\Выберите направление и расскажите о задаче. Под конкретный проект МоспромСтрой объединяет строительные, проектные, инженерные, инжиниринговые и производственные компетенции.
 						<= Actions $mol_view
 							sub /
 								<= Discuss $mol_link
@@ -21,8 +21,8 @@ $app_mps_directions $mol_view
 										page \contact
 									title \Обсудить проект ↗
 								<= Telegram $mol_link
-									uri \https://t.me/Sunandmoon201
-									uri_toggle \https://t.me/Sunandmoon201
+									uri \https://t.me/mospromstroy_bot
+									uri_toggle \https://t.me/mospromstroy_bot
 									relation \noopener noreferrer
 									title \Написать в Telegram
 		<= Jump $mol_view
@@ -79,7 +79,7 @@ $app_mps_directions $mol_view
 									sub /
 										<= Card_fast_img $mol_image
 											uri \./app/mps/assets/fast-finished-hangar.webp
-											title \Быстровозводимое готовое здание
+											title \Концепт‑визуализация быстровозводимого здания
 										<= Card_fast_body $mol_view
 											sub /
 												<= Card_fast_title $mol_view
@@ -98,7 +98,7 @@ $app_mps_directions $mol_view
 									sub /
 										<= Card_home_img $mol_image
 											uri \./app/mps/assets/home-river.webp
-											title \Современный загородный дом
+											title \Архитектурная визуализация загородного дома (концепт)
 										<= Card_home_body $mol_view
 											sub /
 												<= Card_home_title $mol_view
@@ -117,7 +117,7 @@ $app_mps_directions $mol_view
 									sub /
 										<= Card_ind_img $mol_image
 											uri \./app/mps/assets/industrial-logistics-new.webp
-											title \Современный промышленный корпус и логистика
+											title \Концепт‑визуализация промышленного корпуса
 										<= Card_ind_body $mol_view
 											sub /
 												<= Card_ind_title $mol_view
@@ -136,7 +136,7 @@ $app_mps_directions $mol_view
 									sub /
 										<= Card_com_img $mol_image
 											uri \./app/mps/assets/commercial-cover-office-russia-flag.webp
-											title \Современный коммерческий комплекс
+											title \Концепт‑визуализация коммерческого комплекса
 										<= Card_com_body $mol_view
 											sub /
 												<= Card_com_title $mol_view
@@ -338,7 +338,7 @@ $app_mps_directions $mol_view
 									sub /
 										<= Card_int_img $mol_image
 											uri \./app/mps/assets/interior-panoramic-living-41.webp
-											title \Современный интерьер с панорамным остеклением
+											title \Концепт интерьера с панорамным остеклением
 										<= Card_int_body $mol_view
 											sub /
 												<= Card_int_title $mol_view
@@ -364,7 +364,7 @@ $app_mps_directions $mol_view
 								\Один проект. Несколько компетенций. Единая координация.
 						<= Bridge_text $mol_view
 							sub /
-								\Для сложного объекта могут понадобиться проектировщики, производители, проектные, инженерные, инжиниринговые и строительные компании. МосПромСтрой формирует состав участников под задачу и организует взаимодействие по согласованному плану.
+								\Для сложного объекта могут понадобиться проектировщики, производители, проектные, инженерные, инжиниринговые и строительные компании. МоспромСтрой формирует состав участников под задачу и организует взаимодействие по согласованному плану.
 						<= Bridge_actions $mol_view
 							sub /
 								<= Bridge_discuss $mol_link

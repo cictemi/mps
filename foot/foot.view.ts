@@ -4,7 +4,7 @@ namespace $.$$ {
 
 		@ $mol_mem
 		contact_uri() {
-			return 'https://t.me/Sunandmoon201'
+			return 'https://t.me/mospromstroy_bot'
 		}
 
 		@ $mol_mem
@@ -16,7 +16,7 @@ namespace $.$$ {
 		contact_hint() {
 			return this.contact() === 'korobeinikov'
 				? 'Владимир Коробейников'
-				: 'Виталий Ротань'
+				: '@mospromstroy_bot'
 		}
 
 	}

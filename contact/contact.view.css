@@ -157,6 +157,24 @@
 	max-width: 42rem;
 }
 
+[app_mps_contact_legal_note] {
+	color: #9eb4bd;
+	font-size: 0.9rem;
+	line-height: 1.45;
+	max-width: 42rem;
+	flex-wrap: wrap;
+	gap: 0 0.35rem;
+	align-items: baseline;
+}
+
+[app_mps_contact_privacy],
+[app_mps_contact_consent] {
+	color: #ffd67a;
+	text-decoration: underline;
+	text-underline-offset: 2px;
+	font-weight: 550;
+}
+
 @media (max-width: 950px) {
 	[app_mps_contact_grid] {
 		grid-template-columns: 1fr;

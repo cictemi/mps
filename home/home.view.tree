@@ -4,7 +4,7 @@ $app_mps_home $mol_view
 			sub /
 				<= Hero_image $mol_image
 					uri \./app/mps/assets/industrial-hub.webp
-					title \Архитектурная визуализация современного промышленно-логистического комплекса
+					title \Концепт‑визуализация промышленно-логистического комплекса (не фото готового объекта)
 					loading \eager
 				<= Hero_shade $mol_view
 				<= Hero_body $mol_view
@@ -19,7 +19,7 @@ $app_mps_home $mol_view
 								\Вместе мы создаём то, что меняет мир!
 						<= Hero_lead $mol_view
 							sub /
-								\Консорциум «МосПромСтрой» объединяет компетенции строительных, проектных, инженерных, инжиниринговых и производственных компаний для реализации совместных проектов и развития территорий России. Расскажите о задаче — начнём с предметного разговора.
+								\Консорциум «МоспромСтрой» объединяет компетенции строительных, проектных, инженерных, инжиниринговых и производственных компаний для реализации совместных проектов и развития территорий России. Расскажите о задаче — начнём с предметного разговора.
 						<= Hero_actions $mol_view
 							sub /
 								<= Discuss $mol_link
@@ -39,7 +39,7 @@ $app_mps_home $mol_view
 							sub /
 								<= Future_image $mol_image
 									uri \./app/mps/assets/settlement-circle-svetlana.webp
-									title \Авторская схема организации пешеходных и транспортных связей поселения
+									title \Концептуальная схема организации связей поселения (иллюстрация идеи)
 						<= Future_copy $mol_view
 							sub /
 								<= Future_overline $mol_view
@@ -67,10 +67,10 @@ $app_mps_home $mol_view
 							sub /
 								<= Feature_image $mol_image
 									uri \./app/mps/assets/home-winter-light.webp
-									title \Загородная архитектура и пространства для жизни
+									title \Архитектурная концепция загородного дома — визуализация, не фото готового объекта
 								<= Feature_label $mol_view
 									sub /
-										\АРХИТЕКТУРНАЯ КОНЦЕПЦИЯ
+										\ВИЗУАЛИЗАЦИЯ · КОНЦЕПЦИЯ
 						<= Feature_copy $mol_view
 							sub /
 								<= Feature_overline $mol_view
@@ -110,7 +110,7 @@ $app_mps_home $mol_view
 									sub /
 										<= Service_build_img $mol_image
 											uri \./app/mps/assets/industrial-factory.webp
-											title \Визуализация современного промышленного здания
+											title \Концепт‑визуализация промышленного здания (не фото готового объекта)
 										<= Service_build_scrim $mol_view
 										<= Service_build_content $mol_view
 											sub /
@@ -170,7 +170,7 @@ $app_mps_home $mol_view
 									sub /
 										<= Service_interior_img $mol_image
 											uri \./app/mps/assets/interior-lounge.webp
-											title \Современное интерьерное пространство
+											title \Концепт интерьера — визуализация пространства
 										<= Service_interior_scrim $mol_view
 										<= Service_interior_content $mol_view
 											sub /

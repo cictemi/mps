@@ -17,8 +17,8 @@ $app_mps_contact $mol_view
 						<= Actions $mol_view
 							sub /
 								<= Telegram $mol_link
-									uri \https://t.me/Sunandmoon201
-									uri_toggle \https://t.me/Sunandmoon201
+									uri \https://t.me/mospromstroy_bot
+									uri_toggle \https://t.me/mospromstroy_bot
 									relation \noopener noreferrer
 									title \Написать в Telegram ↗
 								<= Phone $mol_link
@@ -92,8 +92,8 @@ $app_mps_contact $mol_view
 								<= Call_actions $mol_view
 									sub /
 										<= Call_link $mol_link
-											uri \https://t.me/Sunandmoon201
-											uri_toggle \https://t.me/Sunandmoon201
+											uri \https://t.me/mospromstroy_bot
+											uri_toggle \https://t.me/mospromstroy_bot
 											relation \noopener noreferrer
 											title \Написать в Telegram ↗
 										<= Call_phone $mol_link
@@ -106,3 +106,15 @@ $app_mps_contact $mol_view
 											uri_toggle \mailto:mail@mospromstroy.ru
 											relation \noopener noreferrer
 											title \mail@mospromstroy.ru
+								<= Legal_note $mol_view
+									sub /
+										\Отправляя обращение, вы соглашаетесь на обработку персональных данных для ответа. 
+										<= Privacy $mol_link
+											arg *
+												page \privacy
+											title \Политика ПДн
+										\ · 
+										<= Consent $mol_link
+											arg *
+												page \consent
+											title \Текст согласия

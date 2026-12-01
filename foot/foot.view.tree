@@ -5,7 +5,7 @@ $app_mps_foot $mol_view
 			sub /
 				<= Claim $mol_view
 					sub /
-						\Консорциум МосПромСтрой объединяет компетенции для реализации
+						\Консорциум МоспромСтрой объединяет компетенции для реализации
 				<= Contacts $mol_view
 					sub /
 						<= Contact $mol_link
@@ -24,3 +24,22 @@ $app_mps_foot $mol_view
 							uri_toggle \mailto:mail@mospromstroy.ru
 							relation \noopener noreferrer
 							title \mail@mospromstroy.ru
+		<= Legal $mol_view
+			sub /
+				<= Legal_wrap $mol_view
+					sub /
+						<= Privacy $mol_link
+							arg *
+								page \privacy
+							title \Политика ПДн
+						<= Cookies $mol_link
+							arg *
+								page \cookies
+							title \Cookie
+						<= Consent $mol_link
+							arg *
+								page \consent
+							title \Согласие на обработку данных
+						<= Legal_note $mol_view
+							sub /
+								\Сайт не собирает аналитику посетителя · хостинг GitHub Pages может фиксировать техническую информацию · иллюстрации могут быть концепт‑визуализациями

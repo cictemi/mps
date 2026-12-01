@@ -69,7 +69,13 @@
 [app_mps_foot_email][mol_link]:hover,
 [app_mps_foot_email][mol_link]:focus-visible,
 [app_mps_foot_contact][mol_link]:hover,
-[app_mps_foot_contact][mol_link]:focus-visible {
+[app_mps_foot_contact][mol_link]:focus-visible,
+[app_mps_foot_privacy][mol_link]:hover,
+[app_mps_foot_privacy][mol_link]:focus-visible,
+[app_mps_foot_cookies][mol_link]:hover,
+[app_mps_foot_cookies][mol_link]:focus-visible,
+[app_mps_foot_consent][mol_link]:hover,
+[app_mps_foot_consent][mol_link]:focus-visible {
 	background: rgba(255, 214, 122, 0.14) !important;
 	background-color: rgba(255, 214, 122, 0.14) !important;
 	color: #ffd67a !important;

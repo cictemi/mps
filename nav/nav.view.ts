@@ -6,7 +6,7 @@ namespace $.$$ {
 		cta_uri() {
 			return this.contact() === 'korobeinikov'
 				? 'tel:+74951287750'
-				: 'https://t.me/Sunandmoon201'
+				: 'https://t.me/mospromstroy_bot'
 		}
 
 		@ $mol_mem
@@ -20,7 +20,7 @@ namespace $.$$ {
 		cta_hint() {
 			return this.contact() === 'korobeinikov'
 				? 'Владимир Коробейников'
-				: 'Виталий Ротань'
+				: '@mospromstroy_bot'
 		}
 
 	}

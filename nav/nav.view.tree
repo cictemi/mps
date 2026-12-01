@@ -10,7 +10,7 @@ $app_mps_nav $mol_view
 					sub /
 						<= Emblem $mol_image
 							uri \./app/mps/assets/mps-emblem-small.webp
-							title \Эмблема МосПромСтрой
+							title \Эмблема МоспромСтрой
 							loading \eager
 						<= Brand_text $mol_view
 							sub /
