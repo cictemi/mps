@@ -5,7 +5,7 @@ $app_mps_foot $mol_view
 			sub /
 				<= Claim $mol_view
 					sub /
-						\Консорциум МоспромСтрой объединяет компетенции для реализации
+						\Консорциум МОСПРОМСТРОЙ объединяет компетенции для реализации
 				<= Contacts $mol_view
 					sub /
 						<= Contact $mol_link
