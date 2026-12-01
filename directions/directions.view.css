@@ -23,18 +23,19 @@
 
 [app_mps_directions_eyebrow],
 [app_mps_directions_bridge_eyebrow] {
-	font-size: 12px;
-	letter-spacing: 0.16em;
+	font-size: 15px;
+	letter-spacing: 0.12em;
 	font-weight: 800;
+	line-height: 1.35;
 	color: #ffd67a;
 	margin: 0 0 18px;
 }
 
 [app_mps_directions_title] {
 	margin: 0 0 18px;
-	font-size: clamp(32px, 4vw, 52px);
-	letter-spacing: -0.04em;
-	line-height: 1.12;
+	font-size: clamp(36px, 4.4vw, 56px);
+	letter-spacing: -0.03em;
+	line-height: 1.2;
 	font-weight: 750;
 	max-width: 18em;
 }
@@ -42,7 +43,7 @@
 [app_mps_directions_lead] {
 	max-width: 46rem;
 	color: #d5e2e8;
-	font-size: 18px;
+	font-size: 20px;
 	line-height: 1.65;
 	margin: 0 0 28px;
 }
